@@ -99,7 +99,7 @@ ht-degree: 0%
 
 ### 패스 편집
 
-[경로 2D}경로 1}, {2 경로 뒤틀기](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)[](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
+[경로 2D&rbrace;경로 1&rbrace;, &lbrace;2 경로 뒤틀기](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md) [&#128279;](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
 
 [패스 선택](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md) 노드를 사용하여 인덱스 또는 길이별로 패스를 선택하여 원하지 않는 패스를 제거할 수도 있습니다.
 
@@ -163,7 +163,7 @@ ht-degree: 0%
 
 ### 스플라인 편집
 
-[스플라인 2d}스플라인 1} 및 {2 스플라인 뒤틀기](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)[
+[스플라인 2d&rbrace;스플라인 1&rbrace; 및 &lbrace;2 스플라인 뒤틀기](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.[&#128279;](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
 
 또한 인덱스로 패스를 선택하고 [스플라인 선택](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-select/spline-select.md) 노드를 사용하여 스플라인을 트리밍하여 원하지 않는 스플라인을 제거할 수 있습니다.
 
