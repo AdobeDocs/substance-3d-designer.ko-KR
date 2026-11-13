@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substance 그래프에서 상속
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -96,7 +96,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 
 ![상속 메서드 변경](inheritance-in-substance-compositing-graphs.resources/inheritance-change.gif "상속 메서드 변경"){width="512px"}
 
-대부분의 경우 *노드*&#x200B;의 기본 매개 변수는 노드를 함께 체인화하는 절차적 동작을 활용하기 위해 *입력에 상대적인*(으)로 설정되며, *그래프*&#x200B;의 기본 매개 변수는 *부모에 상대적인*(으)로 설정되므로 전체 매개 변수는 그래프가 사용되는 컨텍스트에 맞게 조정할 수 있습니다.
+대부분의 경우 *노드*&#x200B;의 기본 매개 변수는 노드를 함께 연결하는 프로시저 동작을 활용하기 위해 *입력 대비*(으)로 설정되고 *그래프*&#x200B;의 기본 매개 변수는 *부모 대비*(으)로 설정되므로 전체 매개 변수는 그래프가 사용되는 컨텍스트에 맞게 조정할 수 있습니다.
 
 ### 상속된 값 수정
 
@@ -128,7 +128,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 >[!WARNING]
 >
 > SBSAR(Substance 3D 에셋 파일)에 패키지를 게시할 때 상위 경로가 *그대로 적용*&#x200B;됩니다. 즉, 매개 변수를 *Absolute* 상속 메서드에 설정하면 해당 매개 변수가 게시된 에셋의 현재 값에 *잠금*&#x200B;됩니다.\
-> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
+> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
 
 ### 직접 편집
 
@@ -281,7 +281,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 노드에 두 개 이상의 출력이 있는 경우 다음 두 가지 방법으로 분해능과 정밀도를 확인할 수 있습니다.
 
 * *출력 커넥터*&#x200B;에서 <b>LMB</b>를 두 번 클릭하여 [2D 보기](../../interface/2d-view/2d-view.md)에 이미지를 표시하고 2D 보기 뷰포트의 *왼쪽 아래 모서리*&#x200B;에 표시된 이미지 정보를 확인합니다
-* [수준](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) 또는 [변환 2D](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) 노드를 만들고 해당 입력을 확인할 출력에 연결합니다. 노드는 기본적으로 *출력에서 상속*&#x200B;되며 노드 아래의 값을 확인할 수 있습니다.
+* [수준](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) 또는 [2D 변환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) 노드를 만들고 해당 입력을 확인할 출력에 연결합니다. 노드는 기본적으로 *출력에서 상속*&#x200B;되며 노드 아래의 값을 확인할 수 있습니다.
 
 이제 그래프의 노드 체인 위로 이동하여 예기치 않은 값이 나타나는 *첫 번째 노드*&#x200B;를 찾을 수 있습니다. 해당 Base 매개변수의 상속 방법을 확인합니다.
 
@@ -291,8 +291,8 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 
 특히 *기본 입력* 개념은 쉽게 *간과되고* 상속 문제가 발생할 수 있습니다.
 
-[Blend](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) 노드는 매우 자주 사용되기 때문에 매우 취약합니다. <b>배경</b> 입력은 기본 입력입니다.
+[혼합](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) 노드는 매우 자주 사용되기 때문에 매우 취약합니다. <b>배경</b> 입력은 기본 입력입니다.
 
 ![출력 크기 상속](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "출력 크기 상속"){width="512px"}
 
-두 입력을 혼합하는 순서에 주의해야 합니다. 필요한 혼합 모드가 가능하게 하는 경우 그래프를 아래로 유지하려는 해상도와 정밀도가 배경 입력에 연결되어야 합니다. 그렇지 않은 경우 블렌드 노드의 베이스 매개변수와 상속 방법을 조정하여 보정할 수 있습니다.
+두 입력을 혼합하는 순서에 주의해야 합니다. 필요한 혼합 모드가 가능하게 하는 경우 그래프를 아래로 유지하려는 해상도와 정밀도가 배경 입력에 연결되어야 합니다. 그렇지 않은 경우에는 혼합 노드의 기본 매개변수와 상속 방법을 조정하여 보정할 수 있습니다.

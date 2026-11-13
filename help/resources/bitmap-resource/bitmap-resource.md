@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/resources/bitmap-resource.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 텍스처 기반의 재질 제작을 위해 Substance 3D Designer에서 비트맵 리소스를 가져오고 만들고 사용하는 방법에 대해 알아봅니다.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 비트맵 리소스
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4f8830fa9ab6012f0a7ba5054eb171b151c44874
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '648'
 ht-degree: 2%
-
 ---
-
 
 # 비트맵 리소스
 
@@ -66,9 +64,9 @@ Substance 3D Designer에서는 비트맵의 데이터를 손쉽게 편집하고 
 | 태그 | [라이브러리](../../interface/the-library/the-library.md)에서 [리소스 정렬 및 큐레이션](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)에 사용됩니다. |
 | 사용자 데이터 | 비트맵에는 사용되지 않는 선택적 추가 데이터입니다. |
 | 라이브러리에 표시 | [라이브러리 보기](../../interface/the-library/the-library.md)에서 비트맵을 숨길지 여부를 결정합니다. |
-| 비트맵 형식 | Raw 또는 Jpeg는 SBSAR 파일 크기에 큰 영향을 줍니다. 자세한 내용은 [파일 크기 축소 지침](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)을 참조하세요. |
+| 비트맵 형식 | Raw 또는 Jpeg는 SBSAR 파일 크기에 큰 영향을 줍니다. 자세한 내용은 [파일 크기 축소 지침](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)을 참조하세요. |
 | 비트맵 압축 품질 | Jpeg 압축에만 영향을 주고 품질/파일 크기 균형을 결정합니다. |
 
 ## 파일 크기 축소
 
-[게시된 Substance 3D 에셋(SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에 포함된 비트맵의 파일 크기 최소화와 관련된 권장 사항은 [모범 사례](../../best-practices/best-practices.md) 섹션의 [파일 크기 축소 지침](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) 페이지를 참조하십시오.
+[게시된 Substance 3D 에셋(SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에 포함된 비트맵의 파일 크기 최소화와 관련된 권장 사항은 [모범 사례](../../learning-tutorials/essentials/best-practices/best-practices.md) 섹션의 [파일 크기 축소 지침](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) 페이지를 참조하십시오.

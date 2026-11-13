@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 방향성 흐림 효과
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -83,7 +83,7 @@ ht-degree: 8%
 
 |  |  |
 | --- | --- |
-| <b>입력</b> *회색 음영/색상* [기본](../../../../glossary/glossary.md) | 처리할 이미지. |
+| <b>입력</b> *회색 음영/색상* [기본](../../../../learning-tutorials/essentials/glossary/glossary.md#primary-input) | 처리할 이미지. |
 
 
 ## 예

@@ -1,6 +1,6 @@
 ---
 helpx_url: ""
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designer 버전 16.0의 릴리스 정보를 검토하여 새로운 기능, 개선 사항 및 버그 수정에 대해 알아보십시오.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 16.0
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 버전 16.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 824d0741467f908abf5aa8fd658cebe5b5c70b61
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
-
 ---
-
 
 # 버전 16.0
 
@@ -117,7 +115,7 @@ ht-degree: 0%
             <p><b>녹슨 볼트</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">재질 샘플</a>을 사용하여 모양 스플래터 v2 노드 및 해당 기능을 사용할 수 있습니다.</p><p>그래프는 구조, 노드 설정 및 기법을 안내하기 위해 구성되고 주석이 달려 있습니다.</p><p>또한 <i>완전히 편집 가능한</i>이므로 샌드박스로 사용하여 모양 스플래터 v2 도구 세트를 더 자세히 이해할 수 있습니다. 원하는 만큼 샘플 그래프를 만들 수 있으므로 자유롭게 사용해 보세요!</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="3D 뷰어 노드의 테두리 프레임 기능(SDF 함수)." />
+            <img src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="3D 뷰어 노드의 경계 프레임 기능(SDF 함수)" />
         </td>
     </tr>
 </table>
@@ -146,9 +144,9 @@ SDF 함수는 다음 4개 범주의 [새 노드 집합](../../function-graphs/no
 
 >[!INFO]
 > 
-> 이러한 SDF 함수 작업을 시작하려면 [노드 작업](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md) 페이지로 이동하십시오.
+> 이러한 SDF 함수 작업을 시작하려면 [노드 작업](../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md) 페이지로 이동하십시오.
 
-<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF 함수 노드" />
+<img style="display: block; margin: auto" src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF 함수 노드" />
 
 명확하고 읽기 쉬운 아이콘이 있는 경량 SDF 함수를 사용하면 3D 도구를 생각보다 쉽게 구축할 수 있습니다. 특히 도구 세트에 이 추가 기능을 사용하면 더욱 쉽습니다.
 
@@ -208,14 +206,14 @@ SDF 함수는 다음 4개 범주의 [새 노드 집합](../../function-graphs/no
     </tr>
 </table>
 
-OpenPBR 셰이더는 이제 3D 뷰의 기본값이 되며 기본적으로 이전 PBR 사용을 OpenPBR에 대응시켜 이전 버전의 그래프를 지원합니다.
+OpenPBR 셰이더는 이제 3D 보기의 기본값이 되었으며 기본적으로 이전 PBR 사용을 OpenPBR에 대응시켜 이전 버전의 그래프를 지원합니다.
 
 OpenPBR 셰이더는 얇은 필름, 얇은 벽 등의 기존 셰이더보다 더 많은 효과를 지원합니다. 마침내 굴절 효과를 비롯하여 모든 효과를 래스터화(래스터화, OpenGL)할 수 있습니다.
 
 <table style="border: none;">
     <tr style="vertical-align: top; border: 0">
         <td style="border: 0">
-            또한 3D 보기에서 보는 그래프가 그래프 재질 모델에 적절한 셰이더를 사용하도록 하는 Substance 그래프용 새로운 <a href="../../compositing-graphs/graph-parameters/graph-parameters.md#attributes">'재질 모델' 특성</a>을 통해 특정 셰이더와 관련된 워크플로우를 보다 쉽게 동기화할 수 있습니다.
+            또한 3D 보기에 표시되는 그래프가 그래프 재질 모델에 적절한 셰이더를 사용하도록 하는 Substance 그래프용 새로운 <a href="../../compositing-graphs/graph-parameters/graph-parameters.md#attributes">'재질 모델' 특성</a>을 통해 특정 셰이더와 관련된 워크플로우를 보다 쉽게 동기화할 수 있습니다.
         </td>
         <td style="text-align: right; margin-left: 32px; border: 0">
             <img src="./version-16-0.resources/version-16-0-materialModel.png" alt="OpenPBR 재료 샘플" />
@@ -231,7 +229,7 @@ OpenPBR 셰이더는 얇은 필름, 얇은 벽 등의 기존 셰이더보다 더
 
 ## 3D 보기의 변위 컨트롤
 
-이제 3D 보기 도구 모음에서 사용할 수 있는 [새 변위 팝업](../../interface/3d-view/displacement/displacement.md)에서 직접 액세스하여 3D 보기에서 변위 및 쪽맞춤을 더 빠르고 쉽게 조정할 수 있습니다.
+이제 3D 보기 도구 모음에서 사용할 수 있는 [새로운 변위 팝업](../../interface/3d-view/displacement/displacement.md)에 직접 액세스하여 3D 보기에서 변위 및 쪽맞춤을 더 빠르고 쉽게 조정할 수 있습니다.
 
 재질 속성과 렌더러 설정에서 앞뒤로 반복하지 않고 **Height 비율**, **Height 수준** 및 **테셀레이션** 값을 조정합니다.
 
@@ -306,7 +304,7 @@ macOS의 최소 지원 버전에 대한 요구 사항이 macOS 14 Sonoma로 업�
 * [Content] 3D 뷰어 노드
 * [Content] 3D SDF 연산자 노드
 * [Content] 3D SDF 프리미티브 노드
-* [Content] 3D SDF 변환 노드
+* [Content] SDF 3D 노드
 * [Content] 3D SDF 재질 노드
 * [Content] 벡터 노드에 대한 각도
 * [Content] 상수 값 노드
@@ -315,17 +313,17 @@ macOS의 최소 지원 버전에 대한 요구 사항이 macOS 14 Sonoma로 업�
 * [3D 보기] 변위 크기, Height 레벨 및 쪽맞춤을 설정하는 Height 창
 * [3D 보기] 도구 모음 항목 재구성
 * [3D 보기] 3D 보기에서 OpenPBR을 기본 재질 모델으로 설정
-* [3D 보기] 3D 보기에서 &#39;재질 모델&#39; 그래프 특성을 고려합니다.
+* [3D 보기] 3D 보기에서 &#39;재질 모델&#39; 그래프 속성을 고려합니다.
 * [3D 보기] 래스터라이저/GPU 패스트레이서와 OpenGL 렌더러 간에 전환할 때 재질 모델을 동기화합니다.
-* [3D 보기] 3D 렌더러 및 재질 정의 변경을 전환할 때 재질 모델이 지속적인지 확인합니다.
+* [3D 보기] 3D 렌더러 및 재질 정의를 변경할 때 재질 모델이 지속적인지 확인합니다.
 동기화됨
 * [3D 보기] GPU 패스트레이서: 파랑 노이즈 픽셀 사이클링 활성화
-* [3D 보기] 주변 오클루전 불투명도 컨트롤 노출
+* [3D 보기] 앰비언트 오클루전 불투명도 컨트롤 노출
 * [3D 보기] 모든 셰이더에 대해 &#39;타일링&#39; 매개 변수 범위를 [0, 10]으로 설정
-* [3D 보기] &#39;Focus&#39; 동작의 이름을 &#39;Frame&#39;으로 바꿉니다.
+* [3D 보기] &#39;Focus&#39; 동작의 이름을 &#39;프레임&#39;로 바꿉니다.
 * [3D 보기] tessellationFactor를 대체하는 새 refineLevel 매개 변수를 처리합니다.
 * [3D 보기] FPS 카운터 추가
-* [3D 보기] 동일한 수평 도구 모음의 진행률 막대를 하단의 색상 공간으로 이동합니다
+* [3D 보기] 진행률 막대를 하단의 색상 공간과 동일한 수평 도구 모음으로 이동합니다
 * [베이커] 미리 보기에서 선택한 베이커의 UV를 표시합니다
 * [그래프] Substance 그래프에 새로운 &#39;재질 모델&#39; 속성 추가
 * [NewGraph] 축소판 보기에 구분 기호를 추가합니다
@@ -354,31 +352,31 @@ macOS의 최소 지원 버전에 대한 요구 사항이 macOS 14 Sonoma로 업�
 * [3D 내보내기] Designer에서 내보낸 메시가 usdview에서 동일하게 렌더링되지 않습니다
 * [3D 보기] 비-흐림 항목을 3D 보기에 할당하면 단일 타일 렌더링 모드가 해제됩니다.
 * [3D 보기] OCIO 사용 시 클램프 결과
-* [3D 보기] 특정 장면의 재정의되지 않은 재질에 그래프 텍스처를 적용할 때 충돌이 발생합니다
-* [3D 보기] 프레임 버퍼를 만들 때 충돌이 발생합니다.
+* [3D 보기] 특정 장면의 재정의되지 않은 재질에 그래프 텍스처를 적용할 때 충돌
+* [3D 보기] 프레임 버퍼 생성 시 충돌
 * [3D 보기] Eclair GPU 패스트레이서: 특정 모델을 렌더링할 때 형상이 손상되고 성능이 저하됨
 * [3D 보기] 특정 장면에 대한 텍스처 변환이 잘못되었습니다.
-* [3D 보기] 고정 렌더링 해상도를 사용할 때 장면/선택 프레임이 일관되지 않습니다.
-* [3D 보기] 특정 GLTF 파일을 렌더링할 때 확산 색상이 잘못 표시됩니다
+* [3D 보기] 고정 렌더링 해상도를 사용할 때 장면/선택 프레이밍이 일치하지 않습니다.
+* [3D 보기] 특정 GLTF 파일을 렌더링할 때 확산 색상이 잘못되었습니다.
 * [3D 보기] 특정 경우에 렌더러를 전환할 때 보이지 않는 환경
 * [3D 보기] 일부 .fbx 파일을 가져올 때 재질이 올바르게 인식되지 않음
 * [3D 보기] 재질을 두 번 이상 오버라이드하면 타일링이 1로 재설정됩니다
 * [3D 보기] &#39;UVs&#39; 범주의 속성이 SBSSCN 파일에 저장되지 않음
-* [3D 보기] 단일 출력 그래프에서 &#39;3D 보기에서 출력 재설정 및 보기&#39;가 재질을 재설정하지 않음
-* [3D 보기] &#39;렌더링 저장&#39;: 편집된 이미지 형식이 유지되지 않습니다.
+* [3D 보기] 단일 출력 그래프의 &#39;3D 보기에서 출력 재설정 및 보기&#39;가 재질을 재설정하지 않음
+* [3D 보기] &#39;렌더링 저장&#39;: 편집된 이미지 형식이 유지되지 않음
 * [3D 보기] AMD GPU에서 선택이 작동하지 않음
 * [3D 보기] 자체 포함된 3D 장면은 디스크에서 수정할 때 새로 고쳐지지 않습니다.
 * [3D 보기] 일부 색상 재질 속성을 재정의할 때 색상 관리가 제대로 되지 않습니다
-* [3D 보기] UDIM 텍스처가 특정 메시에서 올바르게 적용되지 않습니다.
+* [3D 보기] UDIM 텍스처가 특정 메시에서 올바르게 적용되지 않습니다
 * [3D 보기] MaterialX 재질이 있는 USD 장면이 더 이상 올바르게 렌더링되지 않음
-* [베이커] 일부 망과 충돌합니다.
+* [베이커] 일부 망과 충돌
 * [베이커] 텍스처 전송: bkBufferViewCopy에서 충돌
 * [조리기] 방지할 수 있는 경우 While Loop 노드의 무한 루프
 * [엔진] 응용 프로그램을 닫을 때 Substance 엔진을 중지합니다.
 * [일반] 응용 프로그램을 종료할 때 임의 충돌 방지(Windows만 해당)
 * [그래프] 함수 그래프: 일부 상황에서는 형식 전파가 제대로 작동하지 않습니다
 * [그래프] 이미지 입력 노드의 이름이 바뀌면 그래프 링크가 삭제됩니다
-* [그래프] 링크와 핀에 아티팩트가 표시되는 경우가 있습니다
+* [그래프] 링크 및 핀에 가공물이 표시되는 경우가 있습니다
 * [Preferences] &#39;Viewport scaling&#39;이 반전됨
 * [속성] 충돌 매개 변수를 표시하는 동안 그래프 입력을 수정할 때 속성이 조정됩니다.
 * [Python] PySide6 모듈을 가져올 수 없습니다(기존 PySide6 설치와 충돌할 수 있음).

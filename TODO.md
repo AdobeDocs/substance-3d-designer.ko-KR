@@ -1,7 +1,7 @@
 ---
-source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
-source-wordcount: '243'
+source-wordcount: '259'
 ht-degree: 4%
 ---
 # 도도
@@ -41,6 +41,10 @@ ht-degree: 4%
 
 * [WIP] &#39;키보드 단축키&#39; 페이지 업데이트 및 완료
 
+## 변경 사항
+
+* [스플라인을 사용한 작업](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)을 재구성하여 스플라인의 우선 순위를 지정합니다.
+
 ## 수정 사항
 
 * [overview.md](help/getting-started/overview/overview.md)에서 아이콘 크기 수정
@@ -62,5 +66,11 @@ ht-degree: 4%
   - 샘플 항목의 복잡도 표시자
 - 샘플 작성자에게 SBS 유효성 검사 도구 제공
 - 3D 에셋(활성 구독 포함)에서 다운로드 가능한 SBS 파일 언급
+
+### 추가
+
+* 랜딩 페이지
+* &#39;새로운 기능&#39; 섹션
+* &#39;기능&#39; 섹션(?)
 
 용어집 마이크로사이트?

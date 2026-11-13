@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/getting-started/overview.html"
 breadcrumb-title: ""
-description: Substance 3D Designer에 대한 개요를 보고 절차 자료 및 텍스처를 만들기 위한 기능에 대해 알아보십시오.
+description: Substance 3D Designer에 대한 개요를 보고 프로시저 재질 및 텍스처를 만들기 위한 기능에 대해 알아보십시오.
 helpx_creative_field: ""
 helpx_description: Designer > Getting started > Overview
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 개요
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
 source-wordcount: '923'
 ht-degree: 2%
@@ -30,13 +30,13 @@ ht-degree: 2%
 | **작성자 필터, 패턴 및 효과** | 아니요 | 제한됨 | 예 |
 | **파라메트릭 콘텐츠 내보내기** | 아니요 | 아니요 | 예 |
 
-\*: 변위 전용입니다. [3D 보기](../../interface/3d-view/3d-view.md) 섹션의 <b>장면 내보내기</b> 기능을 확인하세요.
+\*: 변위 전용입니다. [3D 보기](../../interface/3d-view/3d-view.md) 섹션의 <b>장면 내보내기</b> 기능을 참조하세요.
 
 요컨대, Substance 3D Designer은 사용 가능한 가장 기술적이고 진보된 텍스처링 애플리케이션으로 간주되어야 합니다.
 
-거의 모든 사용 사례 또는 시나리오에 대한 콘텐츠를 제작할 수 있습니다. 이는 UV 매핑된 메쉬의 고유한 재질/텍스처 세트와 같은 단일 출력 유형에 제한되지 않지만 훨씬 더 확장된 사용 세트를 위한 콘텐츠를 만들 수 있음을 의미합니다.
+거의 모든 사용 사례 또는 시나리오에 대한 콘텐츠를 제작할 수 있습니다. 이는 UV 매핑된 메쉬의 고유한 재질/텍스처 집합과 같은 단일 유형의 출력으로 제한되지 않지만 훨씬 더 확장된 사용 집합에 대한 콘텐츠를 만들 수 있음을 의미합니다.
 
-예를 들어 Painter 및 Sampler에서 대부분의 절차적 스마트 콘텐츠는 Designer에서 제작되고 내보내졌습니다. 브러시 Alpha, 생성기, 필터 및 기본 재질과 같은 기능은 모두 Designer에서 작성할 수 있습니다.
+예를 들어 Painter 및 Sampler의 프로시저 스마트 콘텐츠 대부분은 Designer에서 작성 및 내보내졌습니다. 브러시 Alpha, 생성기, 필터 및 기본 재질과 같은 기능은 모두 Designer에서 작성할 수 있습니다.
 
 ## 워크플로
 
@@ -44,7 +44,7 @@ Substance 3D Designer은 노드 기반의 편집기로 다양한 복잡성으로
 
 **[비선형](../../compositing-graphs/substance-compositing-graphs.md):** 한 번에 많은 텍스처 출력을 작성할 수 있습니다. 하나의 마스크 또는 슬라이더를 편집하면 연결된 출력이 자동으로 다시 계산됩니다. 이제 기본 색상, 거칠기, 보통 등의 지도를 별도로 제작할 필요가 없다.
 
-**[비파괴](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md):** 작업을 *되돌릴 수 있습니다. 작업 손실 없이*. 반복과 실험이 훨씬 빨라져 작업 과정이 훨씬 더 효율적이 됩니다.
+**[비파괴](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md):** 작업을 *되돌릴 수 있습니다. 작업 손실 없이*. 반복과 실험이 훨씬 빨라져 작업 과정이 훨씬 더 효율적이 됩니다.
 
 **[통합 제빵](../../bakers/bakers.md):** 소프트웨어 내에서 바로 빠르고 선명한 고급 메시 제빵 도구에 액세스합니다. 더 이상 별도의 소프트웨어에서 베이크를 수행하지 않아도 되며 긴 가져오기 및 내보내기 프로세스를 수행할 필요가 없습니다.
 
@@ -153,7 +153,7 @@ Substance 그래프를 사용하면 *2D 이미지 데이터*&#x200B;를 생성 �
 다음과 같은 리소스 유형이 있습니다.
 
 * [비트맵](../../resources/bitmap-resource/bitmap-resource.md)
-* [벡터 그래픽 (SVG)](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
+* [벡터 그래픽(SVG)](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
 * [3D 장면](../../resources/3d-scene-resource/3d-scene-resource.md)
 * [글꼴](../../resources/font-resource/font-resource.md)
 * [AxF 파일](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)

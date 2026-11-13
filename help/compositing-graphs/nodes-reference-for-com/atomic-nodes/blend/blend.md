@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
 breadcrumb-title: ""
-description: 혼합 노드 를 사용하여 합성 효과를 만드는 다양한 혼합 모드를 사용하여 두 텍스처를 혼합합니다.
+description: 합성 효과를 만드는 데 다양한 혼합 모드를 사용하여 두 텍스처를 혼합하려면 혼합 노드를 사용합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blend
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 혼합
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -22,7 +22,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Blend](blend.resources/comp_blend_1.png "Atomic node: Blend"){width="100%"}
+![Atomic node: 혼합](blend.resources/comp_blend_1.png "Atomic node: 혼합"){width="100%"}
 
 <b>내부:</b> 원자 노드
 
@@ -58,9 +58,9 @@ ht-degree: 8%
 |  |  |
 | --- | --- |
 | <b>불투명도</b> *부동* | 배경에 혼합되는 전경 레이어의 불투명도입니다. 불투명도 입력에 대해 독립적으로 작동하고 이에 대한 추가 승수 역할을 합니다. |
-| <b>혼합 모드</b> *정수* [정적](../../../../glossary/glossary.md) | 사용할 혼합 작업을 설정합니다.   혼합 모드에 대한 [전용 페이지](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)를 참조하십시오. |
-| <b>Alpha 혼합</b> *정수* [정적](../../../../glossary/glossary.md) | 색상 입력에 Alpha 채널이 있는 경우 혼합 동작을 결정합니다.<ul data-preserve-html="true"> <li data-preserve-html="true">소스 알파 사용</li> <li data-preserve-html="true">알파 무시</li> <li data-preserve-html="true">직선 알파 혼합</li> <li data-preserve-html="true">미리 곱하기 알파 혼합</li> </ul> |
-| <b>자르기 영역</b> *Float4* [Static](../../../../glossary/glossary.md) | 추가 불투명도 마스크처럼 작동하는 사용자 정의 자르기 영역을 설정할 수 있습니다. 자른 모든 영역에는 배경만 표시됩니다. |
+| <b>혼합 모드</b> *정수* [정적](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | 사용할 혼합 작업을 설정합니다.   혼합 모드에 대한 [전용 페이지](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)를 참조하십시오. |
+| <b>알파 혼합</b> *정수* [정적](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | 색상 입력에 알파 채널이 있는 경우 혼합 동작을 결정합니다.<ul data-preserve-html="true"> <li data-preserve-html="true">소스 알파 사용</li> <li data-preserve-html="true">알파 무시</li> <li data-preserve-html="true">직선 알파 혼합</li> <li data-preserve-html="true">미리 곱하기 알파 혼합</li> </ul> |
+| <b>자르기 영역</b> *부동4* [정적](../../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter) | 추가 불투명도 마스크처럼 작동하는 사용자 정의 자르기 영역을 설정할 수 있습니다. 자른 모든 영역에는 배경만 표시됩니다. |
 
 ## 입력 커넥터
 
@@ -72,7 +72,7 @@ ht-degree: 8%
 
 >[!IMPORTANT]
 >
-> 혼합 노드에는 연결에 따라 회색 음영과 색상 사이를 전환하는 동적 입력이 있습니다.<b> 혼합 노드는 같은 유형</b>의 두 입력만 혼합할 수 있습니다.
+> 혼합 노드에는 연결에 따라 회색 음영과 색상 간에 전환하는 동적 입력이 있습니다.<b> 혼합 노드는 같은 유형</b>의 두 입력만 혼합할 수 있습니다.
 > 
 > 색상과 회색 음영 입력을 전경과 배경에 연결하면 빨간색 연결 점선이 표시되어 계산 오류가 있음을 나타냅니다.
 > 

@@ -1,13 +1,11 @@
 ---
 title: 비율
 description: 'Designer > Substance 합성 그래프 > 노드 참조: Substance 합성 그래프 > SDF 함수 > 노드 라이브러리 > 노드 비율 조정'
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '128'
 ht-degree: 3%
-
 ---
-
 
 # 비율
 
@@ -34,7 +32,7 @@ SDF 모양의 비율을 균일하게 조정합니다.
 
 >[!INFO]
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 입력
 

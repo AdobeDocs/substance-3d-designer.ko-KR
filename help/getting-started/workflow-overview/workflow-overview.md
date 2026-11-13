@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 워크플로우 개요
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -46,7 +46,7 @@ Designer에서 작업하는 것은 Photoshop과 같은 다른 2D 이미지 편�
 작업 체인의 모든 노드에는 최종 결과에 영향을 미치는 버튼, 슬라이더, 설정을 조정할 수 있는 몇 가지 형태의 컨트롤이 있습니다.\
 하위 그래프를 만들거나 Substance 파일을 다른 애플리케이션으로 내보내려는 경우, 다른 사용자가 완전히 고유한 제어판으로 그래프를 조정하고 수정할 수 있도록 자신의 &quot;제어판&quot;을 만들 수 있습니다.
 
-사용자 지정 매개 변수 [여기](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
+사용자 지정 매개 변수 [여기](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
 
 ## 그래프 유형
 
@@ -151,7 +151,7 @@ Substance 그래프는 [가장 널리 지원되는 그래프 유형](../../getti
 
 이 고급 기능은 두 번째 회색 음영 마스크 입력의 강도를 기반으로 색상 맵 입력의 색조를 조정하는 [픽셀 프로세서](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)의 내부 작업을 보여 줍니다.
 
-시스템 &quot;$pos&quot; 변수로 두 입력을 모두 샘플링한 다음 Alpha을 제거하고, 색상 값을 HSL로 변환하고, 샘플링된 회색 음영 값과 곱하여 색조 구성 요소를 수정합니다. 그런 다음 벡터를 다시 어셈블하고 HSL을 다시 RGB으로 변환한 다음 최종 출력을 위해 Alpha을 다시 추가합니다.
+시스템 &quot;$pos&quot; 변수로 두 입력을 모두 샘플링한 다음 Alpha을 제거하고, 색상 값을 HSL으로 변환하고, 샘플링된 회색 음영 값과 곱하여 색조 구성 요소를 수정합니다. 그런 다음 벡터를 다시 어셈블하고 HSL을 다시 RGB으로 변환한 다음 최종 출력을 위해 Alpha을 다시 추가합니다.
 
 의사 코드에서는 한 줄에 맞지 않는 훨씬 더 복잡한 함수가 될 것이다.
 

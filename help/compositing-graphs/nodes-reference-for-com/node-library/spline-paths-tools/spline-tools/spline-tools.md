@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/spline-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 그래프에서 스플라인을 만들고, 조작하고, 렌더링하기 위해 모든 스플라인 도구 노드에 액세스합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Spline Tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 자유 곡선 도구
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 5b9c9d12e2ccd76f75ec2a74815f9c68c43c06a2
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
-
 ---
-
 
 # 자유 곡선 도구
 
@@ -28,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
+> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
 
 ## 노드 목록
 
@@ -46,7 +44,7 @@ ht-degree: 1%
 
 [스플라인의 산란 스플라인](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-splines-splines/scatter-splines-on-splines.md)
 
-[스플라인 2D 변형](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
+[스플라인 2D](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
 
 [스플라인(큐빅)](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)
 

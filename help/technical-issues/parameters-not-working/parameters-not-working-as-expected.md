@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 매개변수가 예상대로 작동하지 않음
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: cd632984ee7783acd19a9a8ea2945130a1855935
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -28,7 +28,7 @@ Designer에서 [미리 보기 모드](../../compositing-graphs/manage-parameters
 
 ![(틱)](parameters-not-working-as-expected.resources/check.svg) <b>권장 단계</b>
 
-누락된 매개 변수는 [정적 매개 변수](../../glossary/glossary.md)일 가능성이 높으며, *조리*&#x200B;된 그래프는 *즉시 편집할 수 없습니다*. 즉, 알고리즘을 빠르고 효율적으로 실행하기 위해 처리됩니다. 그래프가 *편집* 또는 *게시*&#x200B;될 때마다 Designer에서 요리가 수행됩니다. 이러한 제한의 영향을 받는 매개 변수는 이 설명서의 [매개 변수 노출](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 페이지의 [제한](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 섹션에 나열되어 있습니다.
+누락된 매개 변수는 [정적 매개 변수](../../learning-tutorials/essentials/glossary/glossary.md#static-parameter)일 가능성이 높으며, *조리*&#x200B;된 그래프는 *즉시 편집할 수 없습니다*. 즉, 알고리즘을 빠르고 효율적으로 실행하기 위해 처리됩니다. 그래프가 *편집* 또는 *게시*&#x200B;될 때마다 Designer에서 요리가 수행됩니다. 이러한 제한의 영향을 받는 매개 변수는 이 설명서의 [매개 변수 노출](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 페이지의 [제한](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 섹션에 나열되어 있습니다.
 
 따라서 정적 매개 변수는 Designer에서 표시되고 편집할 수 있지만 게시된 Substance 3D 에셋에서는 *숨김*&#x200B;됩니다. Substance 3D 에셋에 게시하기 전에 [미리 보기 모드](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)를 사용하여 이러한 제한 사항을 확인할 수 있습니다.
 
@@ -37,9 +37,9 @@ Designer에서 [미리 보기 모드](../../compositing-graphs/manage-parameters
 | 노드 | 매개변수 |
 |:---------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------|
 | 모든 노드 | 타일링 모드, 픽셀 비율 |
-| [균일한 색상](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md) | 색상 모드 |
+| [균일 색상](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md) | 색상 모드 |
 | [픽셀 프로세서](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) | 색상 모드 |
-| [혼합](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | 혼합 모드 Alpha 혼합 자르기 영역 |
+| [혼합](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | 혼합 모드 알파 혼합 자르기 영역 |
 | [FX-Map](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) | 혼합 모드 |
 | [사분면](../../function-graphs/fxmaps/the-quadrant-node/the-quadrant-node.md) | 패턴 입력 이미지 알파 입력 이미지 필터링 |
 

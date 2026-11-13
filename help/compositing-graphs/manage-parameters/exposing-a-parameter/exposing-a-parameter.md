@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designer 합성 그래프에서 매개 변수를 노출하여 재사용할 수 있고 사용자 정의할 수 있는 재질로 만드는 방법을 살펴보세요.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exposing a parameter
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 매개변수 노출
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 69056338cc47db71e0754c72495d33a2a3c36dea
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 0%
-
 ---
-
 
 # 매개변수 노출
 
@@ -44,7 +42,7 @@ ht-degree: 0%
 +++
 
 +++노출이 유용한 이유는 무엇입니까?
-***매개 변수를 노출하는 것은 Substance 3D Designer이 단순한 텍스처 편집기를 넘어서 사용자 정의 가능한 동적 텍스처 생성 도구를 만들 수 있게 하는 것입니다*** **.** 노출을 하지 않으면 Substance 재질이 정적 텍스처와 크게 다르지 않게 되므로 출력을 수정할 필요가 없습니다.
+***매개 변수를 노출하는 것은 Substance 3D Designer이 단순한 텍스처 편집기를 넘어 사용자 정의 가능한 동적 텍스처 생성 도구를 만들 수 있게 하는 것입니다*** **.** 노출을 하지 않으면 Substance 재질이 정적 텍스처와 크게 다르지 않을 것입니다. 사용자는 출력을 수정할 방법이 없습니다.
 
 +++
 
@@ -104,7 +102,7 @@ ht-degree: 0%
 | --- | --- |
 | [그레이디언트 경사](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [곡선 편집기](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [글꼴](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [레벨 막대 그래프](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | 사용자가 만든 매개 변수에 사용할 수 없는 위젯이 필요합니다. |
 
-다른 중요한 제한 사항은 [정적 매개 변수](../../../glossary/glossary.md)와 관련이 있습니다. [게시된 Substance 3D 에셋(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에서 변경할 수 없습니다.
+다른 중요한 제한 사항은 [정적 매개 변수](../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter)와 관련이 있습니다. [게시된 Substance 3D 에셋(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에서 변경할 수 없습니다.
 
 정적 매개 변수 - 동적 매개 변수와는 반대로 - *그래프를*&#x200B;조리&#x200B;*한 후에는 즉시 편집할 수 없습니다*. 즉, 알고리즘을 빠르고 효율적으로 실행하기 위해 처리됩니다. 그래프가 *편집* 또는 *게시*&#x200B;될 때마다 Designer에서 요리가 수행됩니다.
 
@@ -115,9 +113,9 @@ ht-degree: 0%
 | 노드 | 매개변수 |
 | --- | --- |
 | 모든 노드 | 타일링 모드 픽셀 비율 |
-| [균일한 색상](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md) | 색상 모드 |
+| [균일 색상](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md) | 색상 모드 |
 | [픽셀 프로세서](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) | 색상 모드 |
-| [혼합](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | 혼합 모드 Alpha 혼합 자르기 영역 |
+| [혼합](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) | 혼합 모드 알파 혼합 자르기 영역 |
 | [FX-Map](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) | 혼합 모드 |
 | [사분면](../../../function-graphs/fxmaps/the-quadrant-node/the-quadrant-node.md) | 패턴 입력 이미지 알파 입력 이미지 필터링 |
 
@@ -136,17 +134,17 @@ ht-degree: 0%
 
 ### 입력 매개 변수
 
-노출된 모든 매개변수가 입력 매개변수(Input Parameters) 탭에 나열됩니다. 다음 속성은 기본 편집기 유형의 부동 소수점 및 정수와 같은 대부분의 일반적인 경우에 사용할 수 있습니다.
+노출된 모든 매개변수가 입력 매개변수(Input Parameters) 탭에 나열됩니다. 부동 및 정수(기본 편집기 유형)와 같이 일반적으로 사용되는 경우에는 다음과 같은 속성을 사용할 수 있습니다.
 
-1. <b>식별자</b>: 이 매개 변수의 고유 식별자입니다. 공백 또는 특수 문자는 사용할 수 없습니다.
-1. <b>레이블</b>: UI 전용 레이블. 레이블이 정의되지 않은 경우 UI에 식별자가 표시됩니다. 공백 및 특수 문자를 포함할 수 있습니다.
+1. <b>식별자</b>: 이 매개 변수의 고유한 식별자. 공백 또는 특수 문자는 사용할 수 없습니다.
+1. <b>레이블</b>: UI 전용 레이블. 정의된 레이블이 없는 경우 식별자가 UI에 표시됩니다. 공백 및 특수 문자를 포함할 수 있습니다.
 1. <b>그룹</b>: 매개 변수의 긴 목록을 정리하고 관리할 수 있도록 매개 변수를 축소 가능한 섹션으로 그룹화합니다. 매개 변수는 *정확히 같은* 그룹 이름을 공유하는 경우 함께 그룹화됩니다. `/` 문자를 사용하여 *하위 그룹*&#x200B;을(를) 만듭니다(예: `My Group/My Sub-group`).
 1. <b>설명</b>: 설명을 위한 텍스트 필드이며 도구 설명으로 사용됩니다.
 1. <b>유형/편집기</b>: 데이터 유형과 UI 편집기 유형을 설정합니다. 특정 편집기는 특정 데이터 형식(예: Integer에 대해서만 드롭다운 목록)에만 사용할 수 있습니다. *편집기를 변경하면 대부분 기본값이 지워집니다.*
 1. <b>기본값</b>: 매개 변수가 시작되는 기본값. 이 값은 노드를 미리 보는 동안 그래프에 사용되는 값이기도 합니다. 여기서 쉽고 사용할 수 있는 값을 사용하여 극단적인 경우를 피하십시오.
 1. <b>최소</b>: UI의 최소값
 1. <b>최대</b>: UI의 최대값
-1. <b>클램프</b>: 최소 및 최대값이 소프트 또는 하드 제한인지 설정합니다(사용자가 제한을 초과할 수 있도록 허용).
+1. <b>최대(최대) 설정</b>: 사용자가 한도를 초과하도록 최소 및 하드 제한 설정).
 1. 값의 정밀도 또는 세분성을 <b>단계</b>:Set합니다.
 1. <b>사용자 데이터: </b>사용자 지정 사용자 데이터로, 어떤 목적으로든 사용할 수 있습니다.
 1. <b>보이는 경우</b>: 외부 조건에 따라 매개 변수를 표시하거나 숨기는 특수 식 시스템입니다. [다음 경우 표시: 입력, 출력 및 매개 변수의 표시 여부 제어](../../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) 참조

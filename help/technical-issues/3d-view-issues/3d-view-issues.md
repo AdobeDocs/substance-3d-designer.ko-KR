@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 3D 보기 문제
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
@@ -58,25 +58,25 @@ Substance 3D Designer은 시스템의 *추가 설치형* GPU(<b>dGPU</b>)를 사
 
 ![(오류)](3d-view-issues.resources/error.svg) **문제**
 
-한 세션에서 세부 볼륨을 특색있게 지정한 3D 개체는 다음 세션에서 평평하게 되지만 그래프는 변경되지 않았으며 Height 맵은 동일한 데이터를 전달합니다.
+한 세션에서 세부 볼륨을 특색있게 지정한 3D 개체는 다음 세션에서 평평하게 되지만 그래프는 변경되지 않았으며 높이 맵은 동일한 데이터를 전달합니다.
 
 ![(틱)](3d-view-issues.resources/check.svg) **권장 단계**
 
-Height 맵에 따른 3D 개체의 변형 효과는 **테셀레이션 변위**&#x200B;이라는 기법을 사용하여 수행된다. 이 기술은 다음 두 단계로 이루어집니다.
+높이 맵에 따른 3D 개체의 변형 효과는 **테셀레이션 변위**&#x200B;이라는 기술을 사용하여 수행됩니다. 이 기술은 다음 두 단계로 이루어집니다.
 
 1. **테셀레이션**: 개체 도형이 정점으로 *세분화*&#x200B;되어 더 미세한 볼륨 세부 사항을 지원하기 위해 *더 조밀한 도형*&#x200B;이 만들어집니다
 2. **변위**: 정점이 *표준 벡터*&#x200B;를 따라 *이동*(즉, 변위)됩니다. 법선 벡터는 다각형이 향하는 방향을 따르고, 크기(즉, 길이)는 1이다
 
 변위 *방향*&#x200B;이(가) 알려져 있습니다. 일반 벡터의 방향입니다.\
-정점이 이동하는 변위 *거리*&#x200B;는 다음과 같이 계산됩니다. `Distance = Height scale * Height map`. Height 맵에 *변경되지 않은*&#x200B;이(가) 있으므로 **Height 비율**&#x200B;이 남습니다.
+정점이 이동하는 변위 *거리*&#x200B;는 다음과 같이 계산됩니다. `Distance = Height scale * Height map`. 높이 맵의 그래프에 *변경되지 않은*&#x200B;이(가) 있으므로 **Height 비율**&#x200B;이 남습니다.
 
-기본 Height 배율 값은 **1.0**&#x200B;이며, 3D 보기에 표시된 메시 및 여기에 적용된 Height 맵에 따라 *표시되지 않는* 변위 효과가 나타날 수 있습니다.
+기본 Height 배율 값은 **1.0**&#x200B;이며, 3D 보기에 표시되는 메시 및 여기에 적용된 높이 맵에 따라 *표시되지 않는* 변위 효과가 나타날 수 있습니다.
 
 이 값은 다음과 같은 방법으로 수정할 수 있습니다.
 
 | 3D 보기에서 | 그래프 보기에서 |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 왼쪽 도구 모음에서 **변위 팝업**&#x200B;을 사용합니다.<br>자세한 내용은 [전용 페이지](../../interface/3d-view/displacement/displacement.md)를 참조하세요. | [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드를 만들고 해당 속성에서 `heightScale` 사용을 설정합니다.<br>예를 들어 [상수 부동 노드](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats)를 사용하여 이 출력에 값을 입력한 다음 3D 보기에서 *그래프를 다시 적용*&#x200B;합니다. |
+| 왼쪽 도구 모음에서 **변위 팝업**&#x200B;을 사용합니다.<br>자세한 내용은 [전용 페이지](../../interface/3d-view/displacement/displacement.md)를 참조하세요. | [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드를 만들고 해당 속성에서 `heightScale` 사용을 설정합니다.<br>이 출력에 값을 제공하십시오. 예를 들어 [상수 부동 노드](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats)를 사용한 다음 3D 보기에서 *그래프를 다시 적용*&#x200B;합니다. |
 
 {style="table-layout:fixed"}
 
@@ -134,7 +134,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)에서는 최
 
 지원되는 GPU에는 Designer의 [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md)에 따라 NVIDIA RTX 20 시리즈(튜링) 이상이 포함됩니다.
 
-기본 설정에서 &#39;기본 렌더러&#39; 옵션이 [프로젝트 설정](../../interface/preferences-window/project-settings/project-settings.md)에서 &#39;기본(미리 정의된 렌더러)&#39;으로 설정되어 있으면 3D 보기가 자동으로 OpenGL 렌더러로 돌아갑니다.
+기본 설정에서는 [프로젝트 설정](../../interface/preferences-window/project-settings/project-settings.md)에서 &#39;기본 렌더러&#39; 옵션이 &#39;기본(미리 정의된 렌더러)&#39;으로 설정되어 있으면 3D 보기가 자동으로 OpenGL 렌더러로 돌아갑니다.
 
 다음 단계에 따라 해당 옵션을 찾아 조정할 수 있습니다.
 
@@ -213,7 +213,7 @@ Designer을 버전 15.0.0으로 업그레이드한 후 재질 속성에서 이�
 
 ![(틱)](3d-view-issues.resources/check.svg) **권장 단계**
 
-새 렌더러(래스터화 및 GPU 패스트레이서)를 사용할 때 &#39;테셀레이션 요소&#39;가 이러한 렌더러의 속성에서 발견되었습니다. 3D 보기에서 <b>렌더러 > 설정 편집</b>으로 이동합니다. 등록 정보가 등록 정보 도크에 나열됩니다.
+새 렌더러(래스터화 및 GPU 패스트레이서)를 사용할 때 &#39;테셀레이션 요소&#39;가 이러한 렌더러의 속성에서 발견되었습니다. 3D 보기에서 <b>렌더러 > 설정 편집</b>(으)로 이동합니다. 등록 정보가 등록 정보 도크에 나열됩니다.
 
 >[!NOTE]
 >
@@ -231,7 +231,7 @@ Designer을 버전 15.0.0으로 업그레이드한 후 재질 속성에서 이�
 
 예를 들어, 소수 자릿수 2와 -1은 x 값을 `[0, 1]`에서 `[-1, 1]`(으)로 조정하므로 `x * 2 - 1`이(가) 됩니다.
 
-Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적용하지 않습니다. 해당 정보가 없는 경우 [해당 자료를 재정의](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)할 때 콘솔에 경고가 발생합니다.
+Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적용하지 않습니다. 해당 정보가 없는 경우 [해당 자료를 재정의](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)할 때 콘솔에 경고가 발생합니다.
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -240,9 +240,9 @@ Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적
 
 ![(틱)](3d-view-issues.resources/check.svg) **권장 단계**
 
-조금 전에 USD 형식으로 내보낸 장면의 경우: 필요한 데이터가 포함된 최신 USD 버전을 사용하여 장면을 다시 내보냅니다. 장면 내보내기에 사용되는 소프트웨어에 따라 달라지는 일반 비율 및 편중과 관련된 속성에 유의하십시오.
+조금 전에 USD 포맷으로 내보낸 장면의 경우: 필요한 데이터가 포함된 최신 버전의 USD을 사용하여 장면을 다시 내보냅니다. 장면 내보내기에 사용되는 소프트웨어에 따라 달라지는 일반 비율 및 편중과 관련된 속성에 유의하십시오.
 
-[재질 재정의](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)를 수행하면 Designer은 메시를 처리하고 표준, 접선 및 이항식과 관련된 누락된 데이터를 계산합니다. Designer의 기본 비율과 편향이 메시에 필요한 비율과 일치하면 메시 재정의 시 메시가 올바르게 표시됩니다.
+[재질 재정의](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)를 수행하면 Designer은 메시를 처리하고 표준, 접선 및 이항식과 관련된 누락된 데이터를 계산합니다. Designer의 기본 비율과 편향이 메시에 필요한 비율과 일치하면 메시 재정의 시 메시가 올바르게 표시됩니다.
 
 ## 3D 보기 시작 시 충돌
 
