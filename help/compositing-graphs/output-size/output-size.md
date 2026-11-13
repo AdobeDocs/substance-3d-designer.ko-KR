@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/output-size.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
 breadcrumb-title: ""
 description: Substance 합성 그래프의 출력 크기 설정을 구성하여 텍스처 해상도 및 품질을 제어합니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 출력 크기
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
@@ -62,7 +62,7 @@ Output size 속성은 *로그 단계*&#x200B;를 사용하여 두 개의 거듭�
 >[!IMPORTANT]
 >
 > X와 Y 모두에서 해상도를 늘리거나 줄이면 픽셀 수가 *4*&#x200B;씩 곱해지거나 나뉩니다. 이는 그래프의 *성능* 및 *메모리 풋프린트*&#x200B;에 상당한 영향을 미칩니다.\
-> 따라서 원하는 결과를 얻는 데 실제로 필요한 *가장 낮은 해상도*&#x200B;를 사용하는 것이 좋습니다. 해상도를 제어하지 않는 것은 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)의 많은 항목 중 하나입니다.
+> 따라서 원하는 결과를 얻는 데 실제로 필요한 *가장 낮은 해상도*&#x200B;를 사용하는 것이 좋습니다. 해상도를 제어하지 않는 것은 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md)의 많은 항목 중 하나입니다.
 
 >[!NOTE]
 >
@@ -92,7 +92,7 @@ Output Size 속성이 *Relative to...* [inheritance 메서드](../../compositing
 
 * 그래프: *부모에 대한 상대*
 * 노드: *입력 기준* - 이 경우 노드의 [기본 입력](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)에서 상속된 값이 사용됩니다.
-* [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드: *절대* - 이유를 알려면 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md) 페이지와 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)을 참조하세요
+* [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드: *절대* - 이유를 알려면 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md) 페이지와 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md)을 참조하세요
 
 해당 항목을 클릭하여 노드 또는 그래프의 속성을 표시한 다음 [속성](../../interface/properties/properties.md) 패널에서 <b>기본 매개 변수</b> 섹션의 <b>출력 크기</b> 속성을 찾습니다. 상속 방법 드롭다운 메뉴를 클릭하고 원하는 상속 방법을 선택합니다.
 

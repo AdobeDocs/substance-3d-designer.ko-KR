@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
 breadcrumb-title: ""
 description: Substance 3D Designer 합성 그래프에서 매개 변수를 노출하여 재사용할 수 있고 사용자 정의할 수 있는 재질로 만드는 방법을 살펴보세요.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 매개변수 노출
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 0%
@@ -20,7 +20,7 @@ ht-degree: 0%
 
 매개 변수를 노출하는 것은 가장 강력한 도구 중 하나이며, Substance 3D Painter, Substance 3D Sampler 및 Maya와 3DS Max용 Substance 통합 등 다른 응용 프로그램에 그래프를 여는 데 중요합니다.
 
-이 페이지에서는 노출을 시작하는 데 필요한 모든 개념을 설명합니다. 이 페이지에서 계속하기 전에 먼저 Graph 인스턴스의 정의[&#128279;](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)를 알아보는 것이 좋습니다. 또한 Publish과 내보내기의 차이점과 관련 파일 유형을 [파악하는 것이 좋습니다.](../../../getting-started/overview/overview.md)
+이 페이지에서는 노출을 시작하는 데 필요한 모든 개념을 설명합니다. 이 페이지에서 계속하기 전에 먼저 Graph 인스턴스의 정의](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)를 알아보는 것이 좋습니다. [또한 Publish과 내보내기의 차이점과 관련 파일 유형을 [파악하는 것이 좋습니다.](../../../getting-started/overview/overview.md)
 
 ![단순화된 매개 변수 노출](exposing-a-parameter.resources/parameters-5.png "단순화된 매개 변수 노출")
 
@@ -102,7 +102,7 @@ ht-degree: 0%
 | --- | --- |
 | [그레이디언트 경사](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [곡선 편집기](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [글꼴](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [레벨 막대 그래프](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | 사용자가 만든 매개 변수에 사용할 수 없는 위젯이 필요합니다. |
 
-다른 중요한 제한 사항은 [정적 매개 변수](../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter)와 관련이 있습니다. [게시된 Substance 3D 에셋(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에서 변경할 수 없습니다.
+다른 중요한 제한 사항은 [정적 매개 변수](../../../glossary/glossary.md)와 관련이 있습니다. [게시된 Substance 3D 에셋(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)에서 변경할 수 없습니다.
 
 정적 매개 변수 - 동적 매개 변수와는 반대로 - *그래프를*&#x200B;조리&#x200B;*한 후에는 즉시 편집할 수 없습니다*. 즉, 알고리즘을 빠르고 효율적으로 실행하기 위해 처리됩니다. 그래프가 *편집* 또는 *게시*&#x200B;될 때마다 Designer에서 요리가 수행됩니다.
 

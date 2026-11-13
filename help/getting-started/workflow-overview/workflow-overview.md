@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/getting-started/workflow-overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
 description: 처음부터 끝까지 Substance 3D Designer에서 프로시저 재질을 만드는 필수 작업 과정에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 워크플로우 개요
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -27,7 +27,7 @@ Substance 3D Designer은 노드 기반의 편집기입니다. 즉, 거의 모든
 
 Designer에서 작업하는 것은 Photoshop과 같은 다른 2D 이미지 편집 소프트웨어와 다릅니다. 메뉴 옵션으로 이동하고 슬라이더를 변경하여 채도를 조정하는 등의 작업을 수동으로 수행하는 대신 이미지를 편집하거나 만드는 논리적 단계를 구성합니다. 이것은 &#39;노드&#39;라고 불리는 작은 빌딩 블록의 네트워크를 구축하는 것에 의해 발생한다. 이미지 데이터는 정보의 경로를 결정하는 링크로 연결된 빌딩 블록을 통해 <b>에서 왼쪽</b>으로 이동합니다. 모든 노드가 연결된 경우 최종 결과에 기여합니다.
 
-작업 과정이 **비선형**&#x200B;이 된다는 것이 가장 큰 장점입니다. 기록 스택으로 들어가는 수동으로 수행되는 작업과 달리, 언제든지 노드를 교체하거나 수정할 수 있습니다.
+작업 과정이 **비선형**이 된다는 것이 가장 큰 장점입니다. 기록 스택으로 들어가는 수동으로 수행되는 작업과 달리, 언제든지 노드를 교체하거나 수정할 수 있습니다.
 최종 결과에 영향을 주는 첫 번째 [대비] 조정이 너무 강렬하다고 판단되는 경우에도 다시 돌아가 조정을 하거나 나중에 수행한 모든 작업을 잃지 않고 완전히 잘라낼 수 있습니다.
 
 ![그래프 인스턴스 단순화](workflow-overview.resources/sub-graph.png "그래프 인스턴스 단순화")
@@ -46,7 +46,7 @@ Designer에서 작업하는 것은 Photoshop과 같은 다른 2D 이미지 편�
 작업 체인의 모든 노드에는 최종 결과에 영향을 미치는 버튼, 슬라이더, 설정을 조정할 수 있는 몇 가지 형태의 컨트롤이 있습니다.\
 하위 그래프를 만들거나 Substance 파일을 다른 애플리케이션으로 내보내려는 경우, 다른 사용자가 완전히 고유한 제어판으로 그래프를 조정하고 수정할 수 있도록 자신의 &quot;제어판&quot;을 만들 수 있습니다.
 
-사용자 지정 매개 변수 [여기](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
+사용자 지정 매개 변수 [여기](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
 
 ## 그래프 유형
 

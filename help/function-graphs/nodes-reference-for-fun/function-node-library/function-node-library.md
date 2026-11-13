@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
 description: 미리 만들어진 Substance 함수 그래프를 인스턴스 노드로 액세스하여 워크플로우 속도를 높이고 기능을 향상할 수 있습니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 함수 노드 라이브러리
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -30,7 +30,7 @@ ht-degree: 6%
 
 >[!INFO]
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](function-nodes-sdf-functions/working-with-sdf-functions.md)
 
 <table>
 <tr style="border: 0;">
@@ -463,15 +463,15 @@ vec2 회전(라디안)
 
 정규 분포
 
-무작위 균일 &lbrack;-1, 1&lbrack;
+무작위 균일 [-1, 1[
 
-무작위 균일 &lbrack;a, b&lbrack;
+무작위 균일 [a, b[
 
-무작위 균일 부동 소수점2 &lbrack;a, b&lbrack;
+무작위 균일 부동 소수점2 [a, b[
 
-무작위 균일 부동 소수점3 &lbrack;a, b&lbrack;
+무작위 균일 부동 소수점3 [a, b[
 
-무작위 균일 플로트4 &lbrack;a, b&lbrack;
+무작위 균일 플로트4 [a, b[
 
 </td>
 </tr>

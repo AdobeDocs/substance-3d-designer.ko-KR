@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
 breadcrumb-title: ""
 description: Substance 그래프에서 프로시저 패턴, 곡선 및 유기적인 모양을 만들기 위한 스플라인 및 패스 도구 노드에 액세스합니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 스플라인 패스 도구
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 0%
@@ -34,4 +34,4 @@ ht-degree: 0%
 
 >[!TIP]
 >
-> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
+> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.

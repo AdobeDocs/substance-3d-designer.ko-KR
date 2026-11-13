@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 버전 16.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
@@ -115,7 +115,7 @@ ht-degree: 0%
             <p><b>녹슨 볼트</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">재질 샘플</a>을 사용하여 모양 스플래터 v2 노드 및 해당 기능을 사용할 수 있습니다.</p><p>그래프는 구조, 노드 설정 및 기법을 안내하기 위해 구성되고 주석이 달려 있습니다.</p><p>또한 <i>완전히 편집 가능한</i>이므로 샌드박스로 사용하여 모양 스플래터 v2 도구 세트를 더 자세히 이해할 수 있습니다. 원하는 만큼 샘플 그래프를 만들 수 있으므로 자유롭게 사용해 보세요!</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="3D 뷰어 노드의 경계 프레임 기능(SDF 함수)" />
+            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="3D 뷰어 노드의 경계 프레임 기능(SDF 함수)" />
         </td>
     </tr>
 </table>
@@ -144,9 +144,9 @@ SDF 함수는 다음 4개 범주의 [새 노드 집합](../../function-graphs/no
 
 >[!INFO]
 > 
-> 이러한 SDF 함수 작업을 시작하려면 [노드 작업](../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md) 페이지로 이동하십시오.
+> 이러한 SDF 함수 작업을 시작하려면 [노드 작업](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md) 페이지로 이동하십시오.
 
-<img style="display: block; margin: auto" src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF 함수 노드" />
+<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF 함수 노드" />
 
 명확하고 읽기 쉬운 아이콘이 있는 경량 SDF 함수를 사용하면 3D 도구를 생각보다 쉽게 구축할 수 있습니다. 특히 도구 세트에 이 추가 기능을 사용하면 더욱 쉽습니다.
 

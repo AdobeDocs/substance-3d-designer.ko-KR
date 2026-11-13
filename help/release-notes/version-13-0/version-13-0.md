@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/release-notes/version-13-0.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-13-0.html"
 breadcrumb-title: ""
 description: 새 노드, Substance 엔진 9.0 및 포털 노드에 대해 알아보려면 Substance 3D Designer 버전 13.0의 릴리스 정보를 검토하십시오.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 버전 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -26,7 +26,7 @@ Substance 3D Designer의 이번 13.0.0 릴리스는 엄청난 양의 새로운 �
 
 ![패스를 사용하는 재질](version-13-0.resources/Paths2.png "패스를 사용하는 재질")
 
-*Celine Dameron[&#128279;](https://www.artstation.com/cline)*&#x200B;의 아트워크
+*Celine Dameron](https://www.artstation.com/cline)*&#x200B;의 아트워크[
 
 ## 새 콘텐츠
 
@@ -35,7 +35,7 @@ Substance 3D Designer의 이번 13.0.0 릴리스는 엄청난 양의 새로운 �
 * [자유 곡선 도구](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md)은(는) 스플라인을 생성 및 조정하고 이미지를 매핑, 분산 또는 뒤틀기 위해 사용할 수 있는 노드의 컬렉션입니다.
 * [패스 도구](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)는 마스크에서 윤곽선을 세그먼트 목록 형태로 추출한 다음 편집하고 개선할 또 다른 노드 집합입니다.
 
-이러한 모든 노드는 많은 가능성을 제공하며 많은 크리에이티브 응용 프로그램을 가질 것입니다. [패스 및 자유 곡선 도구 작업](../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대한 섹션을 살펴보고 이 도구 집합에 익숙해지도록 이해하기 위한 중요한 개념에 대해 알아보세요.
+이러한 모든 노드는 많은 가능성을 제공하며 많은 크리에이티브 응용 프로그램을 가질 것입니다. [패스 및 자유 곡선 도구 작업](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대한 섹션을 살펴보고 이 도구 집합에 익숙해지도록 이해하기 위한 중요한 개념에 대해 알아보세요.
 
 ![스플라인을 사용하는 재질](version-13-0.resources/Splines.png "스플라인을 사용하는 재질")
 
@@ -92,7 +92,7 @@ Substance 3D Designer의 이번 13.0.0 릴리스는 엄청난 양의 새로운 �
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![스플라인 2d&lbrace;스플라인 2d{스플라인 2d}{스플라인 2}](version-13-0.resources/Spline2DTransform-Demo1.gif "")
+![스플라인 2d{스플라인 2d{스플라인 2d}{스플라인 2}](version-13-0.resources/Spline2DTransform-Demo1.gif "")
 
 </td>
 <td style="border: 0;" valign="top">
@@ -148,7 +148,7 @@ Substance 3D Designer의 이번 13.0.0 릴리스는 엄청난 양의 새로운 �
 
 [패스에 마스크 적용](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 노드를 사용하면 회색 음영 패턴의 테두리를 세그먼트 목록 형태로 추출할 수 있습니다.
 
-그런 다음 필요에 따라 조정하도록 {2Path 2D}경로 1&rbrace; 또는 &lbrace;2Paths Warp[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md) 노드를 사용하여 해당 경로를 처리할 수 있습니다.  [&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)그리고 [스플라인으로 패스](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) 노드 덕분에 패스를 스플라인으로 변환할 수 있으므로 분산과 같이 이전에 언급한 스플라인 전용의 모든 노드를 활용할 수 있습니다.
+그런 다음 필요에 따라 조정하도록 {2Path 2D}경로 1} 또는 {2Paths Warp](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md) 노드를 사용하여 해당 경로를 처리할 수 있습니다.  [](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)[그리고 [스플라인으로 패스](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) 노드 덕분에 패스를 스플라인으로 변환할 수 있으므로 분산과 같이 이전에 언급한 스플라인 전용의 모든 노드를 활용할 수 있습니다.
 
 <table>
 <tr style="border: 0;">

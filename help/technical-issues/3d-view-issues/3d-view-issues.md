@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: 렌더링, 표시 및 성능 문제를 포함하여 Substance 3D Designer의 3D 보기 문제를 해결합니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 3D 보기 문제
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
@@ -231,7 +231,7 @@ Designer을 버전 15.0.0으로 업그레이드한 후 재질 속성에서 이�
 
 예를 들어, 소수 자릿수 2와 -1은 x 값을 `[0, 1]`에서 `[-1, 1]`(으)로 조정하므로 `x * 2 - 1`이(가) 됩니다.
 
-Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적용하지 않습니다. 해당 정보가 없는 경우 [해당 자료를 재정의](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)할 때 콘솔에 경고가 발생합니다.
+Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적용하지 않습니다. 해당 정보가 없는 경우 [해당 자료를 재정의](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)할 때 콘솔에 경고가 발생합니다.
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer은 3D 메시로 지정되지 않는 한 일반 비율 및 편향을 적
 
 조금 전에 USD 포맷으로 내보낸 장면의 경우: 필요한 데이터가 포함된 최신 버전의 USD을 사용하여 장면을 다시 내보냅니다. 장면 내보내기에 사용되는 소프트웨어에 따라 달라지는 일반 비율 및 편중과 관련된 속성에 유의하십시오.
 
-[재질 재정의](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)를 수행하면 Designer은 메시를 처리하고 표준, 접선 및 이항식과 관련된 누락된 데이터를 계산합니다. Designer의 기본 비율과 편향이 메시에 필요한 비율과 일치하면 메시 재정의 시 메시가 올바르게 표시됩니다.
+[재질 재정의](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)를 수행하면 Designer은 메시를 처리하고 표준, 접선 및 이항식과 관련된 누락된 데이터를 계산합니다. Designer의 기본 비율과 편향이 메시에 필요한 비율과 일치하면 메시 재정의 시 메시가 올바르게 표시됩니다.
 
 ## 3D 보기 시작 시 충돌
 

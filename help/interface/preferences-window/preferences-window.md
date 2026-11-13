@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Substance 3D Designer의 환경 설정 창에 액세스하여 애플리케이션 설정 및 비헤이비어를 사용자 정의합니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 환경 설정
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
@@ -76,7 +76,7 @@ ht-degree: 1%
 | <b>메모리 예산</b>  *기본값: 자동* | 이 할당은 전체 시스템 메모리 풀의 약 75%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
 
 디스크에 쓰는 것은 시스템 메모리에 쓰는 것보다 *크기가 느린*&#x200B;입니다. 따라서 넘치는 데이터를 임시 폴더에 기록해야 하므로 그래프 렌더링 시간이 *기하급수적으로 증가*&#x200B;합니다.\
-이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
+이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
 
 #### 작업 스케줄러
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
+> 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
 
 ## 프로젝트
 
@@ -189,7 +189,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>GPU 광선 추적</b>  *기본값: 선택됨* | 선택하면 [호환 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing)의 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU에서 DXR 강제 사용</li> </ul> |
+| <b>GPU 광선 추적</b>  *기본값: 선택됨* | 선택하면 [호환 베이커](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing)의 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU에서 DXR 강제 사용</li> </ul> |
 
 ## 라이브러리
 

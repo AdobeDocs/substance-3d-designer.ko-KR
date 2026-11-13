@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: 고급 텍스처 조작을 위해 사용자 정의 표현식을 사용하여 개별 픽셀을 처리하려면 픽셀 프로세서 노드를 사용합니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 픽셀 프로세서
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 1%
@@ -51,7 +51,7 @@ ht-degree: 1%
 
 픽셀 프로세서는 단일 값에서만 실행되며 픽셀 프로세서에 비해 최적화를 제공할 수 있는 [값 프로세서](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)과(와) 유사합니다.
 
-노드 기반 편집기에서 [셰이더](../../../../learning-tutorials/essentials/glossary/glossary.md#shader) 함수를 만드는 데 사용되는 모든 사용자의 경우 픽셀 프로세서에서 익숙한 환경을 제공해야 합니다.
+노드 기반 편집기에서 [셰이더](../../../../glossary/glossary.md) 함수를 만드는 데 사용되는 모든 사용자의 경우 픽셀 프로세서에서 익숙한 환경을 제공해야 합니다.
 
 
 >[!TIP]
@@ -62,7 +62,7 @@ ht-degree: 1%
 > 
 > 또한 이러한 유형의 그래프를 사용하여 작업하고 수학적 연산을 수행하면 이 노드에서 모든 것을 가져올 수 있다는 점을 고려하십시오.
 > 
-> 또한 [UV](../../../../learning-tutorials/essentials/glossary/glossary.md#uv), [텍스처 샘플링](../../../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) 및 벡터의 개념을 익히는 것이 좋습니다.
+> 또한 [UV](../../../../glossary/glossary.md), [텍스처 샘플링](../../../../glossary/glossary.md) 및 벡터의 개념을 익히는 것이 좋습니다.
 
 
 ## 매개변수
@@ -70,7 +70,7 @@ ht-degree: 1%
 |  |  |
 | --- | --- |
 | <b>색상 모드</b> *부울* | 회색 음영과 색상 출력 이미지 사이를 전환합니다. |
-| <b>픽셀 단위 함수</b> *부동/부동4* | 출력 이미지의 픽셀당 [Substance 함수 그래프](../../../../function-graphs/the-function-graph/the-function-graph.md)가 평가되었습니다.   <b>$pos</b> 변수로 설정된 [Get 부동2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 노드를 사용하여 현재 픽셀의 [정규화](../../../../learning-tutorials/essentials/glossary/glossary.md#normalization) 위치에 액세스합니다. |
+| <b>픽셀 단위 함수</b> *부동/부동4* | 출력 이미지의 픽셀당 [Substance 함수 그래프](../../../../function-graphs/the-function-graph/the-function-graph.md)가 평가되었습니다.   <b>$pos</b> 변수로 설정된 [Get 부동2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) 노드를 사용하여 현재 픽셀의 [정규화](../../../../glossary/glossary.md) 위치에 액세스합니다. |
 
 ## 입력 커넥터
 

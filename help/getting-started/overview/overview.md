@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/getting-started/overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview.html"
 breadcrumb-title: ""
 description: Substance 3D Designer에 대한 개요를 보고 프로시저 재질 및 텍스처를 만들기 위한 기능에 대해 알아보십시오.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 개요
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '923'
 ht-degree: 2%
@@ -44,7 +44,7 @@ Substance 3D Designer은 노드 기반의 편집기로 다양한 복잡성으로
 
 **[비선형](../../compositing-graphs/substance-compositing-graphs.md):** 한 번에 많은 텍스처 출력을 작성할 수 있습니다. 하나의 마스크 또는 슬라이더를 편집하면 연결된 출력이 자동으로 다시 계산됩니다. 이제 기본 색상, 거칠기, 보통 등의 지도를 별도로 제작할 필요가 없다.
 
-**[비파괴](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md):** 작업을 *되돌릴 수 있습니다. 작업 손실 없이*. 반복과 실험이 훨씬 빨라져 작업 과정이 훨씬 더 효율적이 됩니다.
+**[비파괴](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md):** 작업을 *되돌릴 수 있습니다. 작업 손실 없이*. 반복과 실험이 훨씬 빨라져 작업 과정이 훨씬 더 효율적이 됩니다.
 
 **[통합 제빵](../../bakers/bakers.md):** 소프트웨어 내에서 바로 빠르고 선명한 고급 메시 제빵 도구에 액세스합니다. 더 이상 별도의 소프트웨어에서 베이크를 수행하지 않아도 되며 긴 가져오기 및 내보내기 프로세스를 수행할 필요가 없습니다.
 
@@ -76,7 +76,7 @@ Substance 파일은 Designer의 **기본 소스 파일**&#x200B;입니다. Subst
 
 `\*.sbsar`
 
-Substance 아카이브는 <b>개 컴파일되고 </b>개의 Substance 파일이 최적화되었습니다. 계산 속도가 훨씬 빠르며 참조 문제 없이 쉽게 공유할 수 있습니다. 매개 변수를 계속 변경할 수 있지만 그래프를 편집하면 <b>잠김</b>됩니다. Substance 아카이브는 모든 Substance 3D 응용 프로그램과 Autodesk 3DS Max &amp; Maya, Unreal Engine 또는 Unity Engine과 같은 [Substance 3D 통합](https://experienceleague.adobe.com/ko/docs/substance-3d/ecosystem/home)이 있는 모든 응용 프로그램(일부는 외부 플러그인과 함께)에서 사용할 수 있습니다.
+Substance 아카이브는 <b>개 컴파일되고 </b>개의 Substance 파일이 최적화되었습니다. 계산 속도가 훨씬 빠르며 참조 문제 없이 쉽게 공유할 수 있습니다. 매개 변수를 계속 변경할 수 있지만 그래프를 편집하면 <b>잠김</b>됩니다. Substance 아카이브는 모든 Substance 3D 응용 프로그램과 Autodesk 3DS Max &amp; Maya, Unreal Engine 또는 Unity Engine과 같은 [Substance 3D 통합](https://experienceleague.adobe.com/en/docs/substance-3d/ecosystem/home)이 있는 모든 응용 프로그램(일부는 외부 플러그인과 함께)에서 사용할 수 있습니다.
 
 </td>
 <td style="border: 0;">

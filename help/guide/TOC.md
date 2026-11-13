@@ -3,36 +3,16 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
-source-wordcount: '1915'
+source-wordcount: '1905'
 ht-degree: 21%
 ---
 
 # Substance 3D Designer {#using}
 
 + [사용 안내서](/help/home/home.md)
-+ 학습 및 튜토리얼{#learning-tutorials}
-  + 기본 사항{#essentials}
-    + 모범 사례{#best-practices}
-      + [모범 사례](/help/learning-tutorials/essentials/best-practices/best-practices.md)
-      + [파일 크기 축소 지침](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-      + [그래프 만들기 에티켓](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
-      + [성능 최적화 지침](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
-    + 주요 개념{#key-concepts}
-      + [Substance 그래프 주요 개념](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
-    + [용어집](/help/learning-tutorials/essentials/glossary/glossary.md)
-  + [시작](../learning-tutorials/getting-started/getting-started.md)
-  + 노드{#nodes}
-    + [스플라인을 사용한 작업](/help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)
-    + [SDF 함수 작업](/help/learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
-  + 3D 보기{#3d-view}
-    + 3D 장면 작업{#working-with-3d-scenes}
-      + [3D 장면 작업](/help/learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md)
-      + [장면 재질 재정의](/help/learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
-      + [재질 값 및 텍스처 추출](/help/learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md)
-      + [장면 내보내기](/help/learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
-  + [모든 샘플](../learning-tutorials/all-samples/all-samples.md)
++ [용어집](/help/glossary/glossary.md)
 + 시작{#getting-started}
   + [시작](/help/getting-started/getting-started.md)
   + [활성화 및 라이선스](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -100,6 +80,7 @@ ht-degree: 21%
   + [종속성 경고](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
 + Substance 그래프{#substance-graphs}
   + [Substance 그래프](/help/compositing-graphs/substance-compositing-graphs.md)
+  + [Substance 그래프 주요 개념](/help/compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
   + Substance 그래프 만들기{#creating-a-substance-graph}
     + [Substance 그래프 만들기](/help/compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
     + [자료 샘플](/help/compositing-graphs/creating-compositing-gra/material-samples/material-samples.md)
@@ -560,6 +541,7 @@ ht-degree: 21%
           + [삼평면](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + 스플라인 패스 도구{#spline-path-tools}
         + [스플라인 패스 도구](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
+        + [패스 자유 곡선 도구 작업](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [스플라인 패스](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + 경로 도구{#path-tools}
           + [경로 도구](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -664,6 +646,7 @@ ht-degree: 21%
     + 함수 노드 라이브러리{#function-node-library}
       + [함수 노드 라이브러리](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + SDF 기능{#sdf-functions}
+        + [SDF 함수 작업](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + 기본 도형{#sdf-functions-primitives}
           + [뚜껑이 있는 원뿔](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [닫힌 원추(2점)](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -719,9 +702,19 @@ ht-degree: 21%
       + 임의{#random}
         + [임의](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [해시 함수](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
++ 3D 장면 작업{#working-with-3d-scenes}
+  + [3D 장면 작업](/help/working-with-3d-scenes/working-with-3d-scenes.md)
+  + [장면 재질 재정의](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
+  + [재질 값 및 텍스처 추출](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
+  + [장면 내보내기](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + 베이커{#bakers}
   + [베이커](/help/bakers/bakers.md)
   + [Bakers 레거시 인터페이스](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
++ 모범 사례{#best-practices}
+  + [모범 사례](/help/best-practices/best-practices.md)
+  + [파일 크기 축소 지침](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+  + [그래프 만들기 에티켓](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+  + [성능 최적화 지침](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + 파이프라인 및 프로젝트 구성{#pipeline-and-project-configuration}
   + [파이프라인 및 프로젝트 구성](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
   + [프로젝트 구성 파일 - SBSPRJ](/help/pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
