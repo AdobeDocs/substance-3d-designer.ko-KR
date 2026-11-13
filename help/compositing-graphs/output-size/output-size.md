@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/output-size.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
+breadcrumb-title: ""
 description: Substance 합성 그래프의 출력 크기 설정을 구성하여 텍스처 해상도 및 품질을 제어합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance graphs > Output size
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 출력 크기
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 46563ec789547cc1add76655dbad02f5099927a6
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
-
 ---
-
 
 # 출력 크기
 
@@ -36,9 +34,9 @@ ht-degree: 5%
 
 ## 2개 값의 거듭제곱
 
-[출력 크기] 매개 변수는 그래프 또는 노드에서 *텍스처* 출력의 해상도를 결정합니다.
+Output size 매개 변수는 그래프 또는 노드별로 *텍스처* 출력의 해상도를 결정합니다.
 
-그래픽 처리 하드웨어가 계산을 수행하는 방식에 따라 일부 제한 사항이 적용되는 그래픽 컴퓨팅의 개체인 텍스처. 이러한 제한 중 하나는 텍스처가 X와 Y의 픽셀 수가 *2의 제곱*&#x200B;인 이미지를 나타내야 한다는 것입니다.
+그래픽 처리 하드웨어가 계산을 수행하는 방식에 따라 일부 제한 사항이 적용되는 그래픽 컴퓨팅의 개체인 텍스처. 이러한 제한 중 하나는 텍스처가 X 및 Y의 픽셀 수가 *2의 제곱*&#x200B;인 이미지를 나타내야 한다는 것입니다.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -64,11 +62,11 @@ Output size 속성은 *로그 단계*&#x200B;를 사용하여 두 개의 거듭�
 >[!IMPORTANT]
 >
 > X와 Y 모두에서 해상도를 늘리거나 줄이면 픽셀 수가 *4*&#x200B;씩 곱해지거나 나뉩니다. 이는 그래프의 *성능* 및 *메모리 풋프린트*&#x200B;에 상당한 영향을 미칩니다.\
-> 따라서 원하는 결과를 얻는 데 실제로 필요한 *가장 낮은 해상도*&#x200B;를 사용하는 것이 좋습니다. 해상도를 제어하지 않는 것은 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md)의 많은 항목 중 하나입니다.
+> 따라서 원하는 결과를 얻는 데 실제로 필요한 *가장 낮은 해상도*&#x200B;를 사용하는 것이 좋습니다. 해상도를 제어하지 않는 것은 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)의 많은 항목 중 하나입니다.
 
 >[!NOTE]
 >
-> [함수 그래프](../../function-graphs/function-graphs.md)에서 `$size` 및 `$sizelog2` [시스템 변수](../../function-graphs/variables/system-variables/system-variables.md)는 노드 또는 그래프의 현재 해상도와 일치하는 Float2 값을 각각 원시 픽셀 수 또는 2의 거듭제곱으로 반환합니다.\
+> [함수 그래프](../../function-graphs/function-graphs.md)에서 `$size` 및 `$sizelog2` [시스템 변수](../../function-graphs/variables/system-variables/system-variables.md)는 노드 또는 그래프의 현재 해상도와 일치하는 부동2 값을 각각 원시 픽셀 수 또는 2의 거듭제곱으로 반환합니다.\
 > 예를 들어 1024\*512 이미지의 경우 `$size`은(는) `(1024,512)`을(를) 반환하고 `$sizelog2`은(는) `(10,9)`을(를) 반환합니다.
 
 ## 상대 크기
@@ -94,7 +92,7 @@ Output Size 속성이 *Relative to...* [inheritance 메서드](../../compositing
 
 * 그래프: *부모에 대한 상대*
 * 노드: *입력 기준* - 이 경우 노드의 [기본 입력](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)에서 상속된 값이 사용됩니다.
-* [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드: *절대* - 이유를 알려면 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md) 페이지와 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md)을 참조하세요
+* [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드: *절대* - 이유를 알려면 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md) 페이지와 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)을 참조하세요
 
 해당 항목을 클릭하여 노드 또는 그래프의 속성을 표시한 다음 [속성](../../interface/properties/properties.md) 패널에서 <b>기본 매개 변수</b> 섹션의 <b>출력 크기</b> 속성을 찾습니다. 상속 방법 드롭다운 메뉴를 클릭하고 원하는 상속 방법을 선택합니다.
 
@@ -155,7 +153,7 @@ Output Size 속성이 *Relative to...* [inheritance 메서드](../../compositing
 
 위에서 해상도가 체인의 중간에서 훨씬 더 높게 이동하여 마스터에 의해 정의된 것보다 훨씬 더 높은 출력 해상도를 얻는 문제가 표시됩니다.
 
-이 문제는 [변환 2D](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) 노드에서 상대 수정자 3으로 인해 발생하여 출력이 8배 큽니다.
+이 문제는 [2D 변환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md) 노드에서 상대 수정자 3으로 인해 발생하여 출력이 8배 큽니다.
 
 **![(틱)](output-size.resources/check.svg) 솔루션**
 

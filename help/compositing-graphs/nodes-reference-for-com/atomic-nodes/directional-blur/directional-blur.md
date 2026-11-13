@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: 방향 흐림 노드를 사용하여 동작 흐림 효과 및 줄무늬 효과를 만들기 위해 특정 방향으로 흐림 효과를 적용할 수 있습니다.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 방향성 흐림 효과
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -83,7 +83,7 @@ ht-degree: 8%
 
 |  |  |
 | --- | --- |
-| <b>입력</b> *회색 음영/색상* [기본](../../../../glossary/glossary.md) | 처리할 이미지. |
+| <b>입력</b> *회색 음영/색상* [기본](../../../../learning-tutorials/essentials/glossary/glossary.md#primary-input) | 처리할 이미지. |
 
 
 ## 예

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/3d-view/scene-browser.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/scene-browser.html"
 breadcrumb-title: ""
 description: '[장면 브라우저]를 사용하여 뷰포트에서 3D 장면 요소, 재질 및 개체를 탐색하고 관리합니다.'
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 장면 브라우저
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -20,9 +20,9 @@ ht-degree: 1%
 
 3D 뷰의 장면 브라우저에는 장면의 모든 요소와 해당 계층 구조가 나열됩니다.
 
-개체를 선택하고 가시성을 전환하며 [장면 재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)할 재질을 선택할 수 있는 컨트롤을 제공합니다.
+개체를 선택하고 가시성을 전환하며 [장면 재정의](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)할 재질을 선택할 수 있는 컨트롤을 제공합니다.
 
-Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openusd.org/release/index.html)을(를) 사용하므로 해당 용어와 개념은 장면 트리에서 찾을 수 있습니다.
+Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openusd.org/release/index.html)을(를) 사용하므로 해당 용어와 개념이 장면 트리에서 찾을 수 있습니다.
 
 [3D 보기 장면 도구 모음](../../../interface/3d-view/3d-view.md)에서 전용 토글 버튼 ![](scene-browser.resources/sceneBrowser-toggleButton.png)을(를) 클릭하여 표시합니다.
 
@@ -38,7 +38,7 @@ Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openu
 
 개체는 장면의 루트까지 다른 개체의 부모로 지정됩니다. 부모 개체에는 자식 목록을 확장하거나 축소하는 데 사용되는 화살표 단추가 있습니다.
 
-환경, 카메라, 조명, `Mesh` 개체 및 재질 [재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)를 선택하면 [속성](../../../interface/properties/properties.md) 도크에서 표시하고 편집할 수 있는 속성이 일부 개체에 있습니다.
+환경, 카메라, 조명, `Mesh` 개체 및 재질 [재정의](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)를 선택하면 [속성](../../../interface/properties/properties.md) 도크에서 표시하고 편집할 수 있는 속성이 일부 개체에 있습니다.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -53,7 +53,7 @@ Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openu
 
 * <b>경로:</b> 장면에 있는 개체의 전체 경로입니다.
 * <b>TypeName:</b> 개체의 USD 형식입니다.
-* <b>설명서:</b> USD 장면 요소로 개체에 대한 자세한 정보입니다.
+* <b>설명서:</b> USD 장면 요소인 개체에 대한 자세한 정보입니다.
 
 메시에는 꼭지점 수, 얼굴 수 및 UV 수와 같은 추가 정보가 있습니다.
 
@@ -67,7 +67,7 @@ Designer이 로드된 장면에 일부 개체를 추가합니다. Designer에서
 
 조명, 카메라 및 환경 메뉴에서 &#39;편집 ...&#39; 작업을 사용하는 경우 장면에 다른 조명, 카메라 또는 환경이 있는지에 관계없이 편집 중인 개체입니다.
 
-이러한 개체는 [내보낼](../../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) 때 장면에 포함됩니다.
+이러한 개체는 [내보낼](../../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) 때 장면에 포함됩니다.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -114,9 +114,9 @@ Designer이 로드된 장면에 일부 개체를 추가합니다. Designer에서
 
 모든 환경 조명(DomeLight)의 가시성은 다른 개체와 동일한 방식으로 활성화 및 비활성화할 수 있습니다.
 
-환경 조명이 비활성화된 경우 장면에 대한 조명 기여도도 비활성화됩니다.
+환경 조명이 비활성화되면 장면에 대한 조명 기여도 비활성화됩니다.
 
-둘 이상의 환경 조명을 사용하는 경우 조명 기여도는 *누적*&#x200B;됩니다.
+두 개 이상의 환경 조명을 사용하도록 설정한 경우 해당 조명 기여도는 *누적*&#x200B;됩니다.
 
 ![장면 브라우저 - 환경 표시 여부 전환](scene-browser.resources/sceneBrowser-toggleEnvLights.gif "장면 브라우저 - 환경 표시 여부 전환"){zoomable="yes"}
 
@@ -136,9 +136,9 @@ Designer이 로드된 장면에 일부 개체를 추가합니다. Designer에서
 
 Designer에서 나열하는 재질은 장면 트리에서 하나 이상의 메시에 사용되는 재질 개체입니다.
 
-이러한 재질을 [재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)하면 Designer에서 숫자로 접미사를 붙여 사본이 만들어집니다.
+이러한 재질을 [재정의](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)하면 Designer에서 숫자로 접미사를 붙여 사본이 만들어집니다.
 
-재정의된 재질은 상황별 메뉴에서 추가 항목을 제공합니다. &#39;[연결된 재질](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)&#39; 하위 메뉴에는 이 재질을 재정의하는 데 사용할 수 있는 다른 모든 사용 가능한 재질이 나열됩니다.
+재정의된 재질은 상황별 메뉴에서 추가 항목을 제공합니다. &#39;[연결된 재질](../../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)&#39; 하위 메뉴에는 이 재질을 재정의하는 데 사용할 수 있는 다른 모든 사용 가능한 재질이 나열됩니다.
 
 </td>
 <td style="border: 0;" valign="top">

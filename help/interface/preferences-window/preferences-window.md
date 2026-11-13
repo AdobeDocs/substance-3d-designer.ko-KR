@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/preferences-window.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
+breadcrumb-title: ""
 description: Substance 3D Designer의 환경 설정 창에 액세스하여 애플리케이션 설정 및 비헤이비어를 사용자 정의합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 환경 설정
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
-
 ---
-
 
 # 환경 설정 창
 
@@ -61,8 +59,8 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>경로 저장/내보내기</b>  *기본값: 마지막 경로* | 제안된 저장/내보내기 경로가 마지막으로 선택한 경로인지 [SBS 패키지](../../getting-started/overview/overview.md)의 경로인지 확인합니다. 마지막으로 선택한 경로는 세션 전체에 저장됩니다. |
-| <b>임시 폴더</b>  *기본값: 시스템 OS에 따른 경로* | 그래프의 이미지 데이터가 할당된 메모리 풀(<b>메모리 > 이미지 캐시</b> 아래 참조)을 초과하면 오버플로된 데이터가 디스크에 기록됩니다. 이 설정을 사용하면 오버플로된 이미지 캐시 데이터가 기록되는 위치를 정의할 수 있습니다.   이 위치는 마지막 수동 저장 이후 최신 수정 사항이 있는 현재 열려 있는 SBS 패키지의 복사본을 저장하는 데에도 사용됩니다. |
+| <b>경로 저장/내보내기</b>  *기본값: 마지막 경로* | 제안된 저장/내보내기 경로가 마지막으로 선택한 경로인지 [SBS 패키지](../../getting-started/overview/overview.md)의 경로인지 결정합니다. 마지막으로 선택한 경로는 세션 전체에 저장됩니다. |
+| <b>임시 폴더</b>  *기본값: 시스템 OS에 따른 경로* | 그래프의 이미지 데이터가 할당된 메모리 풀(<b>메모리 > 이미지 캐시</b> 아래 참조)을 초과하면 오버플로된 데이터가 디스크에 기록됩니다. 이 설정을 사용하면 오버플로된 이미지 캐시 데이터가 기록되는 위치를 정의할 수 있습니다.   이 위치는 마지막 수동 저장 이후 최신 수정 사항이 있는 현재 열려 있는 SBS 패키지 사본을 저장하는 데도 사용됩니다. |
 
 ### 메모리
 
@@ -78,7 +76,7 @@ ht-degree: 1%
 | <b>메모리 예산</b>  *기본값: 자동* | 이 할당은 전체 시스템 메모리 풀의 약 75%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
 
 디스크에 쓰는 것은 시스템 메모리에 쓰는 것보다 *크기가 느린*&#x200B;입니다. 따라서 넘치는 데이터를 임시 폴더에 기록해야 하므로 그래프 렌더링 시간이 *기하급수적으로 증가*&#x200B;합니다.\
-이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
+이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
 
 #### 작업 스케줄러
 
@@ -97,7 +95,7 @@ ht-degree: 1%
 
 ### 자동 백업
 
-자동 저장 기능은 기본적으로 포함되며, 이 기능은 설정된 시간에 열려 있는 [SBS 패키지](https://docs.substance3d.com/display/DRAFTDESIGNER/.Overview+vDraftVersion)의 현재 상태 복사본을 만듭니다. 자동 저장은 SBS 패키지 위치의 <b>.autosave</b> 폴더에 저장됩니다.
+자동 저장 기능은 기본적으로 포함되며, 이 기능은 설정된 기간에 열려 있는 [SBS 패키지](https://docs.substance3d.com/display/DRAFTDESIGNER/.Overview+vDraftVersion)의 현재 상태 복사본을 만듭니다. 자동 저장은 SBS 패키지 위치의 <b>.autosave</b> 폴더에 저장됩니다.
 
 |  |  |
 | --- | --- |
@@ -105,7 +103,7 @@ ht-degree: 1%
 | <b>최신 버전 수</b>  *기본값: 6* | 지정된 시간에 보관할 최대 자동 저장 수입니다. |
 
 최대 버전 수에 도달하면 최신 백업에서 가장 오래된 백업이 삭제됩니다.\
-자동 저장은 원래 SBS 패키지 위치로 이동한 후&#x200B;*연 후*&#x200B;해야 합니다. 현재 위치에서 *열지 않아야* 합니다.
+자동 저장은 원래 SBS 패키지 위치로 이동한 후&#x200B;*연 후* 열어야 합니다. 현재 위치에서 *열지 않아야* 합니다.
 
 ### SBSAR 파일 게시 및 보내기
 
@@ -127,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
+> 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
 
 ## 프로젝트
 
@@ -148,9 +146,9 @@ ht-degree: 1%
 |  |  |
 | --- | --- |
 | <b>그래프를 열 때 모든 노드 축소판 자동 계산</b>  *기본값: 선택됨* | 선택하면 그래프를 로드할 때 모든 노드 축소판을 자동으로 렌더링합니다. |
-| <b>그래프를 열 때 2D 보기에서 출력 보기</b>  *기본값: 선택됨* | 선택하면 첫 번째 그래프 출력이 해당 그래프를 열 때 [2D 보기](../../interface/2d-view/2d-view.md)에 자동으로 표시됩니다. 또한 스트림의 일부인 모든 노드를 해당 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
+| <b>그래프를 열 때 2D 보기에서 출력 보기</b>  *기본값: 선택됨* | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)에서 첫 번째 그래프 출력이 자동으로 표시됩니다. 또한 스트림의 일부인 모든 노드를 해당 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
 | <b>새로 만든 합성 노드를 자동으로 표시</b>  *기본값: 선택됨* | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)가 자동으로 업데이트되어 새로 만든 노드의 출력을 표시합니다. |
-| <b>색상/회색조 변환 노드 자동 삽입</b>  *기본값: 선택 취소됨* | 선택하면 *특정 노드를 배치*&#x200B;하여 적절한 변환을 수행하여 색상/회색 음영 연결 유형의 불일치를 자동으로 해결합니다.   *회색 음영* 출력(회색 커넥터)이 *색상* 입력(노란색 커넥터)에 연결되면 [그레이디언트 맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다.   *색상* 출력(노란색 커넥터)이 *회색 음영* 입력(회색 커넥터)에 연결되면 [회색 음영 변환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다. |
+| <b>색상/회색조 변환 노드 자동 삽입</b>  *기본값: 선택 취소됨* | 선택하면 *특정 노드를 배치*&#x200B;하여 적절한 변환을 수행하여 색상/회색 음영 연결 유형의 불일치를 자동으로 해결합니다.   *회색 음영* 출력(회색 커넥터)이 *색상* 입력(노란색 커넥터)에 연결되면 [그레이디언트 맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다.   *색상* 출력(노란색 커넥터)이 *회색 음영* 입력(회색 커넥터)에 연결되면 [회색 음영 전환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다. |
 | <b>컨텍스트에서 그래프 편집 사용</b>  *기본값: 선택 취소됨* | 기본적으로 노드를 마우스 오른쪽 단추로 클릭하여 [인스턴스 노드](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)에서 참조하는 그래프를 열고 <b>참조 열기</b>를 선택하면 해당 그래프가 *격리된 상태로* 로드되고 편집됩니다.   이 옵션을 선택하면 현재 그래프에서 인스턴스 *에 전달된 정보를 사용하여 인스턴스*&#x200B;에서 참조하는 그래프를 편집할 수 있습니다. 이렇게 하려면 인스턴스 노드를 마우스 오른쪽 단추로 클릭하고 <b>컨텍스트에서 참조 열기</b>를 선택하거나 Ctrl+E 키 입력을 사용합니다.   즉, 인스턴스 그래프는 인스턴스 그래프의 컨텍스트에서 편집할 수 있습니다. 이 기능은 작업 중인 그래프에서 편집 내용을 확인하는 데 매우 유용합니다. 아래의 예를 참조하십시오.  **참고:** 컨텍스트 편집을 사용할 때 [그래프 속성](../../compositing-graphs/graph-parameters/graph-parameters.md)에서 <b>미리 보기</b> 및 <b>사전 설정</b> 탭이 *비활성화*&#x200B;됩니다. |
 
 <table>
@@ -178,20 +176,20 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>기본적으로 숨겨진 환경</b>  *기본값: 선택됨* | [환경](../../interface/3d-view/3d-view.md) 기본 표시 여부 설정을 결정합니다. 숨겨지면 3D 보기의 배경이 *단색*&#x200B;으로 바뀝니다. |
-| <b>뷰포트 크기 조절</b>  *기본값: 자동* | 시스템에서 디스플레이 비율을 사용할 때 3D 뷰의 렌더링 해상도 비율을 제어합니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>자동</i>: 렌더링 해상도는 <i>크기 조정</i> 디스플레이 해상도를 기반으로 합니다.</li> <li data-preserve-html="true"><i>없음</i>: 렌더링 해상도는 <i>네이티브</i> 디스플레이 해상도를 기반으로 합니다.</li> </ul> |
+| <b>기본적으로 숨겨진 환경</b>  *기본값: 선택됨* | [환경](../../interface/3d-view/3d-view.md) 기본 표시 여부 설정을 결정합니다. 숨겨지면 3D 보기 배경이 *단색*&#x200B;으로 바뀝니다. |
+| <b>뷰포트 크기 조절</b>  *기본값: 자동* | 시스템에서 디스플레이 비율을 사용할 때 3D 보기 렌더링 해상도의 비율을 제어합니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>자동</i>: 렌더링 해상도는 <i>크기 조정</i> 디스플레이 해상도를 기반으로 합니다.</li> <li data-preserve-html="true"><i>없음</i>: 렌더링 해상도는 <i>네이티브</i> 디스플레이 해상도를 기반으로 합니다.</li> </ul> |
 
 ### OpenGL
 
 |  |  |
 | --- | --- |
-| <b>샘플 수</b>  *기본값: 64* | 3D 뷰 셰이더의 샘플 테이블 크기에 영향을 줍니다. 값이 높을수록 성능이 저하되는 대신 이미지 품질이 향상됩니다.  **참고:** 셰이더 샘플 테이블은 시스템의 GPU 및 OS의 영향을 받기도 합니다. |
+| <b>샘플 수</b>  *기본값: 64* | 3D 보기 셰이더의 샘플 테이블 크기에 영향을 줍니다. 값이 높을수록 성능이 저하되는 대신 이미지 품질이 향상됩니다.  **참고:** 셰이더 샘플 테이블은 시스템의 GPU 및 OS의 영향을 받기도 합니다. |
 
 ## 베이커
 
 |  |  |
 | --- | --- |
-| <b>GPU 광선 추적</b>  *기본값: 선택됨* | 선택하면 [호환 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing)에 대해 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU의 DXR 강제 사용</li> </ul> |
+| <b>GPU 광선 추적</b>  *기본값: 선택됨* | 선택하면 [호환 베이커](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing)의 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU에서 DXR 강제 사용</li> </ul> |
 
 ## 라이브러리
 
@@ -205,9 +203,9 @@ ht-degree: 1%
 
 모든 그래프 유형의 노드에 대해 단축키를 할당할 수 있습니다. [Substance 그래프](../../compositing-graphs/substance-compositing-graphs.md), [Substance 함수 그래프](../../function-graphs/function-graphs.md) 및 [FX-맵 그래프](../../function-graphs/fxmaps/fxmaps.md).
 
-모든 노드에는 단축키(사용자 정의 라이브러리 노드 포함)를 할당할 수 있습니다. 동일한 단축키를 다른 그래프 유형에 할당할 수 있습니다. 기본적으로 할당된 단축키가 없습니다. 원하는 대로 언제든지 단축키를 사용자 정의할 수 있습니다.
+모든 노드에는 단축키(사용자 정의 라이브러리 노드)를 할당할 수 있습니다. 동일한 단축키를 다른 그래프 유형에 할당할 수 있습니다. 기본적으로 할당된 단축키가 없습니다. 원하는 대로 언제든지 단축키를 사용자 정의할 수 있습니다.
 
-다른 노드 바로 가기 또는 기본 제공 프로그램 바로 가기와 충돌하는 경우 항목이 강조 표시되고 경고가 표시됩니다. 충돌이 해결될 때까지 바로 가기에는 *효과가 없습니다*.
+다른 노드 단축키 또는 기본 제공 프로그램 단축키와 충돌하는 경우 해당 항목이 강조 표시되고 경고가 표시됩니다. 충돌이 해결될 때까지 단축키는 *영향을 받지 않습니다*.
 
 >[!IMPORTANT]
 >

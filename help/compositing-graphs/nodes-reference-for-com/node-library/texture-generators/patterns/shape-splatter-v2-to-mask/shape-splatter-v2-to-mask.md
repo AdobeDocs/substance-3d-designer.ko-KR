@@ -1,13 +1,11 @@
 ---
 title: 마스킹할 모양 스플래터 v2
 description: Designer > Substance 합성 그래프 > Substance 합성 그래프의 노드 참조 > 노드 라이브러리 > 생성기 > 패턴 > 마스킹할 모양 스프터 v2
-source-git-commit: f688c618b01d3ca8059e67cf0797268e44e94b17
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '621'
 ht-degree: 0%
-
 ---
-
 
 # 마스킹할 모양 스플래터 v2
 
@@ -24,7 +22,7 @@ ht-degree: 0%
 
 ## 설명
 
-[모양 스플래터 v2](../shape-splatter-v2/shape-splatter-v2.md) Height에서 생성된 모양의 선택 영역에서 마스크를 계산합니다.<br><br>사용 가능한 옵션에는 임의 선택뿐만 아니라 고유 식별자 및/또는 재질 ID/패턴 ID*에 의한 모양의 범위 선택도 포함됩니다.<br><br>모양은 <i>Height 혼합</i>에서 [모양 스플래터 v2](../shape-splatter-v2/shape-splatter-v2.md) 노드에 의해 배경 노드로 사전 마스킹됩니다.<br>배경과 선택하지 않은 모양이 모두 완전히 검정색입니다. (즉, 0)<br><br><b>*:</b> 모양 스플래터 UVW 입력에서 검색된 값 중 하나는 모양 스플래터 v2 그리드 아틀라스:<br>- <i>SDF/프리미티브</i>에 사용된 <b>모양 유형</b>에 따라 재질 ID 또는 패턴 ID입니다. 재질 ID<br>- <i>패턴 입력/노드:</i> 패턴 ID, 즉 목록/아틀라스의 패턴 인덱스입니다.
+[모양 스플래터 v2](../shape-splatter-v2/shape-splatter-v2.md) Height에서 생성된 모양의 선택 영역에서 마스크를 계산합니다.<br><br>사용 가능한 옵션에는 임의 선택뿐만 아니라 고유한 식별자 및/또는 재질 ID/패턴 ID*에 의한 모양의 범위 선택도 포함됩니다.<br><br>모양은 배경 노드와의 <i>Height 블렌드</i>에서 [모양 스플래터 v2](../shape-splatter-v2/shape-splatter-v2.md) 노드로 사전 마스킹됩니다.<br>배경과 선택하지 않은 모양이 모두 완전히 검정색입니다. (즉, 0)<br><br><b>*:</b> 모양 스플래터 UVW 입력에서 검색된 값 중 하나는 모양 스플래터 v2 그리드 아틀라스:<br>- <i>SDF/프리미티브</i>에 사용된 <b>모양 유형</b>에 따라 재질 ID 또는 패턴 ID입니다. 재질 ID<br>- <i>패턴 입력/노드:</i> 패턴 ID, 즉 목록/아틀라스의 패턴 인덱스입니다.
 
 </td>
 </tr>
@@ -40,9 +38,9 @@ ht-degree: 0%
 
 >[!TIP]
 > 
-> [**&#39;Rusty bolt&#39;** 재료 샘플](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample)을(를) 사용하여 모양 스플래터 v2 노드를 시작할 수 있습니다.
+> [**&#39;Rusty bolt&#39;** 재료 샘플](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample)을(를) 사용하여 모양 스플래터 v2 노드를 시작할 수 있습니다.
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 
@@ -50,7 +48,7 @@ ht-degree: 0%
 
 |                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |:----------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>Splatter UVW</b> *색상* | <b>R</b> - 모양의 UV 구성 요소<br><b>G</b> - 모양의 UV 구성 요소<br><b>B</b> - 모양의 Height. (W)<br><b>A</b> - 압축된 데이터:<br> - <i>정수 부분:</i> 모양의 고유 식별자입니다. (ID)<br> - <i>분수 부분:</i>은(는) <b>모양 유형</b>에 따라 다릅니다. 재질 ID(SDF/기본 형식인 경우), 패턴 ID*(패턴 입력/그리드 아틀라스인 경우).<br><br><b>*:</b> 패턴 ID는 목록/아틀라스에 있는 모양의 인덱스입니다. |
+| <b>Splatter UVW</b> *색상* | <b>R</b> - 모양의 UV 구성 요소<br><b>G</b> - 모양의 UV 구성 요소<br><b>B</b> - 모양의 Height. (W)<br><b>A</b> - 압축된 데이터:<br> - <i>정수 부분:</i> 모양의 고유 식별자. (ID)<br> - <i>분수 부분:</i>은(는) <b>모양 유형</b>에 따라 다릅니다. 재질 ID(SDF/기본 형식인 경우), 패턴 ID*(패턴 입력/그리드 아틀라스인 경우).<br><br><b>*:</b> 패턴 ID는 목록/아틀라스에 있는 모양의 인덱스입니다. |
 
 <a name="outputs"></a>
 

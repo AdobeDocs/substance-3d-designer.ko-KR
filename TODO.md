@@ -1,7 +1,7 @@
 ---
-source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
-source-wordcount: '243'
+source-wordcount: '259'
 ht-degree: 4%
 ---
 # 도도
@@ -41,6 +41,10 @@ ht-degree: 4%
 
 * [WIP] &#39;키보드 단축키&#39; 페이지 업데이트 및 완료
 
+## 변경 사항
+
+* [스플라인을 사용한 작업](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)을 재구성하여 스플라인의 우선 순위를 지정합니다.
+
 ## 수정 사항
 
 * [overview.md](help/getting-started/overview/overview.md)에서 아이콘 크기 수정
@@ -55,12 +59,18 @@ ht-degree: 4%
 
 - SBS 파일 다운로드 차단(질문 [여기](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379)) 이해
 - 공개적으로 게시하거나 ToC에 포함하지 않고 페이지를 실시간 테스트하는 방법 이해
-- 샘플 목록에 대한 탐색기 필터링 옵션: Microsite? ([예](https://experienceleague.adobe.com/ko/tools/campaign-error-codes))
+- 샘플 목록에 대한 탐색기 필터링 옵션: Microsite? ([예](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
 - 빌드 샘플 항목 자동화
   - 파일에서 메타데이터 인제스트 (JSON, YAML, ...)
   - 인라인 썸네일(확대하려면 클릭)
   - 샘플 항목의 복잡도 표시자
 - 샘플 작성자에게 SBS 유효성 검사 도구 제공
 - 3D 에셋(활성 구독 포함)에서 다운로드 가능한 SBS 파일 언급
+
+### 추가
+
+* 랜딩 페이지
+* &#39;새로운 기능&#39; 섹션
+* &#39;기능&#39; 섹션(?)
 
 용어집 마이크로사이트?

@@ -1,13 +1,11 @@
 ---
 title: 색상 설정
 description: SDF 장면 재질의 기본 색상을 설정합니다.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '89'
 ht-degree: 2%
-
 ---
-
 
 # 색상 설정
 
@@ -34,14 +32,14 @@ SDF 장면 재질의 기본 색상을 설정합니다.
 
 >[!INFO]
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 입력
 
 |                            |                                  |
 |----------------------------|----------------------------------|
 | <b>SDF 장면</b> *부동* | 입력 SDF 장면입니다. |
-| <b>기본 색상</b> *Float3* | 설정할 RGB 기본 색상 값입니다. |
+| <b>기본 색상</b> *부동3* | 설정할 RGB 기본 색상 값입니다. |
 
 
 
