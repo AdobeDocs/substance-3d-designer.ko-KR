@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 환경 설정
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
@@ -76,7 +76,7 @@ ht-degree: 1%
 | <b>메모리 예산</b>  *기본값: 자동* | 이 할당은 전체 시스템 메모리 풀의 약 75%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
 
 디스크에 쓰는 것은 시스템 메모리에 쓰는 것보다 *크기가 느린*&#x200B;입니다. 따라서 넘치는 데이터를 임시 폴더에 기록해야 하므로 그래프 렌더링 시간이 *기하급수적으로 증가*&#x200B;합니다.\
-이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
+이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
 
 #### 작업 스케줄러
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
+> 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
 
 ## 프로젝트
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substance 그래프에서 상속
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -128,7 +128,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 >[!WARNING]
 >
 > SBSAR(Substance 3D 에셋 파일)에 패키지를 게시할 때 상위 경로가 *그대로 적용*&#x200B;됩니다. 즉, 매개 변수를 *Absolute* 상속 메서드에 설정하면 해당 매개 변수가 게시된 에셋의 현재 값에 *잠금*&#x200B;됩니다.\
-> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
+> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
 
 ### 직접 편집
 

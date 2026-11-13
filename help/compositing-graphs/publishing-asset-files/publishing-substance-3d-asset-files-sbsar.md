@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substance 3D 자산 파일(SBSAR) 게시
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -30,7 +30,7 @@ Substance 그래프를 게시할 때는 다음 사항에 유의하는 것이 좋
 
 * 개별 [Substance 그래프](../../compositing-graphs/substance-compositing-graphs.md)가 아닌 모든 콘텐츠가 포함된 <b> 패키지를 게시</b>합니다. 그런 다음 Substance 3D 에셋을 사용하면 이 패키지 내의 모든 Substance 그래프에서 콘텐츠를 생성할 수 있습니다.
 * 게시된 패키지는 <b>완전히 독립 실행형</b>입니다. 필요한 모든 리소스가 파일에 포함됩니다. 즉, SBS 파일보다 공유하기가 훨씬 쉽습니다.
-* Substance 3D 에셋의 출력은 <b>완전 동적</b>일 수 있습니다. [해상도가 설정되지 않았습니다. 노출된 매개 변수를 수정할 수 있습니다.](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) 그러나 그래프 편집은 더 이상 불가능합니다.
+* Substance 3D 에셋의 출력은 <b>완전 동적</b>일 수 있습니다. [해상도가 설정되지 않았습니다. 노출된 매개 변수를 수정할 수 있습니다.](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) 그러나 그래프 편집은 더 이상 불가능합니다.
 * Substance 3D 에셋은 Designer 외부, 모든 Adobe Substance 3D 제품, Adobe Dimension 및 [Substance 통합](https://experienceleague.adobe.com/ko/docs/substance-3d/ecosystem/home)이 포함된 다른 모든 애플리케이션에서 사용할 수 있습니다.
 * 게시가 [내보내기](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)와 다릅니다. 차이점을 잘 이해했는지 확인하세요.
 

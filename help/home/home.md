@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substance 3D Designer 사용 안내서
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '650'
 ht-degree: 89%
@@ -22,7 +22,7 @@ ht-degree: 89%
 
 [Substance 3D Designer](https://www.adobe.com/kr/products/substance3d-designer.html)는 재질 제작 소프트웨어입니다. 이 기능을 사용하면 노드 그래프를 사용하여 프로시저 패턴 및 노이즈에서 텍스처를 생성하고 비트맵을 조작할 수 있습니다.
 
-Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? [용어집](../learning-tutorials/essentials/glossary/glossary.md)으로 이동하여 알아보세요.
+Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? [용어집](../glossary/glossary.md)으로 이동하여 알아보세요.
 
 이 안내서에서 답하지 않은 질문이 있는 경우 [커뮤니티 지원 포럼](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer)에서 물어보세요. PBR에 대해 자세히 알아보려면 [Physically Based Rendering 안내서](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)를 다운로드할 수도 있습니다.
 
@@ -66,7 +66,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? [용�
 
 ## Substance 그래프
 
-* [Substance 그래프 주요 개념](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+* [Substance 그래프 주요 개념](../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
 * [Substance 그래프 만들기](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
 * [매개변수 노출](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
 * [그래프 매개변수](../compositing-graphs/graph-parameters/graph-parameters.md)

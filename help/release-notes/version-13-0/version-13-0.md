@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 버전 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Substance 3D Designer의 이번 13.0.0 릴리스는 엄청난 양의 새로운 �
 * [자유 곡선 도구](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md)은(는) 스플라인을 생성 및 조정하고 이미지를 매핑, 분산 또는 뒤틀기 위해 사용할 수 있는 노드의 컬렉션입니다.
 * [패스 도구](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)는 마스크에서 윤곽선을 세그먼트 목록 형태로 추출한 다음 편집하고 개선할 또 다른 노드 집합입니다.
 
-이러한 모든 노드는 많은 가능성을 제공하며 많은 크리에이티브 응용 프로그램을 가질 것입니다. [패스 및 자유 곡선 도구 작업](../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대한 섹션을 살펴보고 이 도구 집합에 익숙해지도록 이해하기 위한 중요한 개념에 대해 알아보세요.
+이러한 모든 노드는 많은 가능성을 제공하며 많은 크리에이티브 응용 프로그램을 가질 것입니다. [패스 및 자유 곡선 도구 작업](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대한 섹션을 살펴보고 이 도구 집합에 익숙해지도록 이해하기 위한 중요한 개념에 대해 알아보세요.
 
 ![스플라인을 사용하는 재질](version-13-0.resources/Splines.png "스플라인을 사용하는 재질")
 

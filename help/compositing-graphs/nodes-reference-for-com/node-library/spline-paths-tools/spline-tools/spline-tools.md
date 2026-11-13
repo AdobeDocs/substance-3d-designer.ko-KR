@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 자유 곡선 도구
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
+> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
 
 ## 노드 목록
 

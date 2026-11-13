@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 버전 15.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1894'
 ht-degree: 0%
@@ -53,16 +53,16 @@ ht-degree: 0%
 
 ## 컨텍스트의 에셋 에디션
 
-재질 작업을 할 때 [특정 3D 장면의 컨텍스트에서 미리 볼 수 있습니다](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md). 그래서 모든 텍스처, 카메라 및 조명과 함께 전체 장면을 가져오고 렌더링할 수 있는 가능성을 추가했습니다. 그리고 이 장면이 MaterialX 셰이더를 참조하는 경우 래스터라이저를 사용하여 올바르게 렌더링됩니다!
+재질 작업을 할 때 [특정 3D 장면의 컨텍스트에서 미리 볼 수 있습니다](../../working-with-3d-scenes/working-with-3d-scenes.md). 그래서 모든 텍스처, 카메라 및 조명과 함께 전체 장면을 가져오고 렌더링할 수 있는 가능성을 추가했습니다. 그리고 이 장면이 MaterialX 셰이더를 참조하는 경우 래스터라이저를 사용하여 올바르게 렌더링됩니다!
 
 ![Designer에서 로드되고 렌더링된 USD 장면](version-15-0.resources/feature_2.png)
 
-가져오고 나면 메시(SHIFT+클릭 또는 장면 브라우저 덕분에)를 선택하고 [재질을 재정의](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)하여 장면에서 작업할 수 있습니다. 그러면 다음을 수행할 수 있습니다.
+가져오고 나면 메시(SHIFT+클릭 또는 장면 브라우저 덕분에)를 선택하고 [재질을 재정의](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)하여 장면에서 작업할 수 있습니다. 그러면 다음을 수행할 수 있습니다.
 
 * 그래프를 만들거나 로드하여 장면 재질에 적용합니다.
-* [텍스처를 추출](../../learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md)하여 기존 재질을 새 그래프로 조정합니다.
+* [텍스처를 추출](../../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)하여 기존 재질을 새 그래프로 조정합니다.
 
-마지막으로 3d 장면을 편집한 후에는 원본 파일의 새 레이어로 [내보내기](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)하여 데이터가 손실되지 않도록 할 수 있습니다(USD 형식만 해당).
+마지막으로 3d 장면을 편집한 후에는 원본 파일의 새 레이어로 [내보내기](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md)하여 데이터가 손실되지 않도록 할 수 있습니다(USD 형식만 해당).
 
 마지막으로 이제 FBX 및 OBJ에서 이미 사용 가능한 형식 외에도 USD(+ usda, usdc, usdz), STL, PLY 및 GLTF 등 가져오기 및 내보내기에 대해 더 많은 3d 형식이 지원됩니다.
 

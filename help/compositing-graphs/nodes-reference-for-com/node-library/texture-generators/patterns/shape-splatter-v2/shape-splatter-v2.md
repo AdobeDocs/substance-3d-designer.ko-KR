@@ -1,7 +1,7 @@
 ---
 title: 모양 튀김 v2
 description: Designer > Substance 합성 그래프 > Substance 합성 그래프의 노드 참조 > 노드 라이브러리 > 생성기 > 패턴 > 모양 스프터 v2
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '4234'
 ht-degree: 0%
@@ -39,9 +39,9 @@ ht-degree: 0%
 
 >[!TIP]
 >
-> [**&#39;Rusty bolt&#39;** 재료 샘플](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample)을(를) 사용하여 모양 스플래터 v2 노드를 시작할 수 있습니다.
+> [**&#39;Rusty bolt&#39;** 재료 샘플](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample)을(를) 사용하여 모양 스플래터 v2 노드를 시작할 수 있습니다.
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 

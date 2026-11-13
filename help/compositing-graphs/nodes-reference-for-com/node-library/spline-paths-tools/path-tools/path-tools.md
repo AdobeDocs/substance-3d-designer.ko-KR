@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 패스 도구
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
+> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
 > 
 > 고급 사용자를 위해 [패스 형식 사양](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)에서는 패스의 데이터를 컬러 이미지로 인코딩하는 방법을 설명하고 이 데이터를 직접 조작하기 위한 팁을 제공합니다.
 

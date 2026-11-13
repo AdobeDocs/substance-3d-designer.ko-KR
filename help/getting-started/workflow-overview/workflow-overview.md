@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 워크플로우 개요
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -46,7 +46,7 @@ Designer에서 작업하는 것은 Photoshop과 같은 다른 2D 이미지 편�
 작업 체인의 모든 노드에는 최종 결과에 영향을 미치는 버튼, 슬라이더, 설정을 조정할 수 있는 몇 가지 형태의 컨트롤이 있습니다.\
 하위 그래프를 만들거나 Substance 파일을 다른 애플리케이션으로 내보내려는 경우, 다른 사용자가 완전히 고유한 제어판으로 그래프를 조정하고 수정할 수 있도록 자신의 &quot;제어판&quot;을 만들 수 있습니다.
 
-사용자 지정 매개 변수 [여기](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
+사용자 지정 매개 변수 [여기](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)의 일반적인 개념에 대해 알아보거나, 깊이에서 더 나아가 [매개 변수 노출을 시작](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하십시오.
 
 ## 그래프 유형
 
