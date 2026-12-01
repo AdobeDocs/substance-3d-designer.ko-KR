@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
 breadcrumb-title: ""
 description: HSL 노드를 사용하여 색상 조작 및 교정을 위한 텍스처의 색조, 채도 및 밝기를 조정합니다.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: HSL](hsl.resources/comp_hsl_1.png "Atomic node: HSL"){width="100%"}
+![Atomic node: HSL](../atomic-nodes.resources/comp_hsl.png "Atomic node: HSL"){width="200px"}
 
 <b>내부:</b> 원자 노드
 

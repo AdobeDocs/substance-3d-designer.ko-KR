@@ -3,16 +3,46 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 4790fe9a3e4ad3a136dd903aac71df90bc792ef2
 workflow-type: tm+mt
-source-wordcount: '1905'
+source-wordcount: '1992'
 ht-degree: 21%
 ---
 
 # Substance 3D Designer {#using}
 
 + [사용 안내서](/help/home/home.md)
++ {hide-from-toc}학습 및 자습서{#learning-tutorials}
+  + [학습 허브](/help/learning-tutorials/learning-hub.md)
+  + [시작](/help/learning-tutorials/getting-started/getting-started.md)
+  + 기본 사항{#essentials}
+    + 주요 개념{#key-concepts}
+      + [Substance 그래프 주요 개념](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+    + 모범 사례{#best-practices}
+      + [모범 사례](/help/learning-tutorials/essentials/best-practices/best-practices.md)
+      + [파일 크기 축소 지침](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+      + [그래프 만들기 에티켓](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+      + [성능 최적화 지침](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
+    + [용어집](/help/learning-tutorials/essentials/glossary/glossary.md)
+    + [샘플](/help/learning-tutorials/all-samples/all-samples.md)
+  + 워크플로{#workflows}
+    + [작업 과정 안내서](/help/learning-tutorials/workflows/workflows.md)
+    + 3D 장면 작업{#working-with-3d-scenes}
+      + [3D 장면 작업](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [장면 재질 재정의](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [재질 값 및 텍스처 추출](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [장면 내보내기](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [스플라인을 사용한 작업](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [SDF 함수 작업](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [용어집](/help/glossary/glossary.md)
++ {hide-from-toc}시작하기 전에{#before-you-start}
+  + [시작하기 전에](/help/before-you-start/before-you-start.md)
+  + [활성화 및 라이선스](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [시스템 요구 사항](/help/before-you-start/system-requirements/system-requirements.md)
+  + 개요{#overview}
+    + [개요](/help/before-you-start/overview/overview.md)
+    + [패키지란 무엇입니까? (.sbs 파일)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [워크플로우 개요](/help/before-you-start/workflow-overview/workflow-overview.md)
 + 시작{#getting-started}
   + [시작](/help/getting-started/getting-started.md)
   + [활성화 및 라이선스](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -46,6 +76,7 @@ ht-degree: 21%
       + [프레임](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [주석](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [고정](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
+  + {hide-from-toc}[키보드 바로 가기](/help/interface/shortcuts/shortcuts.md)
   + 라이브러리{#library}
     + [라이브러리](/help/interface/the-library/the-library.md)
     + [사용자 정의 컨텐츠 및 필터 관리](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -75,6 +106,8 @@ ht-degree: 21%
     + [벡터 그래픽 - SVG 리소스](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [벡터 편집 도구](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D 장면 리소스](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + {hide-from-toc}[Photoshop 파일 가져오기](/help/resources/psd-resource/psd-resource.md)
+  + {hide-from-toc}[Illustrator 파일 가져오기](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - 모양 eXchange 형식](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [글꼴 리소스](/help/resources/font-resource/font-resource.md)
   + [종속성 경고](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -764,6 +797,7 @@ ht-degree: 21%
 + 릴리스 정보{#release-notes}
   + [릴리스 정보](/help/release-notes/release-notes.md)
   + [모든 변경 사항](/help/release-notes/all-changes/all-changes.md)
+  + {hide-from-toc}[버전 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [버전 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [버전 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [버전 15.0](/help/release-notes/version-15-0/version-15-0.md)

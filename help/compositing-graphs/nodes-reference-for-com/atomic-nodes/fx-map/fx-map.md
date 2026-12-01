@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: FX-Map 노드를 사용하여 텍스처에 함수 그래프를 적용하여 프로시저 패턴 및 효과를 만들 수 있습니다.
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: FX-Map](fx-map.resources/fxmap.png "Atomic node: FX-Map"){width="100%"}
+![Atomic node: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Atomic node: FX-Map"){width="200px"}
 
 <b>내부:</b> 원자 노드
 
@@ -65,7 +66,7 @@ FX-Map은 이미지나 패턴 입력을 반복해서 복제 및 세분화할 수
 | <b>배경</b> *부동/부동4* | 결과를 합성할 배경 시작 색상을 설정합니다. |
 | <b>렌더링 영역</b> *부동4* | FX 맵의 각 면에 대해 시작 픽셀 범위를 설정하여 [FX 맵] 효과를 설정할 수 있습니다. |
 | <b>타일링 영역</b> *부동4* | FX-맵의 타일링 거리를 오프셋할 수 있습니다. |
-| <b>외부 도태</b> *부울* | 표준 범위를 벗어나는 패턴을 [컬링](../../../../glossary/glossary.md)하여 최적화를 수행합니다. |
+| <b>외부 도태</b> *부울* | 표준 범위를 벗어나는 패턴을 [컬링](../../../../learning-tutorials/essentials/glossary/glossary.md#c)하여 최적화를 수행합니다. |
 | <b>거칠음</b> *부동* | 깊이 및 불투명도 승수로 작동합니다. FX-맵 혼합 프로세스에 바이어스를 적용합니다. |
 | <b>전역 불투명도</b> *부동* | FX-맵 출력의 전체 불투명도를 설정합니다. |
 
@@ -84,3 +85,10 @@ FX-Map은 이미지나 패턴 입력을 반복해서 복제 및 세분화할 수
 ## 예
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## 샘플 프로젝트
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
 breadcrumb-title: ""
 description: 2D 변환 노드를 사용하여 평행 이동, 회전 및 비율 조정을 비롯한 2D 변형을 텍스처에 적용합니다.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 2D 변환
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -22,7 +23,7 @@ ht-degree: 5%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: 2D 변환](transformation-2d.resources/comp_transformation_1.png "Atomic node: 2D 변환"){width="100%"}
+![Atomic node: 2D 변환](../atomic-nodes.resources/comp_transformation.png "Atomic node: 2D 변환"){width="200px"}
 
 <b>내부:</b> 원자 노드
 
@@ -47,14 +48,14 @@ Photoshop의 변환(Ctrl-T) 또는 Substance 3D Painter의 2D 매핑 조작기�
 
 이것은 매우 유용하고 널리 적용되는 노드로서 타일링을 증가시키고, 특정 위치에 타일링을 제거하고, 이미지를 배치하거나, 입력을 분쇄하는 등의 작업을 할 수 있습니다.
 
-그러나 특정 응용 프로그램에 대해 완벽한 일치는 될 수 없으므로 다음 노드가 관심 있을 수 있습니다. [Safe](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/safe-transform/safe-transform.md), &lbrace;non-Square[Quad](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/non-square-transform/non-square-transform.md), &lbrace;quad[&#x200B; 및 &lbrace;quad&lbrace;trapezoid](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/trapezoid-transform/trapezoid-transform.md).[&#128279;](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/quad-transform/quad-transform.md)
+그러나 특정 응용 프로그램에 대해 완벽한 일치는 될 수 없으므로 다음 노드가 관심 있을 수 있습니다. [Safe](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/safe-transform/safe-transform.md), {non-Square[Quad](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/non-square-transform/non-square-transform.md), {quad[ 및 {quad{trapezoid](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/trapezoid-transform/trapezoid-transform.md).[](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/quad-transform/quad-transform.md)
 
 
 >[!TIP]
 >
 > 타일링 비활성화
 > 
-> &#39;타일링 모드&#39; [기본 매개 변수](../../../../glossary/glossary.md)의 [상속 메서드](../../../../glossary/glossary.md)를 &#39;절대&#39;로 설정한 다음 매개 변수 값을 &#39;타일링 없음&#39;으로 설정할 수 있습니다.
+> &#39;타일링 모드&#39; [기본 매개 변수](../../../../learning-tutorials/essentials/glossary/glossary.md#b)의 [상속 메서드](../../../../learning-tutorials/essentials/glossary/glossary.md#i)를 &#39;절대&#39;로 설정한 다음 매개 변수 값을 &#39;타일링 없음&#39;으로 설정할 수 있습니다.
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +70,8 @@ Photoshop의 변환(Ctrl-T) 또는 Substance 3D Painter의 2D 매핑 조작기�
 | --- | --- |
 | <b>변환 행렬</b> *부동4* | 직접 편집을 위해 기본 매트릭스 변환을 엽니다. 회전 및 배율 조정을 변경할 수 있습니다. 2D 보기의 gizmo를 통해 조정할 수도 있습니다.   경고: 뷰와 직접 관련이 없으며 단계에 적용할 수 있는 상대 조정입니다. |
 | <b>오프셋</b> *부동2* | 이미지의 2D 변위를 정의합니다. 위치 또는 오프셋을 변경할 수 있습니다. 2D 보기의 gizmo를 통해 조정할 수도 있습니다.   2D 보기 출력과 직접 관련이 있습니다. |
-| <b>맵 모드</b> *정수* | 수동 [mipmap](../../../../glossary/glossary.md) 수준으로 전환할 수 있습니다. 이 수준은 텍스처 필터링을 사용하여 이미지의 아티팩트를 줄입니다. |
-| <b>밉맵 레벨</b> *정수* | 사용할 [mipmap](../../../../glossary/glossary.md) 수준을 설정합니다.     *Mipmap 모드가 &#39;수동&#39;으로 설정된 경우 사용 가능* |
+| <b>맵 모드</b> *정수* | 수동 [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m) 수준으로 전환할 수 있습니다. 이 수준은 텍스처 필터링을 사용하여 이미지의 아티팩트를 줄입니다. |
+| <b>밉맵 레벨</b> *정수* | 사용할 [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m) 수준을 설정합니다.     *Mipmap 모드가 &#39;수동&#39;으로 설정된 경우 사용 가능* |
 | <b>매트 색상</b> *부동4* | 변형 타일링을 비활성화할 때 배경으로 사용되는 색상입니다. 즉, 변환 입력이 출력의 영역을 포함하지 않을 때 사용되는 색입니다.   RGBA 색상으로 작업하는 경우 투명하게 만들 수 있습니다. |
 | <b>필터링</b> *정수* | 사용된 다운샘플링 방법을 설정합니다. 밉맵 레벨이 감소하는 경우 특히 잘 작동하지 않습니다. |
 
