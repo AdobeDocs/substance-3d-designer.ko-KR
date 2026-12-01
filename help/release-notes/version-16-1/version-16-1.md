@@ -51,7 +51,7 @@ ht-degree: 0%
 
 ### 더 매끄러운 인터랙션
 
-검색도 다시 적용되었습니다. [검색 막대](../../interface/the-graph-view/node-finder/node-finder.md)가 이제 그래프의 오른쪽 위 모서리에 있는 **항상 가까이에**이고 유사 항목 검색은 더 관련성이 높은 결과를 반환합니다.
+검색도 다시 적용되었습니다. [검색 막대](../../interface/the-graph-view/node-finder/node-finder.md)가 이제 그래프의 오른쪽 위 모서리에 있는 **항상 가까이에**&#x200B;이고 유사 항목 검색은 더 관련성이 높은 결과를 반환합니다.
 또한 삶의 질이 약간 향상되어 일상적인 그래프 편집 속도가 더 빨라집니다.
 
 * 바로 가기로 추가된 노드는 이제 **커서 위치**&#x200B;에 만들어집니다.
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 [MaterialX](https://materialx.org/)은(는) 풍부한 자료 및 외관 개발 콘텐츠를 표현하기 위한 개방형 표준으로, DCC, 게임 엔진 및 렌더러 전반에서 광범위하게 지원되며 USD을 통해 휴대할 수 있습니다.
 
-Designer 16.0](../version-16-0/version-16-0.md#openpbr-support)에 도입된 [OpenPBR 지원에 따라 이제 **Substance 그래프를 MaterialX 재질로 내보내기**&#x200B;할 수 있습니다. Designer에서 재질을 만든 다음 몇 번의 클릭만으로 MaterialX 파이프라인으로 가져올 수 있습니다.
+Designer 16.0[&#128279;](../version-16-0/version-16-0.md#openpbr-support)에 도입된 OpenPBR 지원에 따라 이제 **Substance 그래프를 MaterialX 재질로 내보내기**&#x200B;할 수 있습니다. Designer에서 재질을 만든 다음 몇 번의 클릭만으로 MaterialX 파이프라인으로 가져올 수 있습니다.
 
 <img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-materialx-render.png" alt="Designer에서 MaterialX로 내보내고 다른 애플리케이션에서 렌더링한 재질" />
 
