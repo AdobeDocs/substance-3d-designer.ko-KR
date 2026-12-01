@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Substance 3D Designer을 사용하여 노드 기반의 워크플로로 프로시저 재질, 텍스처 및 3D 에셋을 제작하는 방법에 대해 알아봅니다.
 helpx_creative_field: ""

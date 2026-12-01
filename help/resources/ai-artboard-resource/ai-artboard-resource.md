@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer은 Adobe Illustrator 파일(`.ai`)의 아트보드를 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md)(으)로 추출할 수 있도록 지원합니다.
 
-[아트보드](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)는 Illustrator 파일의 개별 캔버스입니다. 각 아트보드는 별도의 비트맵 리소스로 추출됩니다.
+[아트보드](https://helpx.adobe.com/kr/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)는 Illustrator 파일의 개별 캔버스입니다. 각 아트보드는 별도의 비트맵 리소스로 추출됩니다.
 
 </td>
 </tr>

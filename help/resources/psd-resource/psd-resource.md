@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer에서는 Adobe Photoshop 파일(`.psd`)의 캔버스 및 레이어를 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md)(으)로 추출할 수 있습니다.
 
-[레이어](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)는 Photoshop 파일에 있는 아트워크의 개별 구성 요소입니다. 각 레이어는 별도의 비트맵 리소스로 추출됩니다.
+[레이어](https://helpx.adobe.com/kr/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)는 Photoshop 파일에 있는 아트워크의 개별 구성 요소입니다. 각 레이어는 별도의 비트맵 리소스로 추출됩니다.
 
 </td>
 </tr>

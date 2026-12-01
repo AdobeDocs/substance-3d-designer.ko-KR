@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes.html"
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/working-with-3d-scenes.html"
 breadcrumb-title: ""
 description: Substance 3D Designer에서 3D 장면을 가져와 편집하고 사용하여 재질을 미리 보고 테스트하는 방법을 살펴보세요.
 helpx_creative_field: ""
@@ -21,7 +21,7 @@ ht-degree: 0%
 
 ![3D 장면 작업](working-with-3d-scenes.resources/workingWith3DScenes.png "3D 장면 작업"){zoomable="yes"}
 
-Designer을 사용하면 컨텍스트에서 재질 작업을 위해 [3D 장면](../../essentials/glossary/glossary.md#0-9)을 로드할 수 있습니다. 3D 장면에 지원되는 파일 형식 목록을 [여기](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)에서 찾을 수 있습니다.
+Designer을 사용하면 컨텍스트에서 재질 작업을 위해 [3D 장면](../../essentials/glossary/glossary.md#0-9)을 로드할 수 있습니다. 3D 장면에 지원되는 파일 형식 목록을 [여기](https://experienceleague.adobe.com/ko/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)에서 찾을 수 있습니다.
 
 컨텍스트에서 작업하려면 장면의 [재질](../../essentials/glossary/glossary.md#m) 중 하나를 [재정의](overriding-scene-materials/overriding-scene-materials.md)하여 Designer에서 작성된 재질로 바꾸는 작업이 포함됩니다.\
 Designer에서 사용할 수 있는 Substance 그래프 템플릿을 사용하거나 3D 장면의 재질에서 [값 및 텍스처 추출](extracting-materials/extracting-materials.md)을 시작점으로 사용하여 처음부터 시작할 수 있습니다.

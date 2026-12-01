@@ -42,7 +42,7 @@ Designer 작업을 위한 관련 용어 및 정의 컬렉션입니다.
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/kr/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 PBR(Physically Based Rendering)과 재질 제작 시 해당 원칙을 적용하는 방법을 완전히 이해합니다.
 
