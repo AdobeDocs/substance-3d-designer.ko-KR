@@ -10,7 +10,8 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: SVG](svg.resources/comp_svg_1.png "Atomic node: SVG"){width="100%"}
+![Atomic node: SVG](../atomic-nodes.resources/comp_svg.png "Atomic node: SVG"){width="200px"}
 
 <b>내부:</b> 원자 노드
 
@@ -57,12 +58,12 @@ ht-degree: 0%
 > 이 노드는 외부 리소스에 종속되므로 해당 노드를 사용할 때 유의해야 할 몇 가지 사항이 있습니다.
 > 
 > * SVG 노드는 색상이나 회색 음영을 반환할 수 있지만 리소스가 회색 음영 벡터인 경우에도 기본적으로 색상으로 설정됩니다. 이는 그래프 성능과 복잡성에 영향을 줄 수 있으므로 필요한 경우 항상 &#39;회색 음영&#39; [색상 모드](#parameters)로 전환해야 합니다.
-> * SVG 노드를 삭제해도 [패키지](../../../../glossary/glossary.md)에서 [SVG 리소스](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)가 삭제되지 않습니다. [탐색기](../../../../interface/the-explorer-window/the-explorer-window.md)에서 수동으로 삭제해야 합니다.
-> * SVG 모양은 모양/다각형으로 [테셀레이션](../../../../glossary/glossary.md)한 다음 Substance 그래프에 비트맵으로 사용하기 위해 *래스터화*&#x200B;합니다. 이러한 작업에 사용되는 기술은 윤곽선과 같은 여러 벡터 속성을 지원하지 않습니다. [여기](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)에서 이러한 제한 사항에 대해 자세히 알아보세요.
+> * SVG 노드를 삭제해도 [패키지](../../../../learning-tutorials/essentials/glossary/glossary.md#p)에서 [SVG 리소스](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)가 삭제되지 않습니다. [탐색기](../../../../interface/the-explorer-window/the-explorer-window.md)에서 수동으로 삭제해야 합니다.
+> * SVG 모양은 모양/다각형으로 [테셀레이션](../../../../learning-tutorials/essentials/glossary/glossary.md#t)한 다음 Substance 그래프에 비트맵으로 사용하기 위해 *래스터화*&#x200B;합니다. 이러한 작업에 사용되는 기술은 윤곽선과 같은 여러 벡터 속성을 지원하지 않습니다. [여기](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)에서 이러한 제한 사항에 대해 자세히 알아보세요.
 
 >[!WARNING]
 >
-> SVG 모양은 모양/다각형으로 [테셀레이션](../../../../glossary/glossary.md)한 다음 Substance 그래프에 비트맵으로 사용하기 위해 *래스터화*&#x200B;합니다.
+> SVG 모양은 모양/다각형으로 [테셀레이션](../../../../learning-tutorials/essentials/glossary/glossary.md#t)한 다음 Substance 그래프에 비트맵으로 사용하기 위해 *래스터화*&#x200B;합니다.
 > 
 > 이러한 작업에 사용되는 기술은 윤곽선과 같은 여러 벡터 속성을 지원하지 않습니다.
 > 

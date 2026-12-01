@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designer에서 다양한 합성 효과와 텍스처를 결합하는 데 사용할 수 있는 혼합 모드에 대해 알아봅니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blend > Blending modes
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 혼합 모드
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 989234054615406114d2f7664ebee6f8c86f4bf2
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
-
 ---
-
 
 # 혼합 모드
 
@@ -116,8 +115,8 @@ ht-degree: 2%
 
 ## 소프트 라이트
 
-소프트 라이트 혼합 모드는 전경색의 밝기에 따라 미세한 더 밝거나 더 어두운 결과를 만듭니다.
+[소프트 라이트 혼합] 모드는 전경색의 밝기에 따라 미세한 더 밝거나 더 어두운 결과를 만듭니다.
 
-50% 이상의 명도를 포함하는 혼합 색상은 배경 픽셀을 밝게 하고 50% 미만의 명도를 포함하는 색상은 배경 픽셀을 어둡게 합니다.
+50% 이상의 밝기를 가진 혼합 색상은 배경 픽셀을 밝게 하고 50% 미만의 밝기를 가진 색상은 배경 픽셀을 어둡게 합니다.
 
 ![혼합 모드: 소프트 라이트](blending-modes-description.resources/image2015-8-20-9-42-32.png "혼합 모드: 소프트 라이트"){zoomable="yes"}

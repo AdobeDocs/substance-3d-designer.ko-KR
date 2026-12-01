@@ -10,10 +10,11 @@ helpx_tags: ""
 title: 원자성 노드
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
-ht-degree: 12%
+ht-degree: 13%
 ---
 
 # 원자성 노드
@@ -22,18 +23,18 @@ ht-degree: 12%
 
 [라이브러리](../../../interface/the-library/the-library.md)에 있는 다른 모든 Substance 그래프 노드는 원자 노드로 만들어집니다. 해당 노드를 최하위 수준으로 세분화해야 합니다.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Atomic node: 비트맵](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Atomic node: 비트맵](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [비트맵](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-[![Atomic node: Blend](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
+[![Atomic node: 혼합](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
 [혼합](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
@@ -62,7 +63,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -73,7 +74,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![원자 노드: 엠보스](atomic-nodes.resources/comp_emboss.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
+[![Atomic node: 엠보스](atomic-nodes.resources/comp_emboss.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
 
 [엠보스](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
 
@@ -102,7 +103,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -174,7 +175,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![원자 노드: 픽셀 프로세서](atomic-nodes.resources/comp_pixelprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
+[![Atomic node: 픽셀 프로세서](atomic-nodes.resources/comp_pixelprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
 
 [픽셀 프로세서](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
 
@@ -182,7 +183,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![Atomic node: 채널 재편성](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Atomic node: 채널 재편성](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [채널 셔플](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -214,7 +215,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![Atomic node: 변환 2D](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
+[![Atomic node: 2D 변환](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
 [2D 변환](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
@@ -222,11 +223,11 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Atomic node: Uniform color](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
+[![Atomic node: 균일 색상](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 
 [균일 색상](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 
@@ -247,12 +248,8 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -262,28 +259,28 @@ ht-degree: 12%
 
 Substance 그래프에 여러 가지 방법으로 원자 노드를 만들 수 있습니다.
 
-### <b>노드 팔레트</b>
+### 노드 팔레트
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 이 노드 팔레트는 [그래프 보기 도구 모음](../../../interface/the-graph-view/the-graph-view.md)에 있으며 원자 노드에 쉽게 액세스할 수 있습니다. 노드를 클릭하거나 그래프에서 끌기만 하면 됩니다.
 
 이 단추를 사용하여 팔레트를 전환합니다. ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>노드 메뉴</b>
+### 노드 메뉴
 
 그래프 보기에서 *스페이스바* 또는 *Tab*&#x200B;을 누르면 검색 가능한 노드 목록이 표시되고 기본적으로 모든 원자 노드가 나열됩니다.
 
 검색 필드를 사용하면 [자신의 콘텐츠](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)(추가된 경우)를 포함하여 [라이브러리의 다른 모든 노드](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md)를 찾아볼 수 있습니다.
 
-### <b>그래프 상황별 메뉴</b>
+### 그래프 컨텍스트 메뉴
 
 그래프를 마우스 오른쪽 버튼으로 클릭하고 &#39;노드 추가&#39; 하위 메뉴로 이동하여 원자 노드 목록에 액세스합니다.
 
-### <b>라이브러리</b>
+### 라이브러리
 
 [라이브러리](../../../interface/the-library/the-library.md)의 &#39;Atomic nodes&#39; 범주가 모든 atomic 노드를 호스팅합니다. Substance 그래프로 드래그 앤 드롭할 수 있습니다.
 
-### <b>키보드 바로 가기</b>
+### 바로 가기 키
 
 [사용자 고유의 키보드 단축키](../../../interface/preferences-window/preferences-window.md)를 정의하여 원자 노드를 포함한 그래프의 모든 노드를 즉시 만들 수 있습니다.

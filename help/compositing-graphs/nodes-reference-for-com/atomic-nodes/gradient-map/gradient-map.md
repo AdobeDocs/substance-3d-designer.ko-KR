@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
-description: 색상화 및 효과를 위해 그레이디언트 경사를 사용하여 회색 음영 값을 색상에 매핑하려면 [그레이디언트 맵] 노드를 사용합니다.
+description: 색상화 및 효과를 위해 그레이디언트 경사를 사용하여 회색 음영 값을 색상에 매핑하려면 그레이디언트 맵 노드를 사용합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Gradient map
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 그레이디언트 맵
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![원자 노드: 그레이디언트 맵](gradient-map.resources/comp_gradient_1.png "원자 노드: 그레이디언트 맵"){width="100%"}
+![원자 노드: 그레이디언트 맵](../atomic-nodes.resources/comp_gradient.png "원자 노드: 그레이디언트 맵"){width="200px"}
 
 <b>내부:</b> 원자 노드
 
@@ -62,7 +63,7 @@ ht-degree: 2%
 그레이디언트 맵 노드의 <b>속성</b>에서 다음과 같은 방법으로 열 수 있습니다.
 
 * <b>그레이디언트 편집기</b> 단추에서 LMB를 클릭합니다.
-* 그레이디언트 막대의 핀에서 LMB 를 두 번 클릭합니다. 그러면 클릭한 핀의 값을 직접 편집할 수 있도록 그레이디언트 편집기에서 해당 핀이 자동으로 선택됩니다.
+* 그레이디언트 막대의 핀에서 [LMB]를 두 번 클릭합니다. 그러면 클릭한 핀이 그레이디언트 편집기에서 자동으로 선택되어 값을 직접 편집할 수 있습니다.
 
 ![그레이디언트 편집기](gradient-map.resources/image2017-2-17-16-13-5.png "그레이디언트 편집기")
 

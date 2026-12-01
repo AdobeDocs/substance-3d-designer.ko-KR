@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 그래디언트(동적)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '313'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Gradient dynamic](gradient-dynamic.resources/comp_dyngradient_1.png "Atomic node: Gradient dynamic"){width="100%"}
+![Atomic node: Gradient dynamic](../atomic-nodes.resources/comp_dyngradient.png "Atomic node: Gradient dynamic"){width="200px"}
 
 <b>내부:</b> 원자 노드
 
