@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 패스 및 자유 곡선 도구를 사용하여 그래프에서 프로시저 패턴과 유기적인 모양을 만드는 방법을 살펴보세요.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: 패스 자유 곡선 도구 작업
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ ht-degree: 0%
 
 이 두 가지 설정 중 하나를 권장 상태로 변경하면 성능이 크게 향상됩니다.
 
-![라이브러리의 경로 도구](working-with-path-and-spline-tools.resources/PathsTools.jpg "라이브러리의 경로 도구")
+![라이브러리의 경로 도구](working-with-path-and-spline-tools.resources/PathsTools.jpg "라이브러리의 경로 도구"){align="center" width="80%" zoomable="yes"}
 
 ## 경로 도구
 
@@ -96,11 +96,11 @@ ht-degree: 0%
 또는 [패스에 마스크 적용](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) 노드를 사용하여 회색 음영 이미지에서 패스를 추출할 수 있습니다.\
 이는 현재 복잡한 모양을 만드는 유일한 방법이며 [Substance 그래프 노드](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)의 전체 라이브러리를 활용하여 패스로 변환될 모양을 만들 수 있습니다.
 
-![경로 생성 노드](working-with-path-and-spline-tools.resources/paths_generation.png "경로 생성 노드"){width="600px"}
+![경로 생성 노드](working-with-path-and-spline-tools.resources/paths_generation.png "경로 생성 노드"){align="center" width="80%" zoomable="yes"}
 
 ### 패스 편집
 
-[경로 2D&rbrace;경로 1&rbrace;, &lbrace;2 경로 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
+[경로 2D}경로 1}, {2 경로 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)[](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
 
 [패스 선택](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md) 노드를 사용하여 인덱스 또는 길이별로 패스를 선택하여 원하지 않는 패스를 제거할 수도 있습니다.
 
@@ -136,7 +136,7 @@ ht-degree: 0%
 
 <b>마스크 > 패스에 마스크 > 스플라인에 패스</b>
 
-![스플라인으로 패스](working-with-path-and-spline-tools.resources/paths_to_spline.png "스플라인으로 패스")
+![스플라인으로 패스](working-with-path-and-spline-tools.resources/paths_to_spline.png "스플라인으로 패스"){align="center" width="80%" zoomable="yes"}
 
 ### 경로 형식 사양
 
@@ -145,7 +145,7 @@ ht-degree: 0%
 
 이 사양을 사용하여 이 형식을 사용하여 고유한 노드를 만들고 [패스 정점 프로세서](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) 노드를 최대한 활용할 수 있습니다.
 
-![라이브러리의 자유 곡선 도구](working-with-path-and-spline-tools.resources/SplineTools.jpg "라이브러리의 자유 곡선 도구")
+![라이브러리의 자유 곡선 도구](working-with-path-and-spline-tools.resources/SplineTools.jpg "라이브러리의 자유 곡선 도구"){align="center" width="80%" zoomable="yes"}
 
 ## 자유 곡선 도구
 
@@ -164,7 +164,7 @@ ht-degree: 0%
 
 ### 스플라인 편집
 
-[스플라인 2d&rbrace;스플라인 1&rbrace; 및 &lbrace;2 스플라인 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
+[스플라인 2d}스플라인 1} 및 {2 스플라인 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)[
 
 또한 인덱스로 패스를 선택하고 [스플라인 선택](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-select/spline-select.md) 노드를 사용하여 스플라인을 트리밍하여 원하지 않는 스플라인을 제거할 수 있습니다.
 
@@ -184,7 +184,7 @@ ht-degree: 0%
 
 이는 [스플라인 브리지(목록)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [스플라인 브리지 매퍼](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) 및 [스플라인 병합 목록](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)과 같이 스플라인을 함께 결합해야 하는 노드에 영향을 줍니다.
 
-![링크 만들기 모드로 스플라인 추가](working-with-path-and-spline-tools.resources/splines_link_modes.gif "링크 만들기 모드로 스플라인 추가")
+![링크 만들기 모드로 스플라인 추가](working-with-path-and-spline-tools.resources/splines_link_modes.gif "링크 만들기 모드로 스플라인 추가"){align="center" width="80%" zoomable="yes"}
 
 ### 스플라인 입력 및 출력
 
@@ -211,7 +211,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![스플라인 노드에서 출력 미리 보기](working-with-path-and-spline-tools.resources/spline_preview_output.png "스플라인 노드에서 출력 미리 보기")
+![스플라인 노드에서 출력 미리 보기](working-with-path-and-spline-tools.resources/spline_preview_output.png "스플라인 노드에서 출력 미리 보기"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### 세그먼트로 렌더링
 
@@ -228,7 +228,7 @@ ht-degree: 0%
 스플라인을 픽셀로 그리기 위해 도구 세트는 스플라인을 스플라인의 궤적을 따라 그려지는 선 또는 세그먼트로 단순화합니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![선분으로 렌더링된 스플라인](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "선분으로 렌더링된 스플라인")
 

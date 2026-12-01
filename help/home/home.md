@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Substance 3D Designer을 사용하여 노드 기반의 워크플로로 프로시저 재질, 텍스처 및 3D 에셋을 제작하는 방법에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -11,24 +11,24 @@ title: Substance 3D Designer 사용 안내서
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: 2932a9f9faa178cfeb1391fcf6701568c87d1302
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 47%
+source-wordcount: '267'
+ht-degree: 35%
 ---
 
 # Substance 3D Designer 사용 안내서
 
-![Substance 3D Designer 주 창](home.resources/ds-main-window.png "Substance 3D Designer 주 창")
+![Substance 3D Designer 주 창](home.resources/ds-main-window.png "Substance 3D Designer 주 창"){zoomable="yes"}
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="15%" style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
 ![Substance 3D Designer 아이콘](../assets/icons/ds-icon.png)
 
 </td>
-<td width="85%" style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
 [Substance 3D Designer](https://www.adobe.com/kr/products/substance3d-designer.html)은(는) **텍스처 그래프**&#x200B;를 사용하여 프로시저 패턴 및 노이즈에서 **노드를 생성**&#x200B;할 수 있는 재질 제작 소프트웨어입니다. 또한 3D 장면 시각화 및 **베이킹 텍스처**&#x200B;을 위한 강력한 솔루션도 포함했습니다.
 
@@ -36,13 +36,9 @@ ht-degree: 47%
 </tr>
 </table>
 
-Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자세한 내용은 [용어집](../learning-tutorials/essentials/glossary/glossary.md)을 참조하세요.
-
-이 안내서에서 답하지 않은 질문이 있는 경우 [커뮤니티 지원 포럼](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer)에서 물어보세요. PBR에 대해 자세히 알아보려면 [Physically Based Rendering 안내서](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)를 다운로드할 수도 있습니다.
-
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
@@ -52,7 +48,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 * [워크플로우 개요](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![학습 허브](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
@@ -69,13 +65,13 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![인터페이스](home.resources/home-interface-card.png)](../interface/interface.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [홈 화면](../interface/home-screen/home-screen.md)
 * [작업 영역 정렬](../interface/customizing-your-wor/customizing-your-workspace.md)
@@ -85,7 +81,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 * [그래프 보기](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [라이브러리](../interface/the-library/the-library.md)
 * [속성](../interface/properties/properties.md)
@@ -99,13 +95,13 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 </table>
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Substance 그래프](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [주요 개념](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
 * [그래프 만들기](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
@@ -115,7 +111,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 * [출력 크기](../compositing-graphs/output-size/output-size.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [값](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
 * [SBSAR로 게시](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
@@ -134,7 +130,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![리소스](home.resources/home-resources-card.png)](../resources/resources.md)
 
@@ -147,7 +143,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 * [종속성 경고](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![파이프라인 및 프로젝트 구성](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
@@ -163,7 +159,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![기술 문제](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
@@ -177,7 +173,7 @@ Designer에서 사용되는 단어나 개념이 익숙하지 않습니까? 자�
 * [사용자 인터페이스 문제](../technical-issues/user-interface-issues/user-interface-issues.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 ![커뮤니티](home.resources/home-our-community-card.png)
 

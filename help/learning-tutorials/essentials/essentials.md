@@ -2,7 +2,7 @@
 title: 필수 지식
 description: Designer > 학습 허브 > 필수 지식
 hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -42,12 +42,10 @@ Designer 작업을 위한 관련 용어 및 정의 컬렉션입니다.
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/kr/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 PBR(Physically Based Rendering)과 재질 제작 시 해당 원칙을 적용하는 방법을 완전히 이해합니다.
 
 </td>
 </tr>
 </table>
-
-
