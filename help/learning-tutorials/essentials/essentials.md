@@ -2,7 +2,7 @@
 title: 필수 지식
 description: Designer > 학습 허브 > 필수 지식
 hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -14,14 +14,14 @@ ht-degree: 0%
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![주요 개념](essentials.resources/essentials-key-concepts-card.png)](key-concepts/substance-graph-key-concepts.md)
 
 Designer에서 성공적으로 작업하려면 하위 그래프, 상속 및 매개 변수 노출과 같은 일부 핵심 개념을 올바르게 이해하고 있어야 합니다.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![모범 사례](essentials.resources/essentials-best-practices-card.png)](best-practices/best-practices.md)
 
@@ -33,16 +33,16 @@ Designer에서 성공적으로 작업하려면 하위 그래프, 상속 및 매�
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![용어집](essentials.resources/essentials-glossary-card.png)](glossary/glossary.md)
 
 Designer 작업을 위한 관련 용어 및 정의 컬렉션입니다.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/kr/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR 가이드](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 PBR(Physically Based Rendering)과 재질 제작 시 해당 원칙을 적용하는 방법을 완전히 이해합니다.
 
