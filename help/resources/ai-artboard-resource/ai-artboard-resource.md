@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Illustrator 파일 가져오기
 description: Designer > 리소스 > Illustrator 파일 가져오기
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator 파일 아이콘">
+![Illustrator 파일 아이콘](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer은 Adobe Illustrator 파일(`.ai`)의 아트보드를 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md)(으)로 추출할 수 있도록 지원합니다.
 
-[아트보드](https://helpx.adobe.com/kr/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)는 Illustrator 파일의 개별 캔버스입니다. 각 아트보드는 별도의 비트맵 리소스로 추출됩니다.
+[아트보드](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)는 Illustrator 파일의 개별 캔버스입니다. 각 아트보드는 별도의 비트맵 리소스로 추출됩니다.
 
 </td>
 </tr>

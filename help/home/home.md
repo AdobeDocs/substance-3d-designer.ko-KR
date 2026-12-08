@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Substance 3D Designer을 사용하여 노드 기반의 워크플로로 프로시저 재질, 텍스처 및 3D 에셋을 제작하는 방법에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Substance 3D Designer 사용 안내서
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 88a2bf21e97b81476a7a241c085cce21d88bd33d
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 35%
@@ -25,7 +24,7 @@ ht-degree: 35%
 <tr style="border: 0;">
 <td width="10%" style="border: 0;" valign="top">
 
-![Substance 3D Designer 아이콘](../assets/icons/ds-icon.png)
+![Substance 3D Designer 아이콘](../assets/icons/ds-icon.png){width="64"}
 
 </td>
 <td width="90%" style="border: 0;" valign="top">

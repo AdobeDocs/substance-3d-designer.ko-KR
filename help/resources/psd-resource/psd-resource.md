@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Photoshop 파일 가져오기
 description: Designer > 리소스 > Photoshop 파일 가져오기
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator 파일 아이콘">
+![Photoshop 파일 아이콘](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer에서는 Adobe Photoshop 파일(`.psd`)의 캔버스 및 레이어를 [비트맵 리소스](../../resources/bitmap-resource/bitmap-resource.md)(으)로 추출할 수 있습니다.
 
-[레이어](https://helpx.adobe.com/kr/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)는 Photoshop 파일에 있는 아트워크의 개별 구성 요소입니다. 각 레이어는 별도의 비트맵 리소스로 추출됩니다.
+[레이어](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)는 Photoshop 파일에 있는 아트워크의 개별 구성 요소입니다. 각 레이어는 별도의 비트맵 리소스로 추출됩니다.
 
 </td>
 </tr>
