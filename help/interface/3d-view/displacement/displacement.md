@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D 보기 - 변위 팝업
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 2%
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="vertical-align: top; border: 0">
         <td style="border: 0">
-            <p>3D 보기 도구 모음에서 사용할 수 있는 변위 팝업은 메시의 변위 및 테셀레이션에 대한 직접 컨트롤을 제공합니다.</p>
+            <p>3D 보기 도구 모음에서 사용할 수 있는 변위 팝업에서는 메시의 변위 및 테셀레이션을 직접 제어할 수 있습니다.</p>
             <p>세 가지 매개 변수가 있습니다.<ul>
                 <li>높이 비율</li>
                 <li>높이 수준</li>
@@ -36,7 +36,7 @@ ht-degree: 2%
 ## 높이 비율
 
 메시 정점의 수직을 따른 변위의 최대 거리(장면 단위)입니다.<br>
-Height 맵에서 값 1.0으로 이동한 거리입니다.
+이것은 높이 맵에서 값 1.0에 대해 이동한 거리입니다.
 
 Substance 그래프가 자료에 연결되어 있고 해당 그래프는 다음과 같은 [출력 노드](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)를 포함할 때
 <code>heightScale</code> 그러면 팝업에서 Height 크기 조정 매개 변수가 해당 재질에 대해 *사용 안 함*이 됩니다.
@@ -49,7 +49,7 @@ Substance 그래프가 자료에 연결되어 있고 해당 그래프는 다음�
 
 ## 높이 수준
 
-변위 Height의 *중간점*(으)로 사용되는 Height 맵의 회색 음영 값입니다.
+변위 Height의 *중간점*(으)로 사용되는 높이 맵의 회색 음영 값입니다.
 즉, 0.0 승격으로 사용되는 임계값입니다.
 
 이 임계값 미만의 값은 정점을 뒤로 변위시키고 임계값 이상의 값은 변위합니다.
@@ -67,7 +67,7 @@ Substance 그래프가 자료에 연결되어 있고 해당 그래프는 다음�
 
 ### 메쉬당
 
-[래스터라이저](../3d-renderers/3d-renderers.md#rasterizer) 또는 [GPU 패스트레이서](../3d-renderers/3d-renderers.md#gpu-pathtracer) 렌더러를 사용하는 경우 장면의 각 메시 개체에는 *분리된 개체가 있습니다*
+[래스터라이저](../3d-renderers/3d-renderers.md#rasterizer) 또는 [GPU 경로 추적기](../3d-renderers/3d-renderers.md#gpu-path-tracer) 렌더러를 사용하는 경우 장면의 각 메시 개체에는 *분리된 개체가 있습니다*
 세분 값입니다.
 
 하위 분할은 상황에 따라 다릅니다. *불균일한 Height 값*을 가진 서체만 표시되도록 최적화되었습니다.
@@ -93,7 +93,7 @@ Height 값 또는 텍스처.
 메시의 **와이어프레임**&#x200B;을 확인하여 쪽맞춤의 결과를 시각화할 수 있습니다.<br>
 각 렌더러의 와이어프레임 표시 단계는 다음과 같습니다.
 
-### 래스터라이저/GPU 패스트레이서
+### 래스터라이저/GPU 경로 추적기
 
 사용: <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **렌더러 설정**
  그런 다음 속성 도크에서 **렌더링 설정 > 진단 모드**(으)로 이동하고 **와이어프레임을 선택합니다

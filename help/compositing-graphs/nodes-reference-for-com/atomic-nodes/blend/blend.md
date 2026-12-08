@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend.html"
 breadcrumb-title: ""
 description: 합성 효과를 만드는 데 다양한 혼합 모드를 사용하여 두 텍스처를 혼합하려면 혼합 노드를 사용합니다.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 혼합
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -46,7 +45,7 @@ ht-degree: 8%
 </tr>
 </table>
 
-이 기능은 [Substance 3D Painter](https://www.adobe.com/kr/products/substance3d-painter.html) 또는 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html)에서 상위 레이어에 설정한 혼합 모드를 통해 서로 혼합되는 두 개의 레이어를 포함하는 것과 비슷합니다.
+이 기능은 [Substance 3D Painter](https://www.adobe.com/products/substance3d-painter.html) 또는 [Photoshop](https://www.adobe.com/ch_fr/products/photoshop/landpa.html)에서 상위 레이어에 설정한 혼합 모드를 통해 서로 혼합되는 두 개의 레이어를 포함하는 것과 비슷합니다.
 
 >[!TIP]
 >

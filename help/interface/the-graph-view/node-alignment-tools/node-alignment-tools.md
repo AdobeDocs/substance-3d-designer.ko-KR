@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
+breadcrumb-title: ""
 description: 노드 정렬 도구를 사용하여 그래프 보기에서 노드를 정리 및 정렬하면 보다 깔끔하고 읽기 쉬운 그래프가 표시됩니다.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The graph view > Node alignment tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 노드 정렬 도구
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: a43ec663c271976e3f472d62026083a04333a401
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '519'
 ht-degree: 1%
-
 ---
-
 
 # 노드 정렬 도구
 
@@ -46,26 +44,23 @@ ht-degree: 1%
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) 오른쪽:</b> 선택한 노드의 오른쪽을 가장 오른쪽 노드의 오른쪽에 맞춥니다.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: 왼쪽](node-alignment-tools.resources/node-alignment-left.gif "노드 정렬 도구: 왼쪽"){zoomable="yes"}
-
+![노드 정렬 도구: 왼쪽](node-alignment-tools.resources/node-alignment-left.gif "노드 정렬 도구: 왼쪽"){zoomable="yes"}\
 *왼쪽*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: 가운데](node-alignment-tools.resources/node-alignment-center.gif "노드 정렬 도구: 가운데"){zoomable="yes"}
-
+![노드 정렬 도구: 가운데](node-alignment-tools.resources/node-alignment-center.gif "노드 정렬 도구: 가운데"){zoomable="yes"}\
 *중앙*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: right](node-alignment-tools.resources/node-alignment-right.gif "노드 정렬 도구: right"){zoomable="yes"}
-
+![노드 정렬 도구: right](node-alignment-tools.resources/node-alignment-right.gif "노드 정렬 도구: right"){zoomable="yes"}\
 *오른쪽*
 
 </td>
@@ -80,26 +75,23 @@ ht-degree: 1%
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) 아래쪽:</b> 선택한 노드의 아래쪽을 가장 낮은 노드의 아래쪽에 맞춥니다.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: 위쪽](node-alignment-tools.resources/node-alignment-top.gif "노드 정렬 도구: 위쪽"){zoomable="yes"}
-
+![노드 정렬 도구: 위쪽](node-alignment-tools.resources/node-alignment-top.gif "노드 정렬 도구: 위쪽"){zoomable="yes"}\
 *상위*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: middle](node-alignment-tools.resources/node-alignment-middle.gif "노드 정렬 도구: middle"){zoomable="yes"}
-
+![노드 정렬 도구: middle](node-alignment-tools.resources/node-alignment-middle.gif "노드 정렬 도구: middle"){zoomable="yes"}\
 *중간*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![노드 정렬 도구: 아래쪽](node-alignment-tools.resources/node-alignment-bottom.gif "노드 정렬 도구: 아래쪽"){zoomable="yes"}
-
+![노드 정렬 도구: 아래쪽](node-alignment-tools.resources/node-alignment-bottom.gif "노드 정렬 도구: 아래쪽"){zoomable="yes"}\
 *아래쪽*
 
 </td>
@@ -112,7 +104,7 @@ ht-degree: 1%
 
 활성화되면, 노드는 선택 영역의 다른 노드와 충돌할 때까지 가능한 한 참조 위치로 이동합니다. 이렇게 하면 각 노드 사이에 하나의 중간 격자 셀의 여백을 갖는 선택된 축에 이들을 효과적으로 적층한다.
 
-![노드 정렬 도구: 스태킹](node-alignment-tools.resources/node-alignment-stacking.gif "노드 정렬 도구: 스태킹"){zoomable="yes"}
+![노드 정렬 도구: 스태킹](node-alignment-tools.resources/node-alignment-stacking.gif "노드 정렬 도구: 스태킹"){width="80%" zoomable="yes"}
 
 ## 분포
 
@@ -128,35 +120,33 @@ ht-degree: 1%
 
 선택한 노드의 전체 크기가 선택한 축에서 사용 가능한 공간보다 크면 겹침이 발생할 수 있습니다.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![노드 정렬 도구: 가로 분포](node-alignment-tools.resources/node-alignment-distribute-h.gif "노드 정렬 도구: 가로 분포"){zoomable="yes"}
-
+![노드 정렬 도구: 가로 분포](node-alignment-tools.resources/node-distribution-h.gif "노드 정렬 도구: 가로 분포"){zoomable="yes"}\
 *가로*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![노드 정렬 도구: 세로 분포](node-alignment-tools.resources/node-alignment-distribute-v.gif "노드 정렬 도구: 세로 분포"){zoomable="yes"}
-
+![노드 정렬 도구: 세로 분포](node-alignment-tools.resources/node-distribution-v.gif "노드 정렬 도구: 세로 분포"){zoomable="yes"}\
 *수직*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## 격자 물리기
 
 <b>스냅(S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> 작업은 왼쪽 위 모서리가 중간 격자의 가장 가까운 점에 놓이도록 선택한 각 노드를 이동합니다.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![노드 정렬 도구: 격자 물리기](node-alignment-tools.resources/node-alignment-snapping.gif "노드 정렬 도구: 격자 물리기"){zoomable="yes"}
 

@@ -1,8 +1,7 @@
 ---
 title: 모든 샘플
 description: 튜토리얼에 사용된 샘플 파일을 포함하여 Substance 3D Designer 팀에서 제작한 모든 샘플 프로젝트와 그래프를 찾습니다.
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 0%

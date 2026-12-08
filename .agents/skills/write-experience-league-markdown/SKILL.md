@@ -1,11 +1,11 @@
 ---
 name: write-experience-league-markdown
 description: |
-  Adobe Experience League에 게시된 [마크다운] 콘텐츠를 작성하기 위한 구문 규칙, 사용자 정의 확장 및 개선 사항입니다. 이 레포(또는 다른 Experience League 콘텐츠 레포)에서 도움말/ 제목, 링크, 이미지, 표, 메모/경고 블록, UICONTROL/DNL 태그, 비디오 임베드, 앵커 및 알려진 렌더링 함수와 같은 페이지를 만들거나 편집할 때마다 이 기술을 사용합니다. 출처: https://experienceleague.adobe.com/ko/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+  Adobe Experience League에 게시된 [마크다운] 콘텐츠를 작성하기 위한 구문 규칙, 사용자 정의 확장 및 개선 사항입니다. 이 레포(또는 다른 Experience League 콘텐츠 레포)에서 도움말/ 제목, 링크, 이미지, 표, 메모/경고 블록, UICONTROL/DNL 태그, 비디오 임베드, 앵커 및 알려진 렌더링 함수와 같은 페이지를 만들거나 편집할 때마다 이 기술을 사용합니다. 출처: https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Experience League 마크다운 작성
@@ -28,9 +28,9 @@ lint/link-check CI가 실패하거나 라이브 사이트에서 잘못 렌더링
 * 백슬래시(`\*`, `\_` 등)를 사용하여 리터럴 특수 문자를 이스케이프합니다.
 * 머리글/제목의 **앰퍼샌드**&#x200B;은(는) 다음과 같이 작성(`and`)하거나 인코딩해야 합니다.
   `&amp;` — 제목의 raw `&`이(가) 구문 분석을 중단할 수 있습니다.
-* 리터럴 텍스트(실제 HTML 아님)로 사용된 **꺾쇠 괄호**&#x200B;는 인코딩해야 합니다.
+* 리터럴 텍스트(실제 HTML 아님)로 사용된 **꺾쇠 괄호**는 인코딩해야 합니다.
   `<placeholder>` → `&lt;placeholder&gt;`입니다.
-* 워드 프로세서에서 붙여넣은 **스마트 따옴표**&#x200B;를 인코딩해야 합니다.
+* 워드 프로세서에서 붙여넣은 **스마트 따옴표**를 인코딩해야 합니다.
 리터럴 곱슬 문자: 왼쪽 이중 `&#8220;`, 오른쪽 이중 `&#8221;`,
 아포스트로피/오른쪽 싱글 `&#8217;`.
 
@@ -49,10 +49,9 @@ lint/link-check CI가 실패하거나 라이브 사이트에서 잘못 렌더링
 대상 `.md` 파일: `[Overview](../../overview.md)`.
 * 외부 참조는 **절대** URL이어야 합니다.
 * 다른 페이지의 머리글/범위에 연결: `#anchor-id`(예:
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * 페이지 내 앵커는 제목으로 선언되거나(자동 슬러그 처리됨)
-용어 바로 앞의 명시적 `<span id="anchor-id"></span>`(HTML)/`{: #anchor-id}`(마크다운) —
-이 리포지토리 전체에 사용된 패턴은 `help/glossary/glossary.md`을(를) 참조하십시오.
+용어 바로 앞의 명시적 `<span id="anchor-id"></span>`(HTML)/`{: #anchor-id}`(마크다운).
 * `TOC.md` 섹션 앵커가 머리글/목록 뒤에 `{#section-id}` 구문을 사용합니다.
 레이블(예: `Getting started{#getting-started}`).
 
@@ -196,7 +195,7 @@ Markdown에서 다음과 같은 필수 구조를 표현할 수 없는 경우 HTM
 
 * 인라인 코드: 단일 백틱.
 * 펜싱된 블록: 구문용 선택적 언어가 있는 트리플 백틱
-강조 표시(` `&#x200B;``python `, ` ``&#x200B;`javascript ` 등).
+강조 표시(` ```python `, ` ```javascript ` 등).
 
 ## 메모/경고 블록
 

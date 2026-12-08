@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/2d-view/color-sampler.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/2d-view/color-sampler.html"
+breadcrumb-title: ""
 description: 색상 일치 정밀도를 위해 2D 보기에서 [색상 Sampler] 텍스처를 사용하여 도구에서 색상을 샘플링합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 2D view > Color sampler tool
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 색상 샘플러 도구
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '406'
 ht-degree: 0%
-
 ---
-
 
 # 색상 샘플러 도구
 
@@ -62,7 +60,7 @@ Color Sampler 도구를 사용하면 매개 변수를 조정하거나 노드를 
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 정보는 세 가지 유형 및 두 가지 형식으로 그룹화됩니다.
 
@@ -74,7 +72,7 @@ Color Sampler 도구를 사용하면 매개 변수를 조정하거나 노드를 
   정수/부동 소수점
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![샘플 정보](color-sampler.resources/color-sampler-information.png "샘플 정보"){zoomable="yes"}
 

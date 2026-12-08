@@ -1,8 +1,7 @@
 ---
 title: 시작
 description: 전용 튜토리얼 시리즈로 Substance 3D Designer을 시작하고 첫 번째 Substance 그래프를 만드는 방법을 살펴보세요.
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '66'
 ht-degree: 6%

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/release-notes/version-14-0.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-14-0.html"
 breadcrumb-title: ""
 description: Substance 3D Designer 버전 14.0의 릴리스 노트를 통해 새로운 노드, 그래프 탐색 및 성능 향상에 대해 알아보십시오.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 버전 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ ht-degree: 0%
 
 ## 삶의 질 향상
 
-* 대형 프로젝트 작업 시 <b>성능 </b>및 <b>반응성</b>이 개선되었습니다. 예를 들어, 노드를 제거하는 것이 최대 75배까지 빨라질 수 있습니다. 동일한 비트맵의 여러 배를 참조하는 그래프의 경우 [조리](../../glossary/glossary.md) 시간도 줄어들었습니다.
-* <b>상속된 매개 변수</b>: 매개 변수가 [상속됨](../../glossary/glossary.md)이면 기본값이 표시되지 않고 상속된 값이 표시되므로 현재 사용된 값을 알 수 있습니다. [이 문서 전용 페이지](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)에서 상속에 대해 자세히 알아보세요.
+* 대형 프로젝트 작업 시 <b>성능 </b>및 <b>반응성</b>이 개선되었습니다. 예를 들어, 노드를 제거하는 것이 최대 75배까지 빨라질 수 있습니다. 동일한 비트맵의 여러 배를 참조하는 그래프의 경우 [조리](../../learning-tutorials/essentials/glossary/glossary.md#c) 시간도 줄어들었습니다.
+* <b>상속된 매개 변수</b>: 매개 변수가 [상속됨](../../learning-tutorials/essentials/glossary/glossary.md#i)이면 기본값이 표시되지 않고 상속된 값이 표시되므로 현재 사용된 값을 알 수 있습니다. [이 문서 전용 페이지](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)에서 상속에 대해 자세히 알아보세요.
 * macOS에서 <b>트랙패드 지원</b>이(가) 더 자연스럽고 다른 소프트웨어와 일치하도록 완전히 다시 만들어졌습니다. 모든 운영 체제에서 더 매끄럽고 일관성을 유지하기 위해 [그래프 보기](../../interface/the-graph-view/the-graph-view.md)의 테두리를 넘어 노드를 이동하는 것도 다시 고려되었습니다.
 
-* <b>2D 보기: </b>[2D 보기](../../interface/2d-view/2d-view.md)에서 바둑판식 표시를 사용하도록 설정하면 원래 타일에 없는 픽셀에도 값을 가져올 수 있습니다. [샘플링](../../glossary/glossary.md)과 타일 간 값 전환을 확인하는 데 많은 도움이 됩니다.
+* <b>2D 보기: </b>[2D 보기](../../interface/2d-view/2d-view.md)에서 바둑판식 표시를 사용하도록 설정하면 원래 타일에 없는 픽셀에도 값을 가져올 수 있습니다. [샘플링](../../learning-tutorials/essentials/glossary/glossary.md#t)과 타일 간 값 전환을 확인하는 데 많은 도움이 됩니다.
 
 ![2d 보기](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ ht-degree: 0%
 
 이러한 업데이트는 다음과 같은 두 가지 주요 결과를 초래합니다.
 
-* <b>Linux 요구 사항</b>이 변경되었으며 Designer에 RHEL 버전 8 또는 9가 필요합니다(CentOS는 더 이상 지원되지 않음). 모든 세부 정보는 [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md) 페이지에서 확인할 수 있습니다.
+* <b>Linux 요구 사항</b>이 변경되었으며 Designer에 RHEL 버전 8 또는 9가 필요합니다(CentOS는 더 이상 지원되지 않음). 모든 세부 정보는 [시스템 요구 사항](../../before-you-start/system-requirements/system-requirements.md) 페이지에서 확인할 수 있습니다.
 * 일부 기능은 Qt6에서 더 이상 사용되지 않으므로 Designer용 <b>플러그인은 </b>업데이트해야 합니다. [커뮤니티 포럼](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559)에서 플러그인을 업데이트하는 데 필요한 모든 정보를 찾을 수 있습니다.
 
 ## 릴리스 정보
@@ -196,7 +196,7 @@ ht-degree: 0%
 * [Content] Substance 함수 그래프에서 &#39;Negate 부동 1&#39; 노드 사용 안 함
 * [Content] &quot;Quantize Color&quot;의 이름을 &quot;Quantize Color(Simple)&quot;로 바꿉니다
 * [2D 보기] 0-1 범위를 벗어나는 픽셀에 대한 [정보] 패널의 값을 표시합니다.
-* [Engine]&#x200B;[Text] 일부 글꼴에 대한 새로운 커닝
+* [Engine][Text] 일부 글꼴에 대한 새로운 커닝
 * [그래프] 인컨텍스트 에디션을 사용하는 동안 심층 하위 그래프 편집 시 무효화 시간을 개선합니다.
 * [링커] SBSASM에서 비트맵을 복제하지 않습니다.
 * [Parameters] 모든 입력 매개 변수 형식에 대해 새 &quot;function&quot; 위젯을 추가합니다.

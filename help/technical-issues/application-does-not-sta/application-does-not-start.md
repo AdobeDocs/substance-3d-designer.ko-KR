@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/application-does-not-start.html"
+breadcrumb-title: ""
 description: Substance 3D Designer을 시작할 수 없는 문제를 해결하고 응용 프로그램을 시작할 수 있는 솔루션을 찾습니다.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 애플리케이션이 시작되지 않음
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # 애플리케이션이 시작되지 않음
 
 이 페이지에서는 Substance 3D Designer이 올바르게 시작되지 않는 일반적인 원인을 나열하고 각 운영 체제에 대한 문제 해결 단계를 제공합니다.
 
-[Designer 15.0 이상](#version-15-0)
+[Designer 15.0 이상](#designer-150-and-higher)
 
-[윈도우 /](#windows-10-11)
+[윈도우 /](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [리눅스](#linux)
 
@@ -61,7 +59,7 @@ Windows 10 또는 Windows 11을 사용하는 시스템에서 Substance 3D Design
 >
 > 지원되지 않는 구성
 > 
-> Windows 10은 지원되지 않습니다. [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.
+> Windows 10은 지원되지 않습니다. [시스템 요구 사항](../../before-you-start/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.
 > 
 > 유지 관리 기간이 만료된 Designer 버전은 지원되지 않습니다. OS 업그레이드와 같이 시스템에 중대한 변경이 발생하면 이러한 버전이 더 이상 안정적으로 실행되지 않을 수 있습니다.
 
@@ -76,13 +74,13 @@ Substance 3D Designer이 Windows 7, Windows 8 또는 Windows 8.1을 사용하는
 버전 **11.3.0** 업데이트의 일부로 Windows 10보다 낮은 Windows 버전에서 *호환성 중단*&#x200B;인 여러 라이브러리, 도구 및 SDK를 업그레이드했습니다.
 
 Microsoft 자체는 더 이상 주류용 Windows의 이전 버전을 지원하지 않으므로 *적극* Windows 10으로 업그레이드하는 것이 좋습니다([여기](https://www.microsoft.com/en-us/windows/windows-7-end-of-life-support-information) 및 [여기](https://docs.microsoft.com/en-us/lifecycle/faq/windows#windows-8.1) 참조). 따라서 이러한 버전을 계속 사용하면 *보안 문제*&#x200B;가 발생합니다.\
-Windows 10으로 업그레이드할 수 없는 경우 *Designer*&#x200B;과거&#x200B;*버전&#x200B;**11.2.2**&#x200B;의 설치를 업데이트하지 마십시오*.
+Windows 10으로 업그레이드할 수 없는 경우 *Designer*&#x200B;과거&#x200B;*버전&#x200B;**11.2.2**의 설치를 업데이트하지 마십시오*.
 
 >[!WARNING]
 >
 > 지원되지 않는 구성
 > 
-> Windows 7, Windows 8 및 Windows 8.1은 *공식적으로 지원되지 않습니다*. [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.
+> Windows 7, Windows 8 및 Windows 8.1은 *공식적으로 지원되지 않습니다*. [시스템 요구 사항](../../before-you-start/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.
 
 ## 리눅스
 
@@ -210,4 +208,4 @@ progl <designer-application-path>
 
 >[!WARNING]
 >
-> Linux의 Arch 기반 배포판은 *지원되지 않습니다*&#x200B;입니다. [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.
+> Linux의 Arch 기반 배포판은 *지원되지 않습니다*&#x200B;입니다. [시스템 요구 사항](../../before-you-start/system-requirements/system-requirements.md) 페이지에서 자세히 알아볼 수 있습니다.

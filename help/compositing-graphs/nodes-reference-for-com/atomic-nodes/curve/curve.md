@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: 곡선 노드를 사용하면 정밀한 색상 및 밝기 제어를 위해 사용자 정의 가능한 곡선을 사용하여 텍스처 값을 조정할 수 있습니다.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 곡선
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png) 지점 모드를 기본값으로 다시 설정합니다.
+![](curve.resources/reset.png){width="20px"} 지점 모드를 기본값으로 다시 설정합니다.
 
-![](curve.resources/image2017-2-17-14-12-6.png) 사용자가 함께 또는 독립적으로 이동할 수 있도록 2 베지어 핸들러를 잠그거나 잠금 해제합니다.
+![](curve.resources/lock.png){width="20px"} 사용자가 함께 또는 독립적으로 이동할 수 있도록 2 베지어 핸들러를 잠그거나 잠금 해제합니다.
 
-![](curve.resources/image2017-2-17-14-14-0.png) 지점의 양쪽은 베지어 처리기로 제어됩니다.
+![](curve.resources/bezier_both.png){width="20px"} 지점의 양쪽은 베지어 처리기로 제어됩니다.
 
-![](curve.resources/image2017-2-17-14-16-22.png) 지점의 오른쪽은 베지어 핸들러에 의해 제어되고 왼쪽은 평평하게 유지됩니다.
+![](curve.resources/bezier_r.png){width="20px"} 지점의 오른쪽은 베지어 핸들러에 의해 제어되고 왼쪽은 평평하게 유지됩니다.
 
-![](curve.resources/image2017-2-17-14-18-25.png) 점의 왼쪽은 베지어 핸들러에 의해 제어되고 오른쪽은 평평하게 유지됩니다.
+![](curve.resources/bezier_l.png){width="20px"} 점의 왼쪽은 베지어 핸들러에 의해 제어되고 오른쪽은 평평하게 유지됩니다.
 
-![](curve.resources/image2017-2-17-14-19-32.png) 점 면이 평평하게 유지됩니다
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} 점 면이 평평하게 유지됩니다
 
 ### 입력 막대 그래프 표시
 
-![](curve.resources/image2017-2-17-14-50-13.png)을(를) 클릭하기만 하면 입력 히스토그램을 표시하거나 숨길 수 있습니다.
+![](curve.resources/histogram.png){width="20px"}을(를) 클릭하여 입력 히스토그램을 표시하거나 숨길 수 있습니다.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### 각 채널을 개별적으로 제어(색상 입력)
 
@@ -118,44 +115,26 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-RGB 곡선 모드에서 ![](curve.resources/image2017-2-17-14-55-0.png)을(를) 누르거나 눌러 개별 채널 곡선을 숨기거나 표시할 수 있습니다.
+RGB 곡선 모드에서 ![](curve.resources/channels.png){width="20px"}을(를) 클릭하여 개별 채널 곡선을 전환할 수 있습니다.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### 정렬, 미러링 및 뒤집기
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 곡선 보기를 마우스 오른쪽 버튼으로 클릭하면 더 많은 옵션이 제공됩니다.
 
-<b>위쪽 맞춤:</b> 선택한 점을 가장 높은 위치에 수평으로 맞춥니다.
-
-<b>가운데 맞춤:</b> 선택한 점을 선택 영역의 평균 Height에 수평으로 맞춥니다.
-
-<b>아래쪽 맞춤:</b> 선택한 점을 가장 낮은 점에 수평으로 맞춥니다.
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>가로/세로 분포:</b> 선택한 축에 점을 분포합니다
-
-<b>수평/수직으로 뒤집기:</b> 선택한 축을 따라 선택한 점을 뒤집습니다.
-
-<b>수평/수직으로 미러링:</b> 선택한 축에 따라 전체 곡선을 미러링합니다
+* **위쪽 맞춤:** 선택한 점을 가장 높은 위치에 수평으로 맞춥니다.
+* **가운데 맞춤:** 선택한 점을 선택 영역의 평균 Height에 수평으로 맞춥니다.
+* **아래쪽 맞춤:** 선택한 점을 가장 낮은 점에 수평으로 맞춥니다.
+* **가로/세로 분포:** 선택한 축에 점을 분포합니다
+* **수평/수직으로 뒤집기:** 선택한 축을 따라 선택한 점을 뒤집습니다.
+* **수평/수직으로 미러링:** 선택한 축에 따라 전체 곡선을 미러링합니다
 
 ### 키보드 단축키
 
@@ -170,7 +149,7 @@ RGB 곡선 모드에서 ![](curve.resources/image2017-2-17-14-55-0.png)을(를) 
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ X축 또는 Y축의 움직임을 제한합니다.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ X축 또는 Y축의 움직임을 제한합니다.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### 곡선의 프레임 조정
 
 처리기를 조정하는 동안 하나의 처리기가 곡선 보기를 넘는 경우 오류가 발생할 수 있습니다.
 
-이 경우 ![](curve.resources/image2017-2-20-19-11-53.png) 단추를 사용하여 콘텐츠에 크기를 맞출 수 있습니다.
+이 경우 ![](curve.resources/fit.png){width="20px"} 단추를 사용하여 콘텐츠에 크기를 맞출 수 있습니다.
 
-![](curve.resources/image2017-2-20-19-12-45.png) 단추를 사용하면 확대/축소 수준이 1로 재설정됩니다
+![](curve.resources/frame.png){width="20px"} 단추를 클릭하면 확대/축소 수준이 1로 다시 설정됩니다.
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## 입력 커넥터
 

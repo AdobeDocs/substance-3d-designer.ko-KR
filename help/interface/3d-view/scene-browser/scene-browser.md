@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/3d-view/scene-browser.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/scene-browser.html"
 breadcrumb-title: ""
 description: '[장면 브라우저]를 사용하여 뷰포트에서 3D 장면 요소, 재질 및 개체를 탐색하고 관리합니다.'
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 장면 브라우저
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -20,7 +20,7 @@ ht-degree: 1%
 
 3D 뷰의 장면 브라우저에는 장면의 모든 요소와 해당 계층 구조가 나열됩니다.
 
-개체를 선택하고 가시성을 전환하며 [장면 재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)할 재질을 선택할 수 있는 컨트롤을 제공합니다.
+개체를 선택하고 가시성을 전환하며 [장면 재정의](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)할 재질을 선택할 수 있는 컨트롤을 제공합니다.
 
 Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openusd.org/release/index.html)을(를) 사용하므로 해당 용어와 개념이 장면 트리에서 찾을 수 있습니다.
 
@@ -32,16 +32,16 @@ Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openu
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 장면 브라우저는 계층 구조 트리에 배열된 객체들의 목록을 표시한다.
 
 개체는 장면의 루트까지 다른 개체의 부모로 지정됩니다. 부모 개체에는 자식 목록을 확장하거나 축소하는 데 사용되는 화살표 단추가 있습니다.
 
-환경, 카메라, 조명, `Mesh` 개체 및 재질 [재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)를 선택하면 [속성](../../../interface/properties/properties.md) 도크에서 표시하고 편집할 수 있는 속성이 일부 개체에 있습니다.
+환경, 카메라, 조명, `Mesh` 개체 및 재질 [재정의](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)를 선택하면 [속성](../../../interface/properties/properties.md) 도크에서 표시하고 편집할 수 있는 속성이 일부 개체에 있습니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![장면 브라우저 - 장면 트리](scene-browser.resources/sceneBrowser-sceneTree.png "장면 브라우저 - 장면 트리"){zoomable="yes"}
 
@@ -61,16 +61,16 @@ Designer에서는 장면을 설명하고 관리하기 위해 [USD](https://openu
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Designer이 로드된 장면에 일부 개체를 추가합니다. Designer에서 추가한 개체는 <b>bold</b>로 레이블이 지정됩니다.
 
 조명, 카메라 및 환경 메뉴에서 &#39;편집 ...&#39; 작업을 사용하는 경우 장면에 다른 조명, 카메라 또는 환경이 있는지에 관계없이 편집 중인 개체입니다.
 
-이러한 개체는 [내보낼](../../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) 때 장면에 포함됩니다.
+이러한 개체는 [내보낼](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) 때 장면에 포함됩니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![장면 브라우저 - Designer에서 추가한 개체가 굵게 표시됨](scene-browser.resources/sceneBrowser-addedByDesigner.png "장면 브라우저 - Designer에서 추가한 개체가 굵게 표시됨"){zoomable="yes"}
 
@@ -136,9 +136,9 @@ Designer이 로드된 장면에 일부 개체를 추가합니다. Designer에서
 
 Designer에서 나열하는 재질은 장면 트리에서 하나 이상의 메시에 사용되는 재질 개체입니다.
 
-이러한 재질을 [재정의](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)하면 Designer에서 숫자로 접미사를 붙여 사본이 만들어집니다.
+이러한 재질을 [재정의](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)하면 Designer에서 숫자로 접미사를 붙여 사본이 만들어집니다.
 
-재정의된 재질은 상황별 메뉴에서 추가 항목을 제공합니다. &#39;[연결된 재질](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)&#39; 하위 메뉴에는 이 재질을 재정의하는 데 사용할 수 있는 다른 모든 사용 가능한 재질이 나열됩니다.
+재정의된 재질은 상황별 메뉴에서 추가 항목을 제공합니다. &#39;[연결된 재질](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)&#39; 하위 메뉴에는 이 재질을 재정의하는 데 사용할 수 있는 다른 모든 사용 가능한 재질이 나열됩니다.
 
 </td>
 <td style="border: 0;" valign="top">

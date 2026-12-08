@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
+breadcrumb-title: ""
 description: Substance 3D Designer의 비트맵 페인팅 도구를 사용하여 텍스처 편집을 위해 비트맵 리소스에서 바로 페인트를 할 수 있습니다.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 비트맵 페인팅 도구
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # 비트맵 페인팅 도구
 
@@ -69,9 +67,9 @@ ht-degree: 0%
 
 ## 도구 모음
 
-페인팅 도구와 옵션은 [2D 보기](../../../interface/2d-view/2d-view.md) 패널 내의 *도구 모음*&#x200B;에 정렬됩니다. 이러한 도구 모음은 패널의 *아무 면* 또는 *부동 도구 모음*&#x200B;으로 재배치할 수 있습니다. 이 도구 모음의 *핸들*&#x200B;에 있는 <b>LMB</b>를 클릭하여 누른 다음, 삼중선으로 표시한 다음 <b>LMB</b>를 원하는 위치에 놓습니다.
+페인팅 도구와 옵션은 [2D 보기](../../../interface/2d-view/2d-view.md) 패널 내의 *도구 모음*&#x200B;에 정렬되어 있습니다. 이러한 도구 모음은 패널의 *아무 면* 또는 *부동 도구 모음*&#x200B;으로 재배치할 수 있습니다. 이 도구 모음의 *핸들*&#x200B;에 있는 <b>LMB</b>를 클릭하여 누른 다음, 삼중선으로 표시한 다음 <b>LMB</b>를 원하는 위치에 놓습니다.
 
-페인팅 도구가 활성화되면 두 가지 도구 모음, 즉 [도구 선택 도구 모음](#bitmappaintingtools-toolselectiontoolbar)과 도구 옵션 도구 모음이 표시됩니다. 이 도구 모음은 아래에 설명되어 있습니다.
+페인팅 도구가 활성화되면 두 가지 도구 모음, 즉 [도구 선택 도구 모음](#tool-selection-toolbar)과 도구 옵션 도구 모음이 표시됩니다. 이 도구 모음은 아래에 설명되어 있습니다.
 
 ## 도구 선택 도구 모음
 
@@ -89,7 +87,7 @@ ht-degree: 0%
 
 ## 도구 옵션 도구 모음
 
-[도구 선택 도구 모음](#bitmappaintingtools-toolselectiontoolbar)에서 사용할 수 있는 도구의 옵션은 도구 옵션 도구 모음에서 찾을 수 있습니다. 도구 옵션 도구 모음은 기본적으로 [2D 보기](../../../interface/2d-view/2d-view.md) 패널의 *위쪽*&#x200B;에 있습니다.
+[도구 선택 도구 모음](#tool-selection-toolbar)에서 사용할 수 있는 도구의 옵션은 도구 옵션 도구 모음에서 찾을 수 있습니다. 도구 옵션 도구 모음은 기본적으로 [2D 보기](../../../interface/2d-view/2d-view.md) 패널의 *위쪽*&#x200B;에 있습니다.
 
 <table>
 <tr style="border: 0;">
@@ -197,7 +195,7 @@ ht-degree: 0%
 +++
 
 +++색상
-브러시가 적용하는 색상은 *선택한 기본 색상* 및 <b>브러시 텍스처</b>(현재 적용된 경우)로 정의됩니다. 이 색상은 이 섹션의 컨트롤을 사용하여 동적으로 변경할 수 있습니다.
+브러시가 적용하는 색상은 *선택한 기본 색상* 및 <b>브러시 텍스처</b>(현재 적용된 경우)으로 정의됩니다. 이 색상은 이 섹션의 컨트롤을 사용하여 동적으로 변경할 수 있습니다.
 
 <b>플로우 지터</b>: 스탬프당 플로우를 *무작위 설정*&#x200B;할 수 있습니다. 이 값은 최대 플로우의 *백분율*&#x200B;로 표시됩니다
 
@@ -216,15 +214,15 @@ ht-degree: 0%
 
 <b>텍스처 파일: </b>브러시 텍스처로 사용해야 하는 비트맵의 *경로*&#x200B;를 정의합니다. 입력 필드 옆에 있는 ![](bitmap-painting-tools.resources/2dview-paintingtools-brusheditor-selecttexture.png) 단추를 사용하여 시스템 파일 브라우저를 통해 비트맵을 선택할 수 있습니다
 
-*전용* 텍스처가 브러시의 기본 플랫 색상을 대체합니다. 즉, 위에 나열된 모든 브러시 속성을 *계속 사용할 수 있습니다*. 이렇게 하면 설명한 대로 작동합니다
+*전용* 텍스처는 브러시의 기본 플랫 색상을 대체합니다. 즉, 위에 나열된 모든 브러시 속성을 *계속 사용할 수 있습니다*. 이렇게 하면 설명한 대로 작동합니다
 
-텍스처의 색상은 *색조 이동*&#x200B;에서 *기본 색상 설정* 쪽으로 이동합니다. 즉, 설정된 기본 색상이 흰색이면 텍스처 색상을 그대로 사용할 수 있습니다. 설정된 기본 색상의 채도가 높을수록 텍스처 색상이 기본 색상 쪽으로 색조 이동합니다
+텍스처의 색상은 *기본 색상 설정* 방향으로 *색조 이동*&#x200B;됩니다. 즉, 설정된 기본 색상이 흰색이면 텍스처 색상을 그대로 사용할 수 있습니다. 설정된 기본 색상의 채도가 높을수록 텍스처 색상이 기본 색상 쪽으로 색조 이동합니다
 
 +++
 
 ### 불투명도/플로우
 
-브러시, 스탬프 및 지우개 도구는 <b>불투명도</b> 및 <b>플로우</b>에 대한 컨트롤을 제공합니다.
+브러시, 스탬프 및 지우개 도구는 <b>불투명도</b> 및 <b>흐름</b>에 대한 컨트롤을 제공합니다.
 
 <b>불투명도</b>는 스탬프의 *최대 불투명도*&#x200B;를 제어합니다. *분리된 선에 추가*&#x200B;입니다. 이는 해당 영역에서 여러 *분리된* 선을 수행하여 영역의 불투명도를 다시 최대 100%로 추가할 수 있음을 의미합니다
 
@@ -238,7 +236,7 @@ ht-degree: 0%
 
 ### 타일링 모드
 
-브러시, 스탬프 및 지우개 도구를 사용하면 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-tiling.png) <b>타일링 모드</b>를 설정할 수도 있습니다. 이 모드는 획이 이미지의 경계 밖의 영역에 영향을 줄 때 이미지의 반대 방향으로 *뒤로 반복*&#x200B;하는 기능을 정의합니다.
+브러시, 스탬프, 지우개 도구를 사용하면 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-tiling.png) <b>타일링 모드</b>를 설정할 수도 있습니다. 이 모드는 획이 이미지의 경계 밖의 영역에 영향을 줄 때 이미지의 반대 방향으로 *뒤로 반복*&#x200B;하는 기능을 정의합니다.
 
 <b>X 및 Y 타일링</b>: 브러시 획이 가로 및 세로 방향으로 *모두* 타일링됩니다.
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 패스 및 자유 곡선 도구를 사용하여 그래프에서 프로시저 패턴과 유기적인 모양을 만드는 방법을 살펴보세요.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 패스 자유 곡선 도구 작업
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 노드 출력
 
@@ -43,7 +42,7 @@ ht-degree: 0%
 예를 들어 오른쪽 이미지는 [패스 다각형](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 노드에서 출력한 이미지를 나타냅니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![패스 다각형 출력](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "패스 다각형 출력")
 
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D 보기 상호 작용
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 예를 들어 [스플라인(큐빅)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) 또는 [스플라인(폴리 쿼드라틱)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)과 같은 스플라인 생성 노드를 사용하면 스플라인의 제어점을 이동할 수 있습니다. 선택한 경우 [패스에 유사한 경로](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)가 있습니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![2D 보기의 스플라인 큐빅](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "2D 보기의 스플라인 큐빅")
 
@@ -100,7 +99,7 @@ ht-degree: 0%
 
 ### 패스 편집
 
-[경로 2D&rbrace;경로 1&rbrace;, &lbrace;2 경로 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
+[경로 2D}경로 1}, {2 경로 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)경로 3개 및 경로 5개[의 경로를 통해 경로를 편집하면 됩니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)[](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
 
 [패스 선택](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md) 노드를 사용하여 인덱스 또는 길이별로 패스를 선택하여 원하지 않는 패스를 제거할 수도 있습니다.
 
@@ -108,7 +107,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### 패스 미리 보기 노드
 
@@ -118,7 +117,7 @@ ht-degree: 0%
 미리 보기에서 개별 패스의 고유한 색상을 사용하여 각 패스를 쉽게 구분할 수 있습니다.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![경로 미리 보기 노드](working-with-path-and-spline-tools.resources/paths_preview_node.png "경로 미리 보기 노드")
 
@@ -164,7 +163,7 @@ ht-degree: 0%
 
 ### 스플라인 편집
 
-[스플라인 2d&rbrace;스플라인 1&rbrace; 및 &lbrace;2 스플라인 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
+[스플라인 2d}스플라인 1} 및 {2 스플라인 뒤틀기](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md)를 사용하면 스플라인의 모양을 편집할 수 있습니다.](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)[
 
 또한 인덱스로 패스를 선택하고 [스플라인 선택](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-select/spline-select.md) 노드를 사용하여 스플라인을 트리밍하여 원하지 않는 스플라인을 제거할 수 있습니다.
 

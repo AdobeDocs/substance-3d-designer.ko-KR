@@ -1,24 +1,22 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/quad-transform-on-path.html"
-breadcrumb-title: ''
-description: 경로 노드에서 4중 변환을 사용하여 경로 곡선을 따라 요소에 2차 변환을 적용합니다.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/quad-transform-on-path.html"
+breadcrumb-title: ""
+description: 경로 노드에서 쿼드(Quadratic) 변환을 사용하여 경로 커브에 2차 변환을 적용합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Quad Transform on Path
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: 패스 상의 4중 변형
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 29dd2e6adc826f63ee26defc0032b0e52d4e30fb
+title: Quad의 변환
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '182'
 ht-degree: 2%
-
 ---
 
-
-# 패스 상의 4중 변형
+# Quad의 변환
 
 <table>
 <tr style="border: 0;">
@@ -53,7 +51,7 @@ ht-degree: 2%
 
 |  |  |
 |:---|:---|
-| <b>경로</b> <i>색상</i> | 변형된 패스. [패스 미리 보기](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)를 사용하여 결과가 어떻게 나타나는지 파악하거나 다른 패스 처리 노드를 사용하거나 [스플라인으로 패스](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)에 입력하여 스플라인으로 추가로 처리할 수 있습니다. |
+| <b>경로</b> <i>색상</i> | 변환 경로. [패스 미리 보기](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)를 사용하여 결과가 무엇을 나타내는지 파악하거나, 다른 패스 처리 노드를 사용하거나, [스플라인으로 패스](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)에 입력하여 스플라인으로 추가로 처리할 수 있습니다. |
 
 <a name="parameters"></a>
 
@@ -61,10 +59,10 @@ ht-degree: 2%
 
 |  |  |
 |:---|:---|
-| <b>p00</b> <i>Float2</i> | 왼쪽 상단 핸들의 위치입니다. |
-| <b>p01</b> <i>Float2</i> | 오른쪽 위 핸들의 위치입니다. |
-| <b>p02</b> <i>Float2</i> | 왼쪽 아래 핸들의 위치입니다. |
-| <b>p03</b> <i>Float2</i> | 오른쪽 아래 핸들의 위치입니다. |
+| <b>p00</b> <i>부동2</i> | 왼쪽 상단 핸들의 위치입니다. |
+| <b>p01</b> <i>부동2</i> | 오른쪽 위 핸들의 위치입니다. |
+| <b>p02</b> <i>부동2</i> | 왼쪽 아래 핸들의 위치입니다. |
+| <b>p03</b> <i>부동2</i> | 오른쪽 아래 핸들의 위치입니다. |
 
 ## 예
 

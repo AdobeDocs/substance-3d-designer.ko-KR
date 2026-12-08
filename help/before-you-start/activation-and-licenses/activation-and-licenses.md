@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/getting-started/activation-and-licenses.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/activation-and-licenses.html"
 breadcrumb-title: ""
 description: 모든 기능에 액세스하기 위해 Substance 3D Designer을 활성화하고 라이선스를 관리하는 방법에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 활성화 및 라이선스
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 0%
@@ -23,7 +22,7 @@ ht-degree: 0%
 
 | 에디션 | 활성화 프로세스 |
 |:-----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Creative Cloud 데스크탑(CCD) | CCD 앱에서 제품을 설치한 다음 실행합니다. 라이선스에 문제가 있는 경우 다음 페이지로 이동하십시오. [구독 오류로 인해 앱이 실행되지 않음](https://helpx.adobe.com/kr/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [계정, 플랜 및 결제 도움말](https://helpx.adobe.com/kr/account/individual.html) |
+| Creative Cloud 데스크탑(CCD) | CCD 앱에서 제품을 설치한 다음 실행합니다. 라이선스에 문제가 있는 경우 다음 페이지로 이동하십시오. [구독 오류로 인해 앱이 실행되지 않음](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [계정, 플랜 및 결제 도움말](https://helpx.adobe.com/account/individual.html) |
 | 증기 | Steam 라이브러리에서 직접 제품을 실행합니다. |
 | Substance(독립 실행형) | 아래에 설명된 활성화 프로세스를 참조하십시오. |
 

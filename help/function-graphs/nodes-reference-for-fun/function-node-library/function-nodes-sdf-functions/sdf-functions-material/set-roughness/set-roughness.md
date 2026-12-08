@@ -1,24 +1,24 @@
 ---
 title: 거칠음 설정
 description: SDF 장면 재질의 거칠기를 설정합니다.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 2%
+source-wordcount: '86'
+ht-degree: 4%
 ---
 
 # 거칠음 설정
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![거칠기 설정 아이콘](set-roughness.png "거칠기 설정")
 
-<b>내부:</b> 3D 함수 > 재질
+**내부:** 3D 함수 > 재질
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 설명
 
@@ -32,14 +32,14 @@ SDF 장면 재질의 거칠기를 설정합니다.
 
 >[!INFO]
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 입력
 
-|  |  |
+| 이름 | 설명 |
 | --- | --- |
-| <b>SDF 장면</b> *부동* | 입력 SDF 장면입니다. |
-| <b>거칠음</b> *부동* | 설정할 거칠기 값입니다. |
+| **SDF 장면** *부동* | 입력 SDF 장면입니다. |
+| **거칠음** *부동* | 설정할 거칠기 값입니다. |
 
 
 

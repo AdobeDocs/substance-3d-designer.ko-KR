@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: '[레벨] 노드를 사용하여 색상 교정 및 향상을 위해 텍스처의 명도, 대비 및 색조 범위를 조정합니다.'
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 레벨
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ Substance 3D Designer에서 가장 유용한 핵심 노드 중 하나이며, 값
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-강조 표시된 노란색 버튼은 막대 그래프(위쪽) 값 슬라이더(아래쪽) 사이의 인터페이스를 전환합니다
+프레임 버튼을 선택하면 막대 그래프(위쪽) 값 슬라이더(아래쪽) 사이의 인터페이스가 전환됩니다.
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Substance 3D Designer에서 가장 유용한 핵심 노드 중 하나이며, 값
 
 &#39;특정 매개 변수&#39; 상단 표시줄에서 막대 그래프의 편리한 기능에 액세스하는 단추를 찾을 수 있습니다.
 
-![수준 노드 빠른 작업](levels.resources/levels-2.png "수준 노드 빠른 작업")
+![수준 노드 빠른 작업](levels.resources/specific_params.png "수준 노드 빠른 작업")
 
 <b>1 - 반전:</b> &#39;Level out low&#39; 및 &#39;레벨 아웃 높음&#39; 매개 변수의 값을 바꿉니다.
 
@@ -100,7 +99,7 @@ Substance 3D Designer에서 가장 유용한 핵심 노드 중 하나이며, 값
 
 막대 그래프 편집기는 정확한 값이 필요하지 않고 노출 매개 변수가 중요하지 않은 경우 시각적으로 빠르게 조정할 수 있도록 만들어졌습니다. 일반적으로 레벨 작업 시 가장 빠르고 쉬운 방법입니다.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 입력 유형(색상 또는 회색 음영)에 따라 막대 그래프 위의 드롭다운을 사용하여 수정 중인 채널을 선택할 수 있습니다.
 

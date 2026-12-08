@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
+breadcrumb-title: ""
 description: 패스 및 스플라인 노드에서 사용하는 패스 형식 사양 및 데이터 구조에 대해 알아봅니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 패스 형식 사양
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # 패스 형식 사양
 
@@ -32,7 +30,7 @@ ht-degree: 0%
 
 패스 문서는 각각 <b>32비트 부동 소수점 색상 텍스처</b>로 인코딩된 세그먼트 목록을 설명하는 패스 목록입니다.
 
-텍스처는 &#39;위&#39;(*$pos.y &lt; 0.5*) 부분과 &#39;아래&#39;(*$pos.y > 0.5*) 부분으로 분할됩니다.
+텍스처가 &#39;위&#39;(*$pos.y &lt; 0.5*) 부분과 &#39;아래&#39;(*$pos.y > 0.5*) 부분으로 분할됩니다.
 
 &#39;위&#39; 부분의 픽셀에 있는 모든 데이터는 의미상 &#39;아래&#39; 부분의 일치하는 픽셀과 밀접하게 관련되며, 그 반대의 경우도 마찬가지입니다.
 
@@ -58,7 +56,7 @@ ht-degree: 0%
 * <b>top[uv\_pos].XYZW</b>은(는) 위쪽 부분의 픽셀에 저장된 4개의 부동 소수점을 가리킵니다.\
   top[uv\_pos] == sample\_color(paths, uv\_pos)
 * <b>bottom[uv\_pos].XYZW</b>은(는) 아래 부분의 일치하는 픽셀에 저장된 4개의 부동 소수점을 가리킵니다.\
-  bottom[uv\_pos] == sample\_color(paths, uv\_pos + Float2(0, 0.5))
+  bottom[uv\_pos] == sample\_color(paths, uv\_pos + 부동2(0, 0.5))
 
 top[uv\_pos]와 bottom[uv\_pos]가 함께 8개의 플로트로 구성된 문서의 의미 단위 U[uv\_pos]를 형성하고 있습니다.
 
@@ -90,7 +88,7 @@ top[uv\_pos]와 bottom[uv\_pos]가 함께 8개의 플로트로 구성된 문서�
 
 이 문서에 정의된 마지막 정점의 주소입니다. 새 데이터를 추가하는 데 유용합니다.
 
-따라서 실제로 마지막 정점의 주소보다 스캔라인 순서로 더 큰 주소일 수 있습니다. 범위: &rbrack;0, 1[×]0,.5&lbrack;
+따라서 실제로 마지막 정점의 주소보다 스캔라인 순서로 더 큰 주소일 수 있습니다. 범위: ]0, 1[×]0,.5[
 
 <b>ZW</b>
 
@@ -101,7 +99,7 @@ top[uv\_pos]와 bottom[uv\_pos]가 함께 8개의 플로트로 구성된 문서�
 ### 패스 머리글
 
 문서 머리글 바로 다음에 경로 수 = top[(0,0)].X 경로 헤더가 시맨틱 단위로 하나씩 옵니다.\
-E.g. 문서에 3개의 경로가 있는 경우 해당 경로는 U[(0,1)\*pixel\_size], U[(0,2)\*pixel\_size] 및 U[(0,3)\*pixel\_size] (픽셀\_size = top[(0,0)].YZ 포함)에 저장됩니다.
+E.g. 문서에 3개의 경로가 있는 경우 해당 경로는 U[(0,1)\*pixel\_size], U[(0,2)\*pixel\_size] 및 U[(0,3)\*pixel\_size](픽셀\_size = top[(0,0)].YZ 포함)에 저장됩니다.
 
 한 픽셀 행에 포함할 수 있는 것보다 많은 패스가 있는 경우 나머지 패스-헤더는 다음 행 중 하나에 스캔라인 순서로 기록됩니다.\
 Null 경로 헤더(`top[...].XYZW = Float4(0,0,0,0)`)를 사용할 수 있습니다. 이러한 경로는 하나의 빈 경로로 허용됩니다.
@@ -203,7 +201,7 @@ if |top[vert\_addr].W| = 1, bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_size)
 
 기본 사항은 [패스 정점 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) 및 [패스 정점 프로세서 단순](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md) 노드에서 제공되는데, 기본적으로 [픽셀 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)와 같은 방식으로 사용할 수 있습니다.
 
-패스 정점 프로세서 노드에서 제공하는 기능 이외의 기능이 필요한 경우(더 많은 입력 텍스처, 또는 더 많은 이전 또는 다음 정점), 이 그래프의 구현을 복사하는 것이 좋은 시작점이 될 수 있습니다(<b>Get(&quot;%perVertex&quot;)</b> 노드를 사용자 지정 처리로 바꾼다고 가정할 때).
+패스 정점 프로세서 텍스처에서 제공하는 기능 이외의 기능이 필요한 경우(더 많은 입력 정점, 또는 더 많은 이전 또는 다음 정점), 이 그래프의 구현을 복사하는 것이 좋은 시작점이 될 수 있습니다(<b>Get(&quot;%perVertex&quot;)</b> 노드를 사용자 지정 처리로 바꾸는 것으로 가정함).
 
 그러나 정점당 함수를 적용하는 것보다 더 외계 적인 것을 하고자 하는 경우, 사용할 수 있는 도구에 대한 자세한 설명은 다음과 같다. 일반적으로 다른 Paths 노드(*paths\_tools.sbs)*&#x200B;와 동일한 패키지에서 찾을 수 있는 작은 도우미 함수입니다. 이러한 함수는 [<b>라이브러리</b>](../../../../../../interface/the-library/the-library.md) 및 <b>노드 메뉴</b>에 표시되지 않습니다.
 
@@ -211,7 +209,7 @@ if |top[vert\_addr].W| = 1, bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_size)
 
 `Read` 폴더에서 경로에 대한 정보를 수집하는 데 유용한 몇 가지 항목을 찾을 수 있습니다.
 
-어떤 픽셀은 주어진 픽셀에 대한 정보를 줄 수 있습니다. 이들은 모두 \*top\* 부분에서 샘플링된 Float4 값을 입력으로 사용합니다. 그들의 구현을 보면, 그것들은 매우 간단합니다. 그들의 요점은 원자마디가 아니라 더 많은 의미를 전달하는 것이다.
+어떤 픽셀은 주어진 픽셀에 대한 정보를 줄 수 있습니다. 이들은 모두 \*top\* 부품의 샘플 부동4 값을 입력으로 사용합니다. 그들의 구현을 보면, 그것들은 매우 간단합니다. 그들의 요점은 원자마디가 아니라 더 많은 의미를 전달하는 것이다.
 
 +++is_header
 현재 샘플 값이 패스 헤더 또는 문서 헤더인지 확인합니다.
@@ -273,7 +271,7 @@ if |top[vert\_addr].W| = 1, bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_size)
 
 
 
-![미리 보기 경로(path_trace)에서 sample_next의 대/소문자 사용](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "미리 보기 경로(path_trace)에서 sample_next의 대/소문자 사용")
+![패스 미리 보기(path_trace)에서 sample_next의 사례 사용](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "패스 미리 보기(path_trace)에서 sample_next의 사례 사용")
 
 
 
@@ -288,7 +286,7 @@ if |top[vert\_addr].W| = 1, bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_size)
 
 `Write` 폴더 아래에서 [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)</b>에서 <b>쓸 수 있는 부동4를 빌드하는 작은 도우미를 찾을 수 있습니다.
 
-실제로 [Fx-맵](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)은 그리기 전에 RGB에 Alpha을 곱하므로 이를 보정하기 위해 실제 값은 미리 곱해지지 않습니다. 예를 들어 [픽셀 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)에서 이러한 함수를 사용하려면, 사전 곱셈을 다시 적용하거나 사용자 지정 버전을 작성하는 것이 좋습니다(사용 사례에 더 최적화되어 사용하기 쉬움).
+실제로 [Fx-맵](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)은 그리기 전에 RGB에 Alpha을 곱하므로 이를 보정하기 위해 실제 값은 미리 곱해지지 않습니다. 예를 들어 [픽셀 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)에서 이러한 함수를 사용하려는 경우, 사전 곱셈을 다시 적용하거나 사용자 지정 버전(사용 사례에 더 최적화되어 사용하기 쉬움)을 작성하는 것이 좋습니다.
 
 +++document_header
 문서 헤더의 윗부분을 빌드하여 제공하는 경로 수를 선언합니다.
@@ -312,29 +310,29 @@ if |top[vert\_addr].W| = 1, bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_size)
 
 +++
 
-경로 헤더나 정점에 대한 하위 파트 작성기는 없습니다. 둘 다 상위 파트에 대한 두 링크를 인코딩하므로 이 함수는 기본적으로 두 Float2의 Vector Float4 생성자입니다. [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)을(를) 사용하여 작성하는 경우 XYZ를 W로 나누는 것을 잊지 마십시오(W는 주소의 Y이므로 반드시 null이어야 함).
+경로 헤더나 정점에 대한 하위 구성 요소는 없습니다. 둘 다 상위 부분에 대한 두 링크를 인코딩하므로 이 함수는 기본적으로 두 부동2의 벡터 부동 소수점4 생성자가 됩니다. [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)을(를) 사용하여 작성하는 경우 XYZ를 W로 나누는 것을 잊지 마십시오(W는 주소의 Y이므로 반드시 null이어야 함).
 
 [패스 다각형](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) 노드를 호스팅하는 <b>*패스\_다각형.sbs* </b> 패키지에서 이러한 함수를 사용하는 방법에 대한 적절한 예를 확인할 수 있습니다.
 
 ### 경로 처리 방법
 
-픽셀 프로세서 또는 Fx-Map을 사용하여 다음과 같은 장점과 단점이 있는 사용자 정의 처리를 구현할 수 있습니다.
+픽셀 프로세서 또는 Fx-Map을 사용하여 각각의 장점과 단점이 있는 맞춤형 처리를 구현할 수 있습니다.
 
 +++FX-Map
 일반적으로 전체 패스(또는 패스)에 대한 전역 지식이 필요한 고급 작업 또는 누적 패스(예: 데시메이션 또는 테셀레이션 후 정점을 다시 패킹)를 수행할 때는 [Fx-맵](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md) 기반 솔루션을 사용하는 것이 좋습니다. 또한 가장 쉽게 접근할 수 있으므로 처음으로 사용자 지정 처리를 하는 경우 Fx-Map을 사용할 수 있습니다. *속도가 느려질 수 있습니다*.
 
 우선 Fx-Map을 잘 알고 있어야 합니다. 그렇지 않으면 [특정 문서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)를 확인하세요.
 
-Fx-Map을 사용하여 경로를 읽고 쓰는 방법에 대한 아이디어를 얻으려면 <b>*paths\_trace.sbs*</b>&#x200B;의 [미리 보기 경로](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) 및 <b>*paths\_polygon.sbs*</b>&#x200B;의 [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)의 구현을 살펴보는 것이 좋습니다.
+Fx-Map을 사용하여 (각각) 경로를 읽고 쓰는 방법에 대한 아이디어를 얻으려면 <b>*paths\_trace.sbs*</b>&#x200B;의 [Paths preview](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) 및 <b>*paths\_polygon.sbs*</b>&#x200B;의 [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)의 구현을 살펴보는 것이 좋습니다.
 
 +++
 
 +++픽셀 프로세서
-&quot;로컬&quot; 정보만 필요한 경우 [픽셀 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) 솔루션이 적합합니다. 여기서 우리는 공간(요소 사이의 거리)이 아니라 위상적(함께 연결된 정점들)인 &quot;국지적&quot;을 의미한다. 이 방법은 Vertex Processor의 구현 방법입니다. 픽셀 프로세서는 제한된 양의 데이터만 액세스하는 동시에 각 픽셀의 기능이 병렬로 평가되기 때문에 일반적으로 이러한 작업을 위해 Fx-Map보다 빠릅니다. 현재 픽셀만 수정할 수 있으므로 구현 노력이 훨씬 더 중요할 수 있습니다.
+&quot;로컬&quot; 정보만 필요한 경우 [픽셀 프로세서](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) 솔루션이 적합합니다. 여기서 우리는 공간(요소 사이의 거리)이 아니라 위상적(함께 연결된 정점들)인 &quot;국지적&quot;을 의미한다. 이 방법은 Vertex Processor의 구현 방법입니다. 픽셀 프로세서는 각 픽셀의 기능이 병렬적으로 평가되는 반면 제한된 양의 데이터만 접근하기 때문에 이런 종류의 연산은 대개 Fx-Map보다 빠르다. 현재 픽셀만 수정할 수 있으므로 구현 노력이 훨씬 더 중요할 수 있습니다.
 
 구체적인 사용 사례에 따라 할 말이 너무 많기 때문에 자세히 알아보지는 않겠지만, 가장 먼저 해야 할 일은 여러분이 어디에 있는지 확인하는 것입니다.
 
-상단($pos.y &lt; 0.5) 또는 하단($pos.y > 0.5) 부분에 있습니까? 전용 변수(예: `*isTop*`)에서 `*vert.addr*` Float2를 만들 때 이 값은 위쪽 부분은 `*$pos*`이고 아래쪽 부분은 `$pos - (0,0.5)`임을 기억하는 것이 좋습니다.
+상단($pos.y &lt; 0.5) 또는 하단($pos.y > 0.5) 부분에 있습니까? 전용 변수(예: `*isTop*`)에서 `*vert.addr*` 부동2를 만들 때 해당 값은 위쪽 부분은 `*$pos*`이고 아래쪽 부분은 `$pos - (0,0.5)`임을 기억하는 것이 좋습니다.
 
 *vert.addr*&#x200B;에는 어떤 항목이 있습니까? 샘플을 채취하여 (W != 0)이 있는지 확인한 다음, 있다면 정확히 무엇인지 확인합니다. 헤더(W = 0.0625)(`*Read/is\_header*` 확인) 또는 정점(`Read/is\_vertex` 확인) 중 어느 것입니까? 헤더라면 문서 헤더일까요, 패스 헤더일까요? `*Read/current\_pixel\_is\_document\_header*`을(를) 사용하여 확인할 수 있습니다. 하나 또는 여러 개의 도우미 함수를 사용하여 관심 있는 내용을 일치시킵니다.
 
