@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 그레이디언트 맵
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -65,17 +64,14 @@ ht-degree: 2%
 * <b>그레이디언트 편집기</b> 단추에서 LMB를 클릭합니다.
 * 그레이디언트 막대의 핀에서 [LMB]를 두 번 클릭합니다. 그러면 클릭한 핀이 그레이디언트 편집기에서 자동으로 선택되어 값을 직접 편집할 수 있습니다.
 
-![그레이디언트 편집기](gradient-map.resources/image2017-2-17-16-13-5.png "그레이디언트 편집기")
+![그레이디언트 편집기](gradient-map.resources/gradient_editor.png "그레이디언트 편집기")
 
 ### 그레이디언트 핀 편집
 
 그레이디언트를 따라 색상과 해당 위치는 그레이디언트 막대를 따라 배치된 핀에 의해 제어됩니다.
 
-각 핀은 그레이디언트를 따라 해당 위치에 색상을 설정합니다.
-
+각 핀은 그레이디언트를 따라 해당 위치에 색상을 설정합니다.\
 첫 번째 핀과 마지막 핀 전후의 그레이디언트 부분은 해당 그레이디언트의 색상으로 각각 설정됩니다.
-
-![그레이디언트 편집기 - 그레이디언트 보기](gradient-map.resources/image2017-2-17-17-27-46.png "그레이디언트 편집기 - 그레이디언트 보기")
 
 핀 편집에 사용할 수 있는 컨트롤은 다음과 같습니다.
 
@@ -92,7 +88,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![그레이디언트 편집기 - 핀 추가](gradient-map.resources/move-pin.gif "그레이디언트 편집기 - 핀 추가")
+![그레이디언트 편집기 - 핀 추가](gradient-map.resources/insertpin.gif "그레이디언트 편집기 - 핀 추가")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 
 핀을 선택하고 <b>Position</b> 매개 변수를 사용하여 숫자 값으로 그룹의 위치를 설정할 수도 있습니다. 위치는 [0;1] 범위의 값입니다. 여기서 0은 그레이디언트의 시작이고 1은 그레이디언트의 끝입니다.
 
-![그레이디언트 편집기 - 핀 위치 매개 변수](gradient-map.resources/image2015-8-27-13-56-2.png "그레이디언트 편집기 - 핀 위치 매개 변수")
+![그레이디언트 편집기 - 핀 위치 매개 변수](gradient-map.resources/pinposition.png "그레이디언트 편집기 - 핀 위치 매개 변수")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![그레이디언트 편집기 - 이동 핀](gradient-map.resources/movepin2.gif "그레이디언트 편집기 - 이동 핀")
+![그레이디언트 편집기 - 이동 핀](gradient-map.resources/movepin.gif "그레이디언트 편집기 - 이동 핀")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 </td>
 <td style="border: 0;" valign="top">
 
-![그레이디언트 편집기: 위치 반전](gradient-map.resources/invert.gif "그레이디언트 편집기: 위치 반전")
+![그레이디언트 편집기 - 위치 반전](gradient-map.resources/invert.gif "그레이디언트 편집기 - 위치 반전")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 </td>
 <td style="border: 0;" valign="top">
 
-![그레이디언트 편집기 - 모두 지우기](gradient-map.resources/remove.gif "그레이디언트 편집기 - 모두 지우기")
+![그레이디언트 편집기 - 모두 지우기](gradient-map.resources/clearall.gif "그레이디언트 편집기 - 모두 지우기")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 ### 보간 모드
 
 핀이 설정되면 사용 가능한 보간 모드를 사용하여 색상이 한 핀에서 다음 모드로 전환하는 방법을 제어할 수 있습니다.
+
+![그레이디언트 편집기 - 보간 모드](gradient-map.resources/interpolationmodes.gif "그레이디언트 편집기 - 보간 모드")
 
 +++선형
 기본 보간 모드: 각 핀 간에 간단한 선형 보간을 적용하여 그레이디언트가 균일하게 진행되도록 합니다.
@@ -217,7 +215,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 
 ### 색상 피커
 
-![그라디언트 편집기 - 색상 피커](gradient-map.resources/image2017-2-17-18-21-29.png "그라디언트 편집기 - 색상 피커")
+![그레이디언트 편집기 - 색상 피커](gradient-map.resources/colorpicker.png "그레이디언트 편집기 - 색상 피커")
 
 [색상 피커]를 사용하면 다음과 같은 여러 가지 방법으로 색상을 설정할 수 있습니다.
 
@@ -251,7 +249,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
   </td>
   <td style="border: 0;" valign="top">
 
-  ![색상 피커 - RGB, HSV 및 Alpha 슬라이더](gradient-map.resources/image2017-2-17-18-31-41.png "색상 피커 - RGB, HSV 및 Alpha 슬라이더")
+  ![색상 피커 - RGB, HSV 및 Alpha 슬라이더](gradient-map.resources/sliders.png "색상 피커 - RGB, HSV 및 Alpha 슬라이더")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![색상 피커 - 색상 되돌리기](gradient-map.resources/image2015-8-27-14-40-39.png "색상 피커 - 색상 되돌리기")
+![색상 피커 - 색상 되돌리기](gradient-map.resources/revertcolor.png "색상 피커 - 색상 되돌리기")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![색상 피커 - 단추](gradient-map.resources/invert2.gif "색상 피커 - 단추")
+![색상 피커 - 단추](gradient-map.resources/colorthumb_buttons.gif "색상 피커 - 단추")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ LMB를 누른 상태에서 선택한 핀을 그레이디언트 막대를 따라 
 
 [그레이디언트 스포이드]는 참조 사진에 선을 그리는 것만으로도 복잡한 그레이디언트를 만들 수 있으므로 이 노드가 제공하는 가장 유용한 기능 중 하나입니다.
 
-![그레이디언트 편집기 - 그레이디언트 선택기](gradient-map.resources/pickgradient.gif "그레이디언트 편집기 - 그레이디언트 선택기")
+![그레이디언트 편집기 - 그레이디언트 선택기](gradient-map.resources/gradient_eyedropper.gif "그레이디언트 편집기 - 그레이디언트 선택기")
 
 <b>정밀도</b> 슬라이더를 사용하면 키 수를 늘리거나 줄여 새로 만든 그레이디언트를 조정하는 데 도움이 됩니다. 해당 값이 낮을수록 선택한 값과 더 정확하게 일치합니다.
 

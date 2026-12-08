@@ -10,10 +10,9 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '331'
+source-wordcount: '341'
 ht-degree: 1%
 ---
 
@@ -84,7 +83,14 @@ FX-Map은 이미지나 패턴 입력을 반복해서 복제 및 세분화할 수
 
 ## 예
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
+
+## 샘플 프로젝트
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
 
 ## 샘플 프로젝트
 

@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 후처리 효과
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '726'
+source-wordcount: '727'
 ht-degree: 4%
 ---
 
@@ -22,9 +22,9 @@ ht-degree: 4%
 
 카메라 속성에서 포스트 효과가 렌더링을 개선하거나 특정 재질 속성을 확인하도록 할 수 있습니다.
 
-이러한 효과는 자체 개발되었으며 래스터라이저와 GPU 패스트레이서 [렌더러](../../../../interface/3d-view/3d-renderers/3d-renderers.md)에서만 사용할 수 있습니다.
+이러한 효과는 자체 개발되었으며 래스터라이저와 GPU 경로 추적기 [렌더러](../../../../interface/3d-view/3d-renderers/3d-renderers.md)에서만 사용할 수 있습니다.
 
-[3D 장면 리소스](../../../../resources/3d-scene-resource/3d-scene-resource.md) 또는 [장면 상태 파일](../../../../working-with-3d-scenes/working-with-3d-scenes.md)을 저장할 때 활성화된 모든 게시물 효과는 장면 상태의 일부로 저장됩니다.
+[3D 장면 리소스](../../../../resources/3d-scene-resource/3d-scene-resource.md) 또는 [장면 상태 파일](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)을 저장할 때 활성화된 모든 게시물 효과는 장면 상태의 일부로 저장됩니다.
 
 ## 톤 매핑
 

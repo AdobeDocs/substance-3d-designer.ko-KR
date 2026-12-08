@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Substance 그래프에서 상속
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Substance 그래프에서 상속
 
 이 페이지에서는 [Substance 3D Designer](https://www.adobe.com/kr/products/substance3d-designer.html)의 [Substance 그래프](../../compositing-graphs/substance-compositing-graphs.md)에서 상속이 적용되는 방법과 상속이 그래프의 출력에 미치는 영향에 대해 설명합니다.
 
-![상속 메서드](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "상속 메서드"){width="1400px"}
+![상속 메서드](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "상속 메서드"){zoomable="yes"}
 
 ## 개요
 
 Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *상속*&#x200B;할 수 있습니다. 상속은 원본의 값을 변경하면 원본에서 상속되는 모든 노드에서 *해당 변경을 수행*&#x200B;함을 의미합니다. 이는 Substance 3D Designer이 파라메트릭 에셋을 생성하는 토대를 제공하는 기본 개념 중 하나입니다.
-
->[!NOTE]
->
-> 상속을 설명하는 주석이 달린 프로젝트 파일은 이 설명서의 [샘플 Substance 그래프](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) 섹션에서 사용할 수 있습니다.
 
 ### 상속 메서드
 
@@ -36,7 +32,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![&#39;Absolute&#39; 상속 메서드 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "&#39;Absolute&#39; 상속 메서드 아이콘"){width="128px"}
+![&#39;Absolute&#39; 상속 메서드 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "&#39;Absolute&#39; 상속 메서드 아이콘"){width="128"}
 
 <b>절대</b>
 
@@ -45,7 +41,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 </td>
 <td style="border: 0;" valign="top">
 
-![&#39;Relative to input&#39; 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;Relative to input&#39; 상속 메서드에 대한 아이콘"){width="128px"}
+![&#39;Relative to input&#39; 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;Relative to input&#39; 상속 메서드에 대한 아이콘"){width="128"}
 
 <b>입력 기준</b>
 
@@ -54,7 +50,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 </td>
 <td style="border: 0;" valign="top">
 
-![부모 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "부모 상속 메서드에 대한 아이콘"){width="128px"}
+![부모 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "부모 상속 메서드에 대한 아이콘"){width="128"}
 
 <b>부모에 대한 상대</b>
 
@@ -64,7 +60,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 </tr>
 </table>
 
-![상속 메서드 데모](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "상속 메서드 데모")
+![상속 메서드 데모](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "상속 메서드 데모"){zoomable="yes"}
 
 상속 메서드는 노드의 [기본 매개 변수](../../compositing-graphs/graph-parameters/graph-parameters.md)에 적용됩니다. 이 매개 변수는 모든 노드에서 해당 동작의 *기본 측면*&#x200B;을 제어하는 공통 매개 변수 집합입니다. 이러한 매개 변수에는 다음이 포함됩니다.
 
@@ -128,7 +124,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 >[!WARNING]
 >
 > SBSAR(Substance 3D 에셋 파일)에 패키지를 게시할 때 상위 경로가 *그대로 적용*&#x200B;됩니다. 즉, 매개 변수를 *Absolute* 상속 메서드에 설정하면 해당 매개 변수가 게시된 에셋의 현재 값에 *잠금*&#x200B;됩니다.\
-> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
+> 예를 들어 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드 또는 [최적화 목적](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)에 대해 권장되지만, *명확하고 계획적인 목적*&#x200B;이 없으면 Substance 그래프에서 작업할 때 *강력하게*&#x200B;에서는 *상대...* 상속 방법을 사용하는 것이 좋습니다.
 
 ### 직접 편집
 
@@ -144,7 +140,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![&#39;Relative to input&#39; 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;Relative to input&#39; 상속 메서드에 대한 아이콘"){width="128px"}
+![&#39;Relative to input&#39; 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;Relative to input&#39; 상속 메서드에 대한 아이콘"){width="128"}
 
 <b>입력 기준</b>
 
@@ -153,7 +149,7 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 </td>
 <td style="border: 0;" valign="top">
 
-![부모 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "부모 상속 메서드에 대한 아이콘"){width="128px"}
+![부모 상속 메서드에 대한 아이콘](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "부모 상속 메서드에 대한 아이콘"){width="128"}
 
 <b>부모에 대한 상대</b>
 
@@ -172,24 +168,26 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![기본 입력 색상/회색 음영](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![기본 입력 색상](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![기본 입력 색상/회색 음영](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![기본 입력 회색 음영](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![기본 입력 색상](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![기본 입력 회색 음영](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 해당 [입력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) 노드에서 **RMB**&#x200B;을 클릭하고 컨텍스트 메뉴에서 **기본 입력으로 설정** 옵션을 선택하여 입력 중 하나를 그래프의 **기본 입력**&#x200B;으로 설정할 수 있습니다.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![입력 커넥터 형식](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "입력 커넥터 형식")
+![입력 커넥터 형식](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "입력 커넥터 형식"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 아래는 상위에서 아래로 이어지는 배우들에서 설정한 다양한 상속 사례들과 상속 방법의 상호 작용을 다룬 몇 가지 예들이다.
 
 1. 애플리케이션
-1. 호스트 그래프
-1. 호스트 그래프의 인스턴스 노드
-1. 하위 그래프 - 즉, 인스턴스 노드에서 참조하는 그래프
-1. 하위 그래프의 노드
+2. 호스트 그래프
+3. 호스트 그래프의 인스턴스 노드
+4. 하위 그래프 - 즉, 인스턴스 노드에서 참조하는 그래프
+5. 하위 그래프의 노드
 
 배우에 대해 설정된 *상속 메서드*&#x200B;가 주황색으로 표시됩니다. 소스에 대한 *상속 흐름*&#x200B;이 주황색 선으로 표시됩니다.
 
 문자는 기본 매개 변수의 *개별 집합*&#x200B;을 나타내며, 각 작업자가 상속한 데이터를 팔로우하는 데 도움이 됩니다.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ 예제 A
 
-**예제 A**
+![상속 다이어그램 A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "상속 다이어그램 A"){zoomable="yes" align="center" width="60%"}
 
-![상속 다이어그램 A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "상속 다이어그램 A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ 예 B
 
-**예제 B**
+![상속 다이어그램 B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "상속 다이어그램 B"){zoomable="yes" align="center" width="60%"}
 
-![상속 다이어그램 B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "상속 다이어그램 B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ 예 C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![상속 다이어그램 C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "상속 다이어그램 C"){zoomable="yes" align="center" width="60%"}
 
-**예제 C**
++++
 
-![상속 다이어그램 C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "상속 다이어그램 C"){zoomable="yes"}
++++ 예제 D
 
-</td>
-<td style="border: 0;" valign="top">
+![상속 다이어그램 D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "상속 다이어그램 D"){zoomable="yes" align="center" width="60%"}
 
-**예제 D**
++++
 
-![상속 다이어그램 D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "상속 다이어그램 D"){zoomable="yes"}
+## 샘플 프로젝트
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## 상속 문제 해결
@@ -293,6 +283,6 @@ Substance 그래프의 모든 노드는 소스의 일부 매개 변수 값을 *�
 
 [혼합](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) 노드는 매우 자주 사용되기 때문에 매우 취약합니다. <b>배경</b> 입력은 기본 입력입니다.
 
-![출력 크기 상속](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "출력 크기 상속"){width="512px"}
+![출력 크기 상속](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "출력 크기 상속"){width="512px" zoomable="yes"}
 
 두 입력을 혼합하는 순서에 주의해야 합니다. 필요한 혼합 모드가 가능하게 하는 경우 그래프를 아래로 유지하려는 해상도와 정밀도가 배경 입력에 연결되어야 합니다. 그렇지 않은 경우에는 혼합 노드의 기본 매개변수와 상속 방법을 조정하여 보정할 수 있습니다.

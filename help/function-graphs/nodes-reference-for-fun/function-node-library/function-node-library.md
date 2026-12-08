@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 함수 노드 라이브러리
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -22,17 +22,15 @@ ht-degree: 6%
 
 이러한 도구는 다음과 같은 여러 범주로 정렬됩니다.
 
-<a name="sdf-functions"></a>
-
 ## SDF 기능
 
 이러한 노드를 사용하면 전용 **SDF 함수** 매개 변수를 사용하여 [모양 스플래터 v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) 및 [3d 뷰어](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) 노드에서 3D 모양을 생성하는 데 사용할 수 있는 SDF 함수를 제작할 수 있습니다.
 
 >[!INFO]
 > 
-> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](function-nodes-sdf-functions/working-with-sdf-functions.md)
+> SDF 함수와 관련된 개념 및 작업 과정에 대해 자세히 알아보려면 전용 페이지로 이동하십시오. [SDF 함수 작업](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -148,14 +146,14 @@ ht-degree: 6%
 [거칠음 설정](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
-
-<a name="comparison"></a>
 
 ## 비교
 
@@ -177,8 +175,6 @@ Not equal float4
 
 </td>
 <td style="border: 0;" valign="top">
-
-<a name="conversion"></a>
 
 ## 전환
 
@@ -209,15 +205,11 @@ Height 균형
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
-
 ## 상수
 
 파이
 
 Pi
-
-<a name="parity"></a>
 
 ## 패리티
 
@@ -228,14 +220,14 @@ Pi
 패리티 테스트
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## 수학
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -312,14 +304,14 @@ Smoothstep
 부동 자르기
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## 색상
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -398,14 +390,14 @@ ACE 토네마퍼
 Hejl 토네마퍼
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## 변환
 
@@ -430,13 +422,11 @@ vec2 회전(라디안)
 타일 행렬
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## 임의
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -478,14 +468,14 @@ vec2 회전(라디안)
 </table>
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="easings"></a>
+<td style="border: 0;" valign="top">
 
 ## 이징
 
@@ -532,13 +522,11 @@ vec2 회전(라디안)
 부드럽게 나가기 사인
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="various"></a>
+<td style="border: 0;" valign="top">
 
 ## 다양성
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -603,6 +591,8 @@ integer4 8 입력 전환
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

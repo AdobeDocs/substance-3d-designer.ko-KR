@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 환경 설정
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| **응용 프로그램 언어 선택** *기본값: 시스템* | 이 설정은 응용 프로그램 인터페이스에 사용되는 언어를 정의합니다. &#39;*시스템*&#39; 옵션은 시스템 언어 설정에서 언어를 자동으로 검색합니다. 사용 가능한 언어는 [시스템 요구 사항](../../getting-started/system-requirements/system-requirements.md)에 나열되어 있습니다.  **참고:** 이 설정을 변경하면 응용 프로그램을 다시 시작한 후에만 적용됩니다. |
+| **응용 프로그램 언어 선택** *기본값: 시스템* | 이 설정은 응용 프로그램 인터페이스에 사용되는 언어를 정의합니다. &#39;*시스템*&#39; 옵션은 시스템 언어 설정에서 언어를 자동으로 검색합니다. 사용 가능한 언어는 [시스템 요구 사항](../../before-you-start/system-requirements/system-requirements.md)에 나열되어 있습니다.  **참고:** 이 설정을 변경하면 응용 프로그램을 다시 시작한 후에만 적용됩니다. |
 
 ### 보기
 
 |  |  |
 | --- | --- |
-| <b>확대 보기 반전</b>  *기본값: 선택 취소됨* | 선택하면 확대/축소 컨트롤이 [2D 보기](../../interface/2d-view/2d-view.md), [3D 보기](../../interface/3d-view/3d-view.md) 및 [그래프](../../interface/the-graph-view/the-graph-view.md)에서 반전됩니다. |
+| <b>확대 보기 반전</b><br>기본값: 선택 취소됨 | 선택하면 확대/축소 컨트롤이 [2D 보기](../../interface/2d-view/2d-view.md), [3D 보기](../../interface/3d-view/3d-view.md) 및 [그래프](../../interface/the-graph-view/the-graph-view.md)에서 반전됩니다. |
 
 ### 경로
 
 |  |  |
 | --- | --- |
-| <b>경로 저장/내보내기</b>  *기본값: 마지막 경로* | 제안된 저장/내보내기 경로가 마지막으로 선택한 경로인지 [SBS 패키지](../../getting-started/overview/overview.md)의 경로인지 결정합니다. 마지막으로 선택한 경로는 세션 전체에 저장됩니다. |
+| <b>경로 저장/내보내기</b>  *기본값: 마지막 경로* | 제안된 저장/내보내기 경로가 마지막으로 선택한 경로인지 [SBS 패키지](../../before-you-start/overview/overview.md)의 경로인지 결정합니다. 마지막으로 선택한 경로는 세션 전체에 저장됩니다. |
 | <b>임시 폴더</b>  *기본값: 시스템 OS에 따른 경로* | 그래프의 이미지 데이터가 할당된 메모리 풀(<b>메모리 > 이미지 캐시</b> 아래 참조)을 초과하면 오버플로된 데이터가 디스크에 기록됩니다. 이 설정을 사용하면 오버플로된 이미지 캐시 데이터가 기록되는 위치를 정의할 수 있습니다.   이 위치는 마지막 수동 저장 이후 최신 수정 사항이 있는 현재 열려 있는 SBS 패키지 사본을 저장하는 데도 사용됩니다. |
 
 ### 메모리
@@ -73,10 +73,10 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>메모리 예산</b>  *기본값: 자동* | 이 할당은 전체 시스템 메모리 풀의 약 75%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
+| <b>메모리 예산</b><br>기본값: 자동 | 이 할당은 전체 시스템 메모리 풀의 약 75%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
 
 디스크에 쓰는 것은 시스템 메모리에 쓰는 것보다 *크기가 느린*&#x200B;입니다. 따라서 넘치는 데이터를 임시 폴더에 기록해야 하므로 그래프 렌더링 시간이 *기하급수적으로 증가*&#x200B;합니다.\
-이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
+이러한 문제가 발생하지 않도록 하려면 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 사용량을 줄이는 방법을 살펴보는 것이 좋습니다.
 
 #### 작업 스케줄러
 
@@ -85,7 +85,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>메모리 예산</b>  *기본값: 자동* | 이 할당은 전체 시스템 메모리 풀의 약 10%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
+| <b>메모리 예산</b><br>기본값: 자동 | 이 할당은 전체 시스템 메모리 풀의 약 10%에 자동으로 계산됩니다. 이 값을 수동으로 설정하려면 &#39;*사용자 지정*&#39; 옵션을 선택하고 인접한 입력 필드에 값을 설정합니다. |
 
 ### 사용자 인터페이스
 
@@ -109,7 +109,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>.sbsar에 게시하거나 다른 응용 프로그램으로 보낼 때 항상 .sbs 파일 저장</b>  *기본값: True* | [게시](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)하거나 다른 응용 프로그램으로 보낼 때 SBS 패키지의 자동 저장을 제어합니다. |
+| <b>.sbsar에 게시하거나 다른 응용 프로그램으로 보낼 때 항상 .sbs 파일 저장</b><br>기본값: True | [게시](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)하거나 다른 응용 프로그램으로 보낼 때 SBS 패키지의 자동 저장을 제어합니다. |
 
 ### 쿠커
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> 설명서의 [성능 최적화 지침](../../best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
+> 설명서의 [성능 최적화 지침](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) 섹션에서 그래프의 메모리 점유율을 줄이기 위한 제안 사항을 살펴보는 것이 좋습니다.
 
 ## 프로젝트
 
@@ -137,32 +137,33 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>Tab 키가 노드 메뉴를 표시합니다</b>  *기본값: 선택됨* | 선택하면 &#39;Tab&#39; 키가 <b>노드 메뉴</b>를 열고 &#39;Space&#39; 키의 기능을 복제합니다. |
-| <b>커넥터를 클릭하여 노드를 만들 수 있도록 설정</b>  *기본값: 선택됨* | 선택한 경우 커넥터를 클릭하면 커서를 드래그하고 그래프 빈 공간에 만든 링크를 놓아 <b>노드 메뉴</b>를 표시합니다.   클릭한 커넥터의 유형에 따라 메뉴도 *필터링*&#x200B;됩니다. 즉, 클릭한 커넥터와 호환되는 노드만 표시됩니다. |
-| <b>그래프를 열 때 3D 보기에서 출력 보기</b>  *기본값: 선택됨* | 선택하면 모든 그래프 출력이 해당 그래프를 열 때 [3D 보기](../../interface/3d-view/3d-view.md)에 자동으로 적용됩니다.   또한 스트림의 일부인 모든 노드를 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
+| <b>Tab 키가 노드 메뉴를 표시합니다</b><br>기본값: 선택됨 | 선택하면 &#39;Tab&#39; 키가 <b>노드 메뉴</b>를 열고 &#39;Space&#39; 키의 기능을 복제합니다. |
+| <b>커넥터를 클릭하여 노드를 만들 수 있도록 설정</b><br>기본값: 선택됨 | 선택한 경우 커넥터를 클릭하면 커서를 드래그하고 그래프 빈 공간에 만든 링크를 놓아 <b>노드 메뉴</b>를 표시합니다.   클릭한 커넥터의 유형에 따라 메뉴도 *필터링*&#x200B;됩니다. 즉, 클릭한 커넥터와 호환되는 노드만 표시됩니다. |
+| <b>그래프를 열 때 3D 보기에서 출력 보기</b><br>기본값: 선택됨 | 선택하면 모든 그래프 출력이 해당 그래프를 열 때 [3D 보기](../../interface/3d-view/3d-view.md)에 자동으로 적용됩니다.   또한 스트림의 일부인 모든 노드를 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
+| <b>새 프레임을 만들 때 임의의 색상 사용</b><br>기본값: 선택됨 | 선택하면 모든 그래프의 모든 새 프레임에서 임의 색조를 사용합니다. 선택하지 않으면 기본 파란색 색조가 사용됩니다. |
 
 ### Substance 합성 그래프
 
 |  |  |
 | --- | --- |
-| <b>그래프를 열 때 모든 노드 축소판 자동 계산</b>  *기본값: 선택됨* | 선택하면 그래프를 로드할 때 모든 노드 축소판을 자동으로 렌더링합니다. |
-| <b>그래프를 열 때 2D 보기에서 출력 보기</b>  *기본값: 선택됨* | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)에서 첫 번째 그래프 출력이 자동으로 표시됩니다. 또한 스트림의 일부인 모든 노드를 해당 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
-| <b>새로 만든 합성 노드를 자동으로 표시</b>  *기본값: 선택됨* | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)가 자동으로 업데이트되어 새로 만든 노드의 출력을 표시합니다. |
-| <b>색상/회색조 변환 노드 자동 삽입</b>  *기본값: 선택 취소됨* | 선택하면 *특정 노드를 배치*&#x200B;하여 적절한 변환을 수행하여 색상/회색 음영 연결 유형의 불일치를 자동으로 해결합니다.   *회색 음영* 출력(회색 커넥터)이 *색상* 입력(노란색 커넥터)에 연결되면 [그레이디언트 맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다.   *색상* 출력(노란색 커넥터)이 *회색 음영* 입력(회색 커넥터)에 연결되면 [회색 음영 전환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다. |
-| <b>컨텍스트에서 그래프 편집 사용</b>  *기본값: 선택 취소됨* | 기본적으로 노드를 마우스 오른쪽 단추로 클릭하여 [인스턴스 노드](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)에서 참조하는 그래프를 열고 <b>참조 열기</b>를 선택하면 해당 그래프가 *격리된 상태로* 로드되고 편집됩니다.   이 옵션을 선택하면 현재 그래프에서 인스턴스 *에 전달된 정보를 사용하여 인스턴스*&#x200B;에서 참조하는 그래프를 편집할 수 있습니다. 이렇게 하려면 인스턴스 노드를 마우스 오른쪽 단추로 클릭하고 <b>컨텍스트에서 참조 열기</b>를 선택하거나 Ctrl+E 키 입력을 사용합니다.   즉, 인스턴스 그래프는 인스턴스 그래프의 컨텍스트에서 편집할 수 있습니다. 이 기능은 작업 중인 그래프에서 편집 내용을 확인하는 데 매우 유용합니다. 아래의 예를 참조하십시오.  **참고:** 컨텍스트 편집을 사용할 때 [그래프 속성](../../compositing-graphs/graph-parameters/graph-parameters.md)에서 <b>미리 보기</b> 및 <b>사전 설정</b> 탭이 *비활성화*&#x200B;됩니다. |
+| <b>그래프를 열 때 모든 노드 축소판 자동 계산</b><br>기본값: 선택됨 | 선택하면 그래프를 로드할 때 모든 노드 축소판을 자동으로 렌더링합니다. |
+| <b>그래프를 열 때 2D 보기에서 출력 보기</b><br>기본값: 선택됨 | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)에서 첫 번째 그래프 출력이 자동으로 표시됩니다. 또한 스트림의 일부인 모든 노드를 해당 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드로 렌더링하는 효과가 있습니다. |
+| <b>새로 만든 합성 노드를 자동으로 표시</b><br>기본값: 선택됨 | 선택하면 [2D 보기](../../interface/2d-view/2d-view.md)가 자동으로 업데이트되어 새로 만든 노드의 출력을 표시합니다. |
+| <b>색상/회색조 변환 노드 자동 삽입</b><br>기본값: 선택 취소됨 | 선택하면 *특정 노드를 배치*&#x200B;하여 적절한 변환을 수행하여 색상/회색 음영 연결 유형의 불일치를 자동으로 해결합니다.   *회색 음영* 출력(회색 커넥터)이 *색상* 입력(노란색 커넥터)에 연결되면 [그레이디언트 맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다.   *색상* 출력(노란색 커넥터)이 *회색 음영* 입력(회색 커넥터)에 연결되면 [회색 음영 전환](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) 노드가 두 커넥터 사이에 자동으로 배치됩니다. |
+| <b>컨텍스트에서 그래프 편집 사용</b><br>기본값: 선택 취소됨 | 기본적으로 노드를 마우스 오른쪽 단추로 클릭하여 [인스턴스 노드](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)에서 참조하는 그래프를 열고 <b>참조 열기</b>를 선택하면 해당 그래프가 *격리된 상태로* 로드되고 편집됩니다.   이 옵션을 선택하면 현재 그래프에서 인스턴스 *에 전달된 정보를 사용하여 인스턴스*&#x200B;에서 참조하는 그래프를 편집할 수 있습니다. 이렇게 하려면 인스턴스 노드를 마우스 오른쪽 단추로 클릭하고 <b>컨텍스트에서 참조 열기</b>를 선택하거나 Ctrl+E 키 입력을 사용합니다.   즉, 인스턴스 그래프는 인스턴스 그래프의 컨텍스트에서 편집할 수 있습니다. 이 기능은 작업 중인 그래프에서 편집 내용을 확인하는 데 매우 유용합니다. 아래의 예를 참조하십시오.  **참고:** 컨텍스트 편집을 사용할 때 [그래프 속성](../../compositing-graphs/graph-parameters/graph-parameters.md)에서 <b>미리 보기</b> 및 <b>사전 설정</b> 탭이 *비활성화*&#x200B;됩니다. |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![직접 편집 사용 안 함](preferences-window.resources/substance3ddesigner_incontext_no.gif "직접 편집 사용 안 함")
+![직접 편집 사용 안 함](preferences-window.resources/in-context-editing-disabled.gif "직접 편집 사용 안 함")
 
 *참조 열기*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![직접 편집 사용](preferences-window.resources/substance3ddesigner_incontext_yes.gif "직접 편집 사용")
+![직접 편집 사용](preferences-window.resources/in-context-editing-enabled.gif "직접 편집 사용")
 
 *컨텍스트에서 참조 열기*
 
@@ -176,8 +177,8 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>기본적으로 숨겨진 환경</b>  *기본값: 선택됨* | [환경](../../interface/3d-view/3d-view.md) 기본 표시 여부 설정을 결정합니다. 숨겨지면 3D 보기 배경이 *단색*&#x200B;으로 바뀝니다. |
-| <b>뷰포트 크기 조절</b>  *기본값: 자동* | 시스템에서 디스플레이 비율을 사용할 때 3D 보기 렌더링 해상도의 비율을 제어합니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>자동</i>: 렌더링 해상도는 <i>크기 조정</i> 디스플레이 해상도를 기반으로 합니다.</li> <li data-preserve-html="true"><i>없음</i>: 렌더링 해상도는 <i>네이티브</i> 디스플레이 해상도를 기반으로 합니다.</li> </ul> |
+| <b>기본적으로 숨겨진 환경</b><br>기본값: 선택됨 | [환경](../../interface/3d-view/3d-view.md) 기본 표시 여부 설정을 결정합니다. 숨겨지면 3D 보기 배경이 *단색*&#x200B;으로 바뀝니다. |
+| <b>뷰포트 크기 조절</b><br>기본값: 자동 | 시스템에서 디스플레이 비율을 사용할 때 3D 보기 렌더링 해상도의 비율을 제어합니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>자동</i>: 렌더링 해상도는 <i>크기 조정</i> 디스플레이 해상도를 기반으로 합니다.</li> <li data-preserve-html="true"><i>없음</i>: 렌더링 해상도는 <i>네이티브</i> 디스플레이 해상도를 기반으로 합니다.</li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>GPU 광선 추적</b>  *기본값: 선택됨* | 선택하면 [호환 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing)의 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU에서 DXR 강제 사용</li> </ul> |
+| <b>GPU 광선 추적</b><br>기본값: 선택됨 | 선택하면 [호환 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing)의 GPU에서 광선 추적이 수행됩니다.   다음 GPU 광선 추적 백엔드가 NVIDIA GPU 아키텍처에 따라 기본값이 됩니다.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: 튜링 이상</li> <li data-preserve-html="true"><i>옵션</i>: Pascal 및 Maxwell</li> </ul>  **참고:** GPU 기반 베이커에 대한 자세한 내용은 [Substance 베이커](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/home) 설명서의 [GPU 광선 추적](https://experienceleague.adobe.com/ko/docs/substance-3d/bakers/features/gpu-raytracing) 섹션에서 확인할 수 있습니다.  **팁:** 응용 프로그램을 시작할 때 다음 *명령줄 인수*&#x200B;를 사용하여 다른 GPU 광선 추적 백엔드를 *강제*&#x200B;할 수 있습니다. <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Nvidia 튜링 또는 이후 GPU에서 Optix 강제 사용</li> <li data-preserve-html="true"><code>—force-dxr</code> : Nvidia Pascal GPU에서 DXR 강제 사용</li> </ul> |
 
 ## 라이브러리
 

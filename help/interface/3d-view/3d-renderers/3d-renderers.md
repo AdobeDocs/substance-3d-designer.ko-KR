@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 다양한 미리 보기 품질과 성능을 위해 3D 보기에서 래스터라이저와 패스파트레서 렌더러 중 하나를 선택합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 3D 렌더러
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # 3D 렌더러
 
 이 3D 보기는 다음 4개의 렌더러를 제공합니다.
 
-* 두 가지 버전의 Adobe 사내 3D 렌더러: 그림자 지원을 통한 실시간 시각화를 위한 래스터화와 그림자, 반사, 복잡한 재질 속성 등의 정확한 렌더링을 위한 GPU 패스트레이서.
+* 두 가지 버전의 Adobe 사내 3D 렌더러: 그림자 지원을 통한 실시간 시각화를 위한 래스터화와 그림자, 반사, 복잡한 재질 속성 등의 정확한 렌더링을 위한 GPU 경로 추적기입니다.
 * 더 이상 사용되지 않는 두 서드파티 렌더러: OpenGL 및 NVIDIA&#39;s Iray.
 
 >[!NOTE]
@@ -33,7 +31,7 @@ ht-degree: 7%
 > 
 > 다음 위치에서 드라이버를 찾을 수 있습니다. [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ 래스터라이저/GPU 패스파처 비교
++++ 래스터라이저/GPU 경로 추적기 비교
 
 <table>
   <tr>
@@ -43,7 +41,7 @@ ht-degree: 7%
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>GPU 패스트레이서</i>
+      <br><i>GPU 경로 추적기</i>
     </td>
   </tr>
 </table>
@@ -178,7 +176,7 @@ Height 시각화 방법에는 두 가지가 있습니다.
 
 <b>테셀레이션 + 변위</b> - 형상을 세분화하고 정점을 표준을 따라 배치합니다.
 
-Adobe Standard 자료는 설명서의 [이 섹션](https://experienceleague.adobe.com/ko/docs/substance-3d/general-knowledge/asm/adobe-standard-material)에 자세히 설명되어 있습니다.
+Adobe Standard Material은 설명서의 [이 섹션](https://experienceleague.adobe.com/ko/docs/substance-3d/general-knowledge/asm/adobe-standard-material)에 자세히 설명되어 있습니다.
 
 +++
 
@@ -198,7 +196,7 @@ Height 시각화 방법에는 두 가지가 있습니다.
 
 +++ Blinn
 
-&quot;이전 - 세대&quot;, PBR이 아닌 올바른 셰이더입니다. [불투명도], [Specular] 및 [표준]과 같은 표준 채널 옆에 [확산], [Height] 및 [광택] 채널을 사용합니다.
+&quot;이전 - 세대&quot;, PBR이 아닌 올바른 셰이더입니다. [불투명도], [Specular] 및 [표준]과 같은 표준 채널 옆에 확산, Height 및 광택도 채널을 사용합니다.
 
 Height 시각화 방법에는 두 가지가 있습니다.
 

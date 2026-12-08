@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 스플라인 패스 도구
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 0%
@@ -34,4 +34,4 @@ ht-degree: 0%
 
 >[!TIP]
 >
-> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.
+> 도구 집합을 최대한 활용하기 위해 [경로 및 자유 곡선 도구 작업](../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)에 대해 배우는 것이 좋습니다.

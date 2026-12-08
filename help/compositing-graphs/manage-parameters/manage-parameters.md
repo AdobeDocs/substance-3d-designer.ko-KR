@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 파라미터 관리
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 
 매개 변수를 직접 조정하는 것 이외의 다른 방법으로 제어해야 하는 경우 Designer에서는 다음과 같은 몇 가지 유용한 동작을 제공합니다.
 
-* 노드의 모든 매개 변수 값을 [복사하여 붙여넣기](#copy-paste-parameters)
+* 노드의 모든 매개 변수 값을 [복사하여 붙여넣기](#copy-and-paste-parameters)
 * 나중에 다시 사용할 수 있도록 노드의 값 또는 모든 매개 변수를 [사전 설정 파일](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)에 저장합니다.
 * 노드의 [매개 변수를 노출](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)하여 액세스 가능하게 만들고 함께 연결합니다
 * 다른 매개 변수의 값에 따라 [매개 변수 숨기기 또는 표시](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md)
@@ -53,7 +53,7 @@ ht-degree: 3%
 이 메뉴의 작업은 해당 섹션에 나열된 매개 변수 *모두*&#x200B;에 영향을 줍니다.
 
 * <b>노출 매개 변수:</b> &#39;일괄 노출 매개 변수&#39; 대화 상자를 엽니다. 노출된 모든 매개 변수에 대해 액션은 새로운 그래프 입력을 만들고 해당 그래프 입력을 사용하여 함수를 자동으로 설정합니다. [이 전용 페이지](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)에서 매개 변수를 표시하는 방법에 대해 자세히 알아보세요.
-* <b>매개 변수 복사:</b> 아래의 [매개 변수 복사 및 붙여넣기](#copy-paste-parameters) 섹션을 참조하세요.
+* <b>매개 변수 복사:</b> 아래의 [매개 변수 복사 및 붙여넣기](#copy-and-paste-parameters) 섹션을 참조하세요.
 * <b>매개 변수 붙여넣기:</b> 아래의 [매개 변수 복사 및 붙여넣기](../../compositing-graphs/manage-parameters/manage-parameters.md) 섹션을 참조하세요.
 * <b>매개 변수를 사전 설정 파일로 저장:</b> [이 전용 페이지](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)에서 매개 변수 사전 설정에 대해 자세히 알아보세요.
 * <b>사전 설정 파일에서 매개 변수 적용:</b> [이 전용 페이지](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)의 매개 변수 사전 설정에 대해 자세히 알아보세요.
@@ -139,7 +139,7 @@ ht-degree: 3%
 
 이 작업...
 
-* [매개 변수 복사/붙여넣기](#copy-paste-parameters)
+* [매개 변수 복사/붙여넣기](#copy-and-paste-parameters)
 * [사전 설정 파일 저장/적용](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...이러한 atomic node에는 사용할 수 없습니다.

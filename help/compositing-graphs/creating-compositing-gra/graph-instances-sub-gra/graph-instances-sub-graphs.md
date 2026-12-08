@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 그래프 인스턴스 및 하위 그래프
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -30,15 +30,11 @@ ht-degree: 0%
 
 Designer에서 노드 체인을 복제할 때마다 해당 체인을 하위 그래프으로 분할하여 재사용하거나 업데이트할 수 있습니다.
 
->[!NOTE]
->
-> *사용자 지정* 필터에 대한 하위 그래프의 간단한 설정을 보여 주는 프로젝트 파일은 이 설명서의 [샘플 Substance 그래프](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) 섹션에서 확인할 수 있습니다.
-
 ### 그래프 인스턴스를 어떻게 만듭니까?
 
 그래프 A를 탐색기에서 다른 그래프 B로 드래그하여 그래프 A를 참조하는 <b>인스턴스 노드</b>를 만듭니다.
 
-노드를 선택하고 컨텍스트 메뉴에서 &#39;선택 항목에서 그래프 만들기&#39;를 사용하여 노드를 새 그래프로 빠르게 분할할 수 있습니다. 그러면 새 그래프의 식별자를 설정하라는 메시지가 표시되며, 이 식별자는 고유해야 합니다.
+노드를 선택하고 컨텍스트 메뉴에서 &#39;선택 항목에서 그래프 만들기&#39;를 사용하여 노드를 새 그래프로 빠르게 분할할 수 있습니다. 그러면 새 그래프의 식별자를 설정하라는 메시지가 표시되며, 이는 고유해야 합니다.
 
 선택한 노드가 그래프의 다른 노드에 연결된 경우 이러한 연결을 하위 그래프로 전달하려면 새 그래프에 [입력](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) 및 [출력](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드도 만들어야 합니다.
 
@@ -60,7 +56,7 @@ Designer에서 노드 체인을 복제할 때마다 해당 체인을 하위 그�
 
 ### 그래프 인스턴스의 소스 그래프를 검사할 수 있습니까?
 
-![(틱)](graph-instances-sub-graphs.resources/check.svg) 예, **Substance 3D 파일(SBS)**&#x200B;에서 로드된 그래프 인스턴스의 경우 *전용*&#x200B;입니다. 이러한 인스턴스 노드에는 *진한 빨강* 레이블이 있습니다.\
+![(틱)](graph-instances-sub-graphs.resources/check.svg) 예, **Substance 3D 파일(SBS)**&#x200B;에서 로드된 그래프 인스턴스의 경우 *만*. 이러한 인스턴스 노드에는 *진한 빨강* 레이블이 있습니다.\
 노드를 마우스 오른쪽 단추로 클릭하여 상황별 메뉴를 열고 **참조 열기** 옵션을 선택합니다.
 
 >[!NOTE]
@@ -75,3 +71,9 @@ Designer에서 노드 체인을 복제할 때마다 해당 체인을 하위 그�
 > **Atomic nodes**
 > 
 > *Atomic* 노드는 Substance 엔진의 코드를 통해 직접 구현되며 그래프의 *아니* 인스턴스이므로 atomic이라는 이름이 [Substance 그래프](../../../compositing-graphs/substance-compositing-graphs.md)의 다른 노드를 *모두*&#x200B;에 대해 *가장 작은 빌딩 블록*&#x200B;입니다.
+
+### 샘플 프로젝트
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

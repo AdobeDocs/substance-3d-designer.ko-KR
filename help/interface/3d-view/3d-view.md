@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D 보기
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
-source-wordcount: '3549'
+source-wordcount: '3559'
 ht-degree: 1%
 ---
 
@@ -22,7 +22,7 @@ ht-degree: 1%
 
 3D 보기는 3D 장면에서 재질을 렌더링하는 두 가지 기본 방법도 제공합니다.
 * **래스터라이저** 및 **OpenGL** 렌더러를 사용한 빠른 실시간 시각화
-* 고품질의 광선 추적형 렌더러는 **GPU 패스트레이서** 렌더러를 사용합니다.
+* **GPU 경로 추적기** 렌더러를 사용하여 광선 추적한 고품질 렌더링
 
 자세한 내용은 여기를 참조하세요. [3D 렌더러](3d-renderers/3d-renderers.md)
 
@@ -78,7 +78,7 @@ ht-degree: 1%
 
 <b>선택한 메시에 집중하려면 F를 누르세요</b>. 메시에 프레임을 맞추면 카메라가 움직여 초점을 맞추고 주변을 돈다.
 
-<b>메시를 선택한 상태에서 RMB를 클릭</b>하여 상황에 맞는 메뉴에서 [재질 작업](#material-actions)에 액세스합니다.
+<b>메시를 선택한 상태에서 RMB를 클릭</b>하여 상황에 맞는 메뉴에서 재질 동작에 액세스합니다.
 
 <b>선택을 취소하려면 Esc 키를 누르세요.</b> 커서가 메시 위에 있을 필요는 없습니다.
 
@@ -157,13 +157,13 @@ Designer은 기본적으로 이미지 기반 조명(IBL)과 함께 작동합니�
 Designer은 12개의 사전 설정 망을 제공합니다. 이러한 메시는 균일하고 사용 가능한 UV 좌표를 가지며 타일링 텍스처에 대한 대부분의 시나리오를 제공합니다. 자신의 3D 메시를 가져와 보는 것도 가능합니다.\
 상단 표시줄의 <b>장면</b> 드롭다운 메뉴를 통해 기본 메시 중 하나를 선택합니다.
 
-사용자 지정 3D 장면의 경우 [3D 장면 작업](../../working-with-3d-scenes/working-with-3d-scenes.md) 섹션으로 이동합니다.
+사용자 지정 3D 장면의 경우 [3D 장면 작업](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) 섹션으로 이동합니다.
 
 ![재질 속성 변경](3d-view.resources/3d-materials.gif "재질 속성 변경")
 
 ## 셰이더 속성 변경
 
-Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더들](../../glossary/glossary.md)이 있으며 각 셰이더에는 텍스처 채널 이외의 옵션이 있습니다. 개별적으로 구성할 수 있습니다.
+Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더들](../../learning-tutorials/essentials/glossary/glossary.md#s)이 있으며 각 셰이더에는 텍스처 채널 이외의 옵션이 있습니다. 개별적으로 구성할 수 있습니다.
 
 셰이더는 Designer의 [3D 렌더러](../../interface/3d-view/3d-renderers/3d-renderers.md)마다 다르며 렌더러를 전환할 때는 &#39;공통&#39; 레이블로 표시된 설정만 이월됩니다.
 
@@ -180,14 +180,14 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 > [변위 팝업](displacement/displacement.md#tessellation)에서 **테셀레이션 요소** 매개 변수를 사용하여 메시의 테셀레이션을 조정할 수 있습니다.
 > 해당 매개 변수로 제어되는 특정 속성은 현재 3D 렌더러에 따라 달라집니다.
 > 
-> * **래스터라이저/GPU 패스트레이서:** 이름이 **다듬기 수준**&#x200B;인 개체별 속성. [장면 브라우저](scene-browser/scene-browser.md)에서 `Mesh` 개체를 선택하여 해당 속성을 표시하고 직접 편집합니다.
+> * **래스터라이저/GPU 경로 추적기:** 이름이 **다듬기 수준**&#x200B;인 개체별 속성. [장면 브라우저](scene-browser/scene-browser.md)에서 `Mesh` 개체를 선택하여 해당 속성을 표시하고 직접 편집합니다.
 > * **OpenGL:** **테셀레이션 계수**&#x200B;라는 물질별 속성입니다. [재질 속성](#change-shader-properties)(으)로 이동하여 직접 편집합니다.
 
 ![장면 내보내기](3d-view.resources/3d-view-export-scene.gif "장면 내보내기")
 
 ## 장면 내보내기
 
-[이 페이지](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md)에서 3D 장면 내보내기에 대해 알아보세요.
+[이 페이지](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)에서 3D 장면 내보내기에 대해 알아보세요.
 
 ### 쪽맞춤 메시 내보내기(OpenGL 렌더러만 해당)
 
@@ -220,7 +220,7 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 >
 > **TDR(Windows만 해당)**
 > 
-> 이 기능을 사용하려면 Designer의 [기술 요구 사항](../../getting-started/system-requirements/system-requirements.md)에 명시된 대로 <b>TDR(Timeout Detection and Recovery)</b>이 설명서의 [이 페이지](https://experienceleague.adobe.com/ko/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)의 권장 값과 일치해야 합니다.
+> 이 기능을 사용하려면 Designer의 [기술 요구 사항](../../before-you-start/system-requirements/system-requirements.md)에 명시된 대로 <b>TDR(Timeout Detection and Recovery)</b>이 설명서의 [이 페이지](https://experienceleague.adobe.com/ko/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)의 권장 값과 일치해야 합니다.
 
 ## 메뉴 막대
 
@@ -269,18 +269,18 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 
 <b>현재 장면에서 3D 리소스 만들기...:</b> 현재 장면에서 패키지에 새 [3D 장면 리소스](../../resources/3d-scene-resource/3d-scene-resource.md)를 만듭니다.
 
-<b>상태 파일 불러오기...: </b>외부에 저장된 [장면 상태 파일](../../working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)을 불러옵니다. 3D 메시를 바꾸지 않고 3D 렌더러, 카메라 및 조명에 대한 설정만 로드합니다.
+<b>상태 파일 불러오기...: </b>외부에 저장된 [장면 상태 파일](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)을 불러옵니다. 3D 메시를 바꾸지 않고 3D 렌더러, 카메라 및 조명에 대한 설정만 로드합니다.
 
-<b>메시가 있는 상태 파일 로드...:</b> 외부에 저장된 [장면 상태 파일](../../working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)을 로드합니다. 3D 렌더러, 카메라, 조명 및 해당 참조의 3D 장면에 대한 설정을 로드합니다. .
+<b>메시가 있는 상태 파일 로드...:</b> 외부에 저장된 [장면 상태 파일](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)을 로드합니다. 3D 렌더러, 카메라, 조명 및 해당 참조의 3D 장면에 대한 설정을 로드합니다. .
 
-<b>상태 파일 저장...: </b>3D 보기의 현재 상태를 [장면 상태 파일](../../working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)에 저장합니다.
+<b>상태 파일 저장...: </b>3D 보기의 현재 상태를 [장면 상태 파일](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)(\*.sbsscn)에 저장합니다.
 
-<b>현재 상태를 기본값으로 저장: </b>3D 보기의 현재 상태를 새 3D 보기를 만들 때 기본적으로 사용할 [장면 상태 파일](../../working-with-3d-scenes/working-with-3d-scenes.md)(으)로 설정합니다. 이 파일은 3D 보기를 다시 설정하거나 초기화할 때마다 로드되며 [프로젝트 설정](../../interface/preferences-window/project-settings/project-settings.md)에서 설정할 수 있습니다.
+<b>현재 상태를 기본값으로 저장: </b>3D 보기의 현재 상태를 새 3D 보기를 만들 때 기본적으로 사용할 [장면 상태 파일](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)(으)로 설정합니다. 이 파일은 3D 보기를 다시 설정하거나 초기화할 때마다 로드되며 [프로젝트 설정](../../interface/preferences-window/project-settings/project-settings.md)에서 설정할 수 있습니다.
 
-<b>내보내기 장면:</b> *(래스터라이저/GPU 패스트레이서 렌더러만 해당)* 현재 장면을 [병합된 장면](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md)으로 내보냅니다. 여기서 결과 장면만 기록되고 원래 장면에 대한 모든 참조는 손실됩니다. 내보낸 장면의 내용은 선택한 내보내기 형식에서 지원하는 기능에 따라 달라집니다.\
+<b>내보내기 장면:</b> *(래스터라이저/GPU 경로 추적기 렌더러만 해당)* 현재 장면을 [병합된 장면](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)으로 내보냅니다. 여기서 결과 장면만 기록되고 원래 장면에 대한 모든 참조는 손실됩니다. 내보낸 장면의 내용은 선택한 내보내기 형식에서 지원하는 기능에 따라 달라집니다.\
 사용 가능한 형식: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>레이어가 있는 장면 내보내기:</b> *(래스터화/GPU 패스트레이서 렌더러만 해당)*현재 장면을 [레이어가 있는 장면](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md)으로 내보냅니다. 원본 장면에 대한 모든 편집 내용은 비파괴적 워크플로의 개별 파일에 저장됩니다. 이 옵션은 USD 파일 형식에만 사용할 수 있습니다.\
+<b>레이어가 있는 장면 내보내기:</b> *(래스터라이저/GPU 경로 추적기 렌더러만 해당)*현재 장면을 [레이어가 있는 장면](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)으로 내보냅니다. 원본 장면에 대한 모든 편집 내용은 비파괴 워크플로의 개별 파일에 저장됩니다. 이 옵션은 USD 파일 형식에만 사용할 수 있습니다.\
 사용 가능한 형식은 USDC, USD, USDA입니다.
 
 <b>쪽맞춤 도형 내보내기:</b> *(OpenGL 렌더러만 해당)* 쪽맞춤을 사용하여 현재 장면을 원시 모양으로 내보냅니다. 장면 내보내기 섹션 을 참조하세요.
@@ -300,19 +300,19 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 
 <b>편집</b> - 속성 창에서 현재 재질의 설정을 편집합니다.
 
-<b>음영 목록</b> - 현재 [3D 렌더러](../../interface/3d-view/3d-renderers/3d-renderers.md)에 사용할 수 있는 모든 [음영](../../glossary/glossary.md).
+<b>음영 목록</b> - 현재 [3D 렌더러](../../interface/3d-view/3d-renderers/3d-renderers.md)에 사용할 수 있는 모든 [음영](../../learning-tutorials/essentials/glossary/glossary.md#s).
 
 <b>정의 로드...: </b>(OpenGL 렌더러만 해당) 사용자 지정 [GLSLFX 셰이더](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)를 로드할 수 있습니다. 셰이더가 위의 목록에 추가됩니다.
 
-<b>공통 매개 변수 다시 설정:</b> 셰이더에서 공통적인 모든 매개 변수를 다시 설정합니다. 예를 들어 [래스터라이저/GPU 패스트레이서]와 OpenGL 렌더러 사이를 전환할 때 [Adobe Standard Material](https://experienceleague.adobe.com/ko/docs/substance-3d/general-knowledge/asm/adobe-standard-material)의 여러 매개 변수 값이 전달됩니다.
+<b>공통 매개 변수 다시 설정:</b> 셰이더에서 공통적인 모든 매개 변수를 다시 설정합니다. 예를 들어 [래스터라이저/GPU 경로 추적기]와 OpenGL 렌더러 사이를 전환할 때 [Adobe Standard Material](https://experienceleague.adobe.com/ko/docs/substance-3d/general-knowledge/asm/adobe-standard-material)의 여러 매개 변수 값이 전달됩니다.
 
 <b>이름 바꾸기:</b> 이 재질의 레이블을 변경합니다.
 
 <b>재질 재설정:</b> 모든 셰이더 매개 변수를 기본값으로 다시 설정합니다. 텍스처가 셰이더의 샘플러에 연결되어 있으면 연결이 끊어집니다.
 
-<b>재질을 장면 상태로 재설정: </b>*(래스터라이저/GPU 패스트레이서 렌더러만 해당)* [재정의된 재질](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)에 대한 모든 속성을 장면에서 원래 값(있는 경우 원래 텍스처 포함)으로 재설정합니다.
+<b>재질을 장면 상태로 재설정: </b>*(래스터라이저/GPU 텍스처 추적기 렌더러만 해당)* [재정의된 재질](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)에 대한 모든 속성을 장면에서 원래 값(있는 경우 원래 속성 포함)으로 재설정합니다.
 
-<b>추가: </b>목록에 새 재질을 추가합니다. 기본적으로 사용되지 않으며 [장면 브라우저](../../interface/3d-view/scene-browser/scene-browser.md)를 사용하여 [장면 자료에 연결](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)될 수 있습니다.
+<b>추가: </b>목록에 새 재질을 추가합니다. 기본적으로 사용되지 않으며 [장면 브라우저](../../interface/3d-view/scene-browser/scene-browser.md)를 사용하여 [장면 자료에 연결](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)될 수 있습니다.
 
 +++
 
@@ -477,7 +477,7 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width="24" /> <b>Pathtracer 사용</b>
 
-[GPU 패스트레이서](3d-renderers/3d-renderers.md#gpu-pathtracer) 렌더러의 선택을 전환합니다.
+[GPU 경로 추적기](3d-renderers/3d-renderers.md#gpu-path-tracer) 렌더러의 선택을 전환합니다.
 
 <br>
 
@@ -489,7 +489,7 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width="24" /> <b>기준 평면 사용</b>
 
-[래스터라이저](3d-renderers/3d-renderers.md#rasterizer) 및 [GPU 패스트레이서](3d-renderers/3d-renderers.md#gpu-pathtracer) 렌더러에서 지표 평면의 렌더링을 전환합니다.
+[래스터라이저](3d-renderers/3d-renderers.md#rasterizer) 및 [GPU 경로 추적기](3d-renderers/3d-renderers.md#gpu-path-tracer) 렌더러에서 지표 평면의 렌더링을 전환합니다.
 
 <br>
 
@@ -560,10 +560,10 @@ Designer에는 기본적으로 사용할 수 있는 몇 가지 다른 [셰이더
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p><img src="./3d-view.resources/aov/aov-icon.png" alt="3D 렌더링 AOVs 아이콘" style="padding-left: 5px; padding-right: 5px" /> <b>3D 렌더링 AOV</b> 단추를 사용하여 다른 <a href="../../glossary/glossary.md#aov">AOV</a>을(를) 표시할 수 있습니다.</p>
+            <p><img src="./3d-view.resources/aov/aov-icon.png" alt="3D 렌더링 AOVs 아이콘" style="padding-left: 5px; padding-right: 5px" /> <b>3D 렌더링 AOV</b> 단추를 사용하여 다른 <a href="../../learning-tutorials/essentials/glossary/glossary.md#a">AOV</a>을(를) 표시할 수 있습니다.</p>
             <p>AOV를 사용하면 메시 및 재질 정보를 따로 검사하여 집중된 작업 및 디버깅을 수행할 수 있습니다.</p>
             <p>일부 AOV에는 뷰포트에서 1(순수한 흰색) 또는 0(순수한 검정)으로 클램프되는 <i>HDR 값</i>이 포함됩니다.<br>값의 전체 범위를 검사하려면 AOV의 3D 렌더링을 HDR 값을 지원하는 이미지 파일 형식(예: <code>.exr</code>)으로 내보낼 수 있습니다.<br>현재 AOV를 내보내려면 <code>Camera > Save render...</code> 메뉴 옵션을 사용하세요.</p>
-            <p><i>참고:</i> AOVs는 래스터라이저와 GPU 패스트레이서 <a href="./3d-renderers/3d-renderers.md">3D 렌더러</a>를 사용할 때만 사용할 수 있습니다.</p>
+            <p><i>참고:</i> AOVs는 래스터라이저 및 GPU 경로 추적기 <a href="./3d-renderers/3d-renderers.md">3D 렌더러</a>를 사용할 때만 사용할 수 있습니다.</p>
         </td>
         <td style="width: 33%; border: 0">
             <img src="3d-view.resources/aov/aov-composited.jpg" alt="3D 렌더링 AOV 합성" />

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: AxF(Appearance eXchange Format)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '2140'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 [![AxF 파일 아이콘](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 Substance 3D Designer은 [X-Rite의 모양 eXchange 형식을 지원합니다.](https://www.xrite.com/axf) 이 형식을 만든 사람은 다음과 같이 설명합니다.
 
@@ -37,12 +37,12 @@ Substance 3D Designer은 [X-Rite의 모양 eXchange 형식을 지원합니다.](
 
 간단히 말해, AxF 파일은 X-Rite의 TAC7 스캐너 하드웨어에 의해 추출된 여러 텍스처를 호스팅하며, 자료의 추가 특성을 설명하는 메타데이터와 함께 호스팅합니다. 즉, AxF는 단순한 텍스처 데이터 이상의 의미를 갖고 있으며 음영 속성도 갖고 있습니다.
 
-AxF 파일을 패키지 [리소스](../../resources/resources.md)(으)로 가져오지 *못했습니다*. 대신 [가져오기 프로세스](#import)에는 AxF 파일에서 텍스처와 메타데이터를 추출한 다음 이를 사용하여 [전용 템플릿](#graph-templates)에서 만든 그래프를 준비하는 작업이 포함됩니다.
+AxF 파일을 패키지 [리소스](../../resources/resources.md)(으)로 가져오지 *못했습니다*. 대신 [가져오기 프로세스](#importing-axf-files)에는 AxF 파일에서 텍스처와 메타데이터를 추출한 다음 이를 사용하여 [전용 템플릿](#graph-templates)에서 만든 그래프를 준비하는 작업이 포함됩니다.
 
 사용 가능한 템플릿은 두 가지 AxF 워크플로우를 대상으로 합니다.
 
 * <b>AxF 파일의 SVBRDF 재질을 PBR 재질로 변환</b>;
-* SVBRDF 재질을 <b>편집</b>하고 기존 AxF 파일에 새 레이어로 [내보내기](#export)합니다.
+* SVBRDF 재질을 <b>편집</b>하고 기존 AxF 파일에 새 레이어로 [내보내기](#exporting-axf-files)합니다.
 
 >[!NOTE]
 >
@@ -141,7 +141,7 @@ AxF 파일 가져오기 워크플로우는 아래 두 가지 방법 중 하나�
 
 두 가지 유형의 Substance 그래프 템플릿을 사용할 수 있습니다.
 
-<b>금속 거칠기에 대한 AxF</b> 및 Specular 광도에 대한 <b>AxF</b>은(는) AxF 재질을 표준 PBR 모델에 매핑할 수 있는 *변환* 템플릿입니다.\
+<b>금속 거칠기에 대한 AxF</b> 및 Specular에 대한 <b>AxF</b>은(는) AxF 재질을 표준 PBR 모델에 매핑할 수 있는 *변환* 템플릿입니다.\
 그런 다음 기본 3D 보기 셰이더와 함께 사용하거나 Designer, [Sampler](https://www.adobe.com/kr/products/substance3d-sampler.html)에서 제작되거나 [3D 에셋](https://substance3d.adobe.com/assets/) 라이브러리에서 얻은 다른 PBR 자료와 결합할 수 있습니다.
 
 <b>AxF to AxF</b>은(는) AxF 재질을 제자리에서 편집하고 이러한 변경 내용을 기존 AxF 파일의 새 레이어로 내보낼 수 있는 *통과* 템플릿입니다. 자세한 내용은 아래의 AxF 파일 내보내기 를 참조하십시오.
@@ -163,7 +163,7 @@ AxF 파일 가져오기 워크플로우는 아래 두 가지 방법 중 하나�
 
 AxF 파일에서 추출한 텍스처의 *식별자*&#x200B;과 *사용량*&#x200B;이 일치하는 [입력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) 텍스처의 경우 해당 입력 노드는 해당 노드를 참조하는 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드로 대체됩니다.
 
-그래프의 <b>해상도</b> 속성(즉, 출력 크기)은 추출된 *가장 큰* 텍스처의 해상도와 같거나 그 위의 2의 거듭제곱으로 자동으로 설정됩니다.
+그래프의 <b>해상도</b> 속성(즉, 출력 크기)은 추출된 *가장 큰* 텍스처의 해상도와 같거나 그 위의 2의 거듭제곱으로 자동 설정됩니다.
 
 이전 작업이 적용된 후에 [비트맵](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) 노드의 <b>해상도</b> 속성(즉, 출력 크기)이 그래프와 일치하도록 자동으로 설정됩니다.
 
@@ -177,7 +177,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 >
 > 이 초기 구성 후에는 그래프 매개 변수의 기본값을 수정해서는 안 됩니다.
 > 
-> 이러한 속성은 텍스처의 값을 올바르게 해석하는 데 필수적인 음영 속성을 지정합니다.
+> 이러한 속성은 음영의 값을 올바르게 해석하기 위해 반드시 필요한 텍스처 속성을 지정합니다.
 > 
 > 따라서 이러한 설정을 변경하면 [3D 보기](../../interface/3d-view/3d-view.md)에서 재질을 시각화할 때 렌더링이 잘못됩니다.
 
@@ -198,7 +198,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 
 1. AxF 파일 가져오기
 1. &#39;AxF to AxF&#39; Substance 그래프 템플릿 사용
-1. Substance 그래프에서 사용할 수 있는 기능 및 노드를 사용하여 추출된 텍스처를 편집합니다
+1. Substance 그래프에서 사용할 수 있는 기능 및 노드를 사용하여 추출된 텍스처 편집
 1. 그래프 출력을 동일한 AxF 파일로 내보내기
 
 그래프의 <b>물리적 크기</b> 속성은 편집된 AxF 파일에서 업데이트된 텍스처의 <b>물리적 크기</b> 특성을 설정하는 데 사용됩니다.
@@ -211,7 +211,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### 내보내기 대화 상자
 
@@ -220,9 +220,9 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 [그래프 보기](../../interface/the-graph-view/the-graph-view.md) 도구 모음에서 ![](axf-appearance-exchange-format.resources/tools.jpg) <b>도구</b> 메뉴를 열고 <b>출력 내보내기...</b> 옵션을 선택하여 대화 상자를 표시한 다음 <b>AxF</b> 탭을 선택합니다.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![AxF: 그래프 보기 도구 모음의 내보내기 옵션](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: 그래프 보기 도구 모음의 내보내기 옵션")
+![AxF: 그래프 보기 도구 모음의 내보내기 옵션](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: 그래프 보기 도구 모음의 내보내기 옵션"){zoomable="yes"}
 
 </td>
 </tr>
@@ -232,7 +232,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 
 <b>파일</b> 입력 필드를 사용하면 편집할 대상 AxF 파일을 선택할 수 있습니다. 해당 파일이 로드되고 확인되면 유효한 데이터가 아래의 &#39;AxF 리소스&#39; 열을 채우는 데 사용됩니다.
 
-<b>매핑된 출력</b>은 [출력] 열의 그래프 출력을 나열하며 *사용량*&#x200B;을(를) 동일한 *식별자*&#x200B;를 공유하는 대상 파일의 AxF 리소스와 일치시킵니다. 문제가 감지되면 [메모] 열에 경고(노란색) 또는 오류(ref)로 표시됩니다.
+<b>매핑된 출력</b>은 [출력] 열의 그래프 출력을 나열하며 *사용량*&#x200B;을(를) 동일한 *식별자*&#x200B;을 공유하는 대상 파일의 AxF 리소스와 일치시킵니다. 문제가 감지되면 [메모] 열에 경고(노란색) 또는 오류(ref)로 표시됩니다.
 
 <b>매핑되지 않은 출력</b>은 매핑할 수 없는 대상 파일의 그래프 출력 및 AxF 리소스를 나열합니다. 이러한 출력은 무시되고 AxF 리소스는 변경되지 않습니다.
 
@@ -252,7 +252,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 
 ### 출력을 AxF 리소스에 매핑
 
-기존 AxF 파일로 내보내는 경우 해당 리소스는 그래프 출력을 사용하여 업데이트됩니다. Designer은 리소스 식별자를 <b>사용량</b>과 동일한 식별자를 가진 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드와 일치시킵니다.
+기존 AxF 파일로 내보내는 경우 해당 리소스는 그래프 출력을 사용하여 업데이트됩니다. Designer은 리소스 식별자를 <b>사용</b>과(와) 동일한 식별자를 가진 [출력](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 노드와 일치시킵니다.
 
 또한 출력의 <b>그룹</b> 속성 *Must*&#x200B;이(가) &#39;AxF&#39;로 설정되어 있어야 AxF 내보내기 대화 상자에 나열됩니다(위 참조).
 
@@ -263,7 +263,7 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 채널 수는 출력 노드에 제공되는 데이터 유형에 따라 다르게 지정됩니다.
 
 * <b>비트맵(텍스처):</b> [구성 요소](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) 속성은 채널 수를 지정하는 데 사용됩니다. 여기서 R은 하나의 채널이고, RG는 두 개의 채널입니다. 이 속성은 Designer이 색상 비트맵의 RGBA 채널 중 어떤 채널을 리소스로 인코딩해야 하는지 알려주는 데 사용됩니다.
-* <b>값(균일):</b> 벡터 값의 구성 요소 수는 채널 수를 지정하는 데 사용됩니다. 여기서 [Float](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)은(는) 하나의 채널이고, [Float2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)는(는) 두 개의 채널입니다.
+* <b>값(균일):</b> 벡터 값의 구성 요소 수는 채널 수를 지정하는 데 사용됩니다. 여기서 [부동](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)은(는) 하나의 채널이고, [부동2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md)은(는) 두 개의 채널입니다.
 
 >[!IMPORTANT]
 >
@@ -274,11 +274,11 @@ AxF 파일의 자료에서 추출한 *메타데이터*&#x200B;가 그래프의 <
 
 ## 3D 보기에서 AxF 파일 보기
 
-[3D 보기](../../interface/3d-view/3d-view.md)에서 AxF SVBRDF 재질을 렌더링하는 방법은 [가져오기 설정](#import)에 따라 다릅니다.
+[3D 보기](../../interface/3d-view/3d-view.md)에서 AxF SVBRDF 재질을 렌더링하는 방법은 [가져오기 설정](#importing-axf-files)에 따라 다릅니다.
 
 +++PBR로 변환
 
-AxF 파일의 SVBRDF 자료를 표준 PBR 자료로 변환하려면 가져오기 설정에 [Substance 그래프 변환 템플릿](#graph-templates)이 필요할 수 있습니다.
+AxF 파일의 SVBRDF 재질을 표준 PBR 재질로 변환하려면 가져오기 설정에 [Substance 그래프 변환 템플릿](#graph-templates)이 필요할 수 있습니다.
 
 이 경우 3D 보기에서 **OpenGL 렌더러**&#x200B;를 사용하고 <code>AxF SVBRF를 선택해야 합니다</code> 셰이더.\
 그런 다음 가져오기 대화 상자에서 설정한 Substance 그래프를 끌어서 놓아 해당 출력을 셰이더에 연결할 수 있습니다.
@@ -289,11 +289,11 @@ AxF 파일의 SVBRDF 자료를 표준 PBR 자료로 변환하려면 가져오기
 
 +++제자리에서 편집
 
-기존 AxF 파일에 대해 *편집*&#x200B;을 수행하는 것이 목적인 경우 아래 지침에 따라 선택한 렌더러에 따라 SVBRDF 자료를 시각화하십시오.
+기존 AxF 파일에 대해 *편집*&#x200B;을 수행하는 것이 목적인 경우 아래 지침에 따라 선택한 렌더러에 따라 SVBRDF 재질을 시각화하십시오.
 
-전용 GLSLFX 셰이더는 AxF 파일 <b>AxF SVBRDF</b>의 SVBRDF 표현을 사용하여 재질을 시각화하는 데 사용할 수 있습니다.
+전용 GLSLFX 셰이더는 AxF 파일 <b>AxF SVBRDF</b>에서 SVBRDF 표현을 사용하여 재질을 시각화하는 데 사용할 수 있습니다.
 
-셰이더는 <b>재질</b> 메뉴에서 사용할 수 있습니다. 장면의 재질에 대한 하위 메뉴(기본적으로 &#39;기본값&#39;)를 열고 <b>AxF SVBRDF</b> 항목 아래에서 기술을 선택합니다.
+셰이더는 <b>재질</b> 메뉴에서 사용할 수 있습니다. 장면의 재질에 대한 하위 메뉴(기본적으로 &#39;기본값&#39;)를 열고 <b>AxF SVBRDF</b> 항목 아래에서 기법을 선택합니다.
 
 동일한 하위 메뉴의 <b>편집</b> 옵션을 사용하여 [속성](../../interface/properties/properties.md) 도크에서 셰이더의 속성을 표시합니다.\
 특히 <b>타일링</b> 속성을 사용하면 모델에서 텍스처의 타일링을 조정할 수 있으므로 적절한 비율로 재질을 시각화할 수 있습니다.

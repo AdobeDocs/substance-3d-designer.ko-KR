@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/glossary.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/glossary.html"
 breadcrumb-title: ""
 description: Substance 3D Designer 용어집에 액세스하여 용어, 개념 및 기술 용어에 대한 정의를 찾습니다.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 용어집
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '4579'
 ht-degree: 0%

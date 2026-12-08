@@ -2,10 +2,10 @@
 name: write-experience-league-markdown
 description: |
   Adobe Experience League에 게시된 [마크다운] 콘텐츠를 작성하기 위한 구문 규칙, 사용자 정의 확장 및 개선 사항입니다. 이 레포(또는 다른 Experience League 콘텐츠 레포)에서 도움말/ 제목, 링크, 이미지, 표, 메모/경고 블록, UICONTROL/DNL 태그, 비디오 임베드, 앵커 및 알려진 렌더링 함수와 같은 페이지를 만들거나 편집할 때마다 이 기술을 사용합니다. 출처: https://experienceleague.adobe.com/ko/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Experience League 마크다운 작성
@@ -49,10 +49,9 @@ lint/link-check CI가 실패하거나 라이브 사이트에서 잘못 렌더링
 대상 `.md` 파일: `[Overview](../../overview.md)`.
 * 외부 참조는 **절대** URL이어야 합니다.
 * 다른 페이지의 머리글/범위에 연결: `#anchor-id`(예:
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * 페이지 내 앵커는 제목으로 선언되거나(자동 슬러그 처리됨)
-용어 바로 앞의 명시적 `<span id="anchor-id"></span>`(HTML)/`{: #anchor-id}`(마크다운) —
-이 리포지토리 전체에 사용된 패턴은 `help/glossary/glossary.md`을(를) 참조하십시오.
+용어 바로 앞의 명시적 `<span id="anchor-id"></span>`(HTML)/`{: #anchor-id}`(마크다운).
 * `TOC.md` 섹션 앵커가 머리글/목록 뒤에 `{#section-id}` 구문을 사용합니다.
 레이블(예: `Getting started{#getting-started}`).
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/getting-started/workflow-overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
 description: 처음부터 끝까지 Substance 3D Designer에서 프로시저 재질을 만드는 필수 작업 과정에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 워크플로우 개요
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%

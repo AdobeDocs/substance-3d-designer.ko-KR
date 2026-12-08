@@ -1,8 +1,7 @@
 ---
 title: 작업 과정 안내서
 description: Designer > 학습 허브 > 워크플로우 안내서
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '127'
 ht-degree: 0%

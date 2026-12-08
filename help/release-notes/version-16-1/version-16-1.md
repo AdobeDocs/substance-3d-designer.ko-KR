@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 버전 16.1
 description: Substance 3D Designer 버전 16.1의 릴리스 노트를 검토하여 새로운 기능, 개선 사항 및 버그 수정에 대해 알아보십시오.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 이 16.1 버전에서는 가독성을 높이기 위한 새로운 그래프 디자인, 호환되는 모든 파이프라인에서 재질을 사용하기 위한 기본 MaterialX 내보내기, 그래프에서 직접 벡터 아트워크를 재사용하기 위한 Illustrator 파일 가져오기를 제공합니다. 또한 비트맵에 대한 새로운 크기 조정 옵션이 도입되었습니다.
 
-*출시일: 11월 20일*
+*출시일: 2026년 12월 8일*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer 버전 16.1 배너" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ SVG 리소스의 [벡터 편집 도구](../../resources/vector-graphics-svg-res/
 
 ### 16.1.0
 
-*(11월 20일에 릴리스됨)*
+*(2026년 12월 8일 릴리스)*
 
 ### 추가됨
 
@@ -194,6 +193,7 @@ SVG 리소스의 [벡터 편집 도구](../../resources/vector-graphics-svg-res/
 * [3D 보기] &#39;GPU 패스트레이서&#39;의 이름을 &#39;GPU 경로 추적기&#39;로 바꿉니다.
 * [비트맵] 비트맵 노드에 크기 조정 옵션 추가(크기 조정 모드, 맞춤, 패딩 색상)
 * [비트맵] 비트맵 노드 매개 변수 설명 업데이트
+* [엔진] 버전 9.7.0으로 업데이트
 * [내보내기] Substance 그래프를 MaterialX로 내보내기
 * [내보내기] 색상 공간 콤보 상자 숨기기
 * [내보내기] &#39;Batch&#39; 탭의 이름을 &#39;Batch 텍스처&#39;으로 바꿉니다.
@@ -223,7 +223,7 @@ SVG 리소스의 [벡터 편집 도구](../../resources/vector-graphics-svg-res/
 * [속성] 새로운 3D 보기 렌더러를 사용하여 그래프 아이콘을 생성합니다
 * [Properties] &#39;NormalXYZ&#39; 색상 공간 특성의 이름을 &#39;DirectX/OpenGL&#39;로 바꿉니다.
 * [검색] 검색 도구를 항상 그래프에 표시합니다.
-* [SVG] 코스메틱 컨스트럭션 펜 어휘 추가 및 모양 및 패스 수정자 리팩터링
+* [SVG] 변형 기즈모에 대한 커서 피드백
 * [SVG] 향상된 경로 생성기
 * [SVG] 향상된 모양 생성기
 * [SVG] 모양의 종횡비 잠금 기능 지원
@@ -252,6 +252,7 @@ SVG 리소스의 [벡터 편집 도구](../../resources/vector-graphics-svg-res/
 * [가져오기] 축소판이 &#39;이미지 선택&#39; 대화 상자의 가운데에 있지 않음(macOS만 해당)
 * [라이브러리] 그래프 축소판을 계산할 때 임의 충돌
 * [PSD] .psd로 가져올 수 없는 .PSD 확장명(대문자) 파일
+* [리소스] 패키지를 리소스로 연결하면 해당 콘텐츠도 연결됩니다
 * [검색] 퍼지 검색 문제 해결
 * [SVG] 모양 및 패스 그리기 미리 보기에서 현재 채우기 및 선 색상이 무시됩니다
 * [UI] &#39;플러그인 관리자&#39; 대화 상자에 제목 표시줄이 없으므로 이동할 수 없음(macOS만 해당)

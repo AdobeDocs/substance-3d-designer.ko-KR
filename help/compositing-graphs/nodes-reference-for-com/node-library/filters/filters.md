@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designer의 필터 노드에 액세스하여 텍스처에 효과, 조정, 처리 작업을 적용합니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 필터
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # 필터
 
@@ -34,13 +32,15 @@ ht-degree: 1%
   확장된 채널 혼합 노드.
 * [효과](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/effects.md)\
   텍스처링 지향 이미지 효과와 &quot;레이어 스타일&quot; 유형 효과
-* [표준 맵](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
+* [노멀 맵](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
   노멀 맵 중심 작업.
 * [타일링](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
   노드는 타일링을 수정하고 개선하는 데 초점을 맞췄다.
 * [변환](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   고급(수학) 2D 공간 변환 작업
 
->[!NOTE]
->
-> *사용자 지정* 필터에 대한 간단한 설정을 보여 주는 프로젝트 파일은 이 설명서의 [샘플 Substance 합성 그래프](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) 섹션에서 사용할 수 있습니다.
+## 사용자 정의 필터에 대한 샘플 프로젝트
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Adobe Photoshop 및 기타 이미지 편집 작업 과정에서 사용할 Substance 합성 그래프를 PSD 파일로 내보내는 방법을 알아봅니다.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exporting PSD files
@@ -8,19 +8,17 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: PSD 파일 내보내기
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 7e53313d3c368803a95ebb1f9eee712ae2a05817
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: fd0ab84ad4728e2c84c240df531fd6269e4c991e
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 1%
-
 ---
-
 
 # PSD 파일 내보내기
 
-Substance 3D Designer에서 텍스처를 Adobe Photoshop 문서 또는 PSD 파일로 내보낼 수 있습니다.이 페이지에서는 그래프의 노드를 레이어로 변환하는 데 사용되는 특수 인터페이스에 대해 설명합니다.**이 프로세스는 자동으로 수행되지 않습니다. 많은 제어가 가능하지만 노드와 레이어 간의 정확한 일치를 얻을 수 없는 경우가 많습니다.** 또한 그래프에 대해 명시적으로 설정하지 않는 한 PSD에 그래프와 동일한 출력이 포함된다는 보장은 없습니다. 일반적으로 더 정확하고 올바르게 되고 싶을수록 사용자가 더 많은 노력을 기울여야 합니다. 일반적으로 비파괴적인 방법으로 밀접하게 복제할 수 있는 유일한 방법은 [혼합 노드](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)입니다. 조정 레이어는 지원되지 않으며, 레이어 스타일이나 레이어 혼합 모드 이외의 다른 스타일도 지원되지 않습니다.
+Substance 3D Designer에서 텍스처를 Adobe Photoshop 문서 또는 PSD 파일로 내보낼 수 있습니다.이 페이지에서는 그래프의 노드를 레이어로 변환하는 데 사용되는 특수 인터페이스에 대해 설명합니다.**이 프로세스는 자동으로 수행되지 않습니다. 많은 제어가 가능하지만 노드와 레이어 간의 정확한 일치를 얻을 수 없는 경우가 많습니다.** 또한 그래프에 대해 명시적으로 설정하지 않는 한 PSD에 그래프와 동일한 출력이 포함된다는 보장은 없습니다. 일반적으로 더 정확하고 올바르게 되고 싶을수록 사용자가 더 많은 노력을 기울여야 합니다. 일반적으로 비파괴적인 방식으로 밀접하게 복제할 수 있는 유일한 방법은 [혼합 노드](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)입니다. 조정 레이어는 지원되지 않으며, 레이어 스타일이나 레이어 혼합 모드 이외의 다른 스타일도 지원되지 않습니다.
 
 [Substance 3D Designer에서 비트맵 파일로 내보낼 수도 있습니다.](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
 
@@ -32,7 +30,7 @@ Substance 3D Designer에서 텍스처를 Adobe Photoshop 문서 또는 PSD 파�
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![PSD 내보내기 사용자 인터페이스](exporting-psd-files.resources/psd-dialog.png "PSD 내보내기 사용자 인터페이스")
+![PSD 내보내기 사용자 인터페이스](exporting-psd-files.resources/psd-dialog.png "PSD 내보내기 사용자 인터페이스"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
@@ -41,7 +39,7 @@ Substance 3D Designer에서 텍스처를 Adobe Photoshop 문서 또는 PSD 파�
 1. <b>그룹 추가:</b> 레이어 그룹을 추가합니다.
 1. <b>레이어 추가 드롭다운:</b> 레이어를 추가할 두 가지 방법 중 하나를 선택합니다. *마우스 오른쪽 단추로 노드를 드래그하여* 레이어를 스택으로 추가할 수도 있습니다.
 1. <b>레이어 제거 드롭다운:</b> 선택한 레이어 또는 모든 레이어를 제거합니다.
-1. <b>Layerstack:</b> 대부분의 설치 작업은 여기서 수행됩니다. Photoshop의 제한된 인터페이스 미러 옵션. 레이어 이름, 혼합 모드 및 불투명도를 설정합니다. 레이어에 두 개의 축소판이 있는 경우 두 번째 축소판은 Alpha 채널을 나타냅니다.
+1. <b>Layerstack:</b> 대부분의 설치 작업은 여기서 수행됩니다. Photoshop의 제한된 인터페이스 미러 옵션. 레이어 이름, 혼합 모드 및 불투명도를 설정합니다. 레이어에 두 개의 축소판이 있는 경우 두 번째 축소판은 알파 채널을 나타냅니다.
 
 </td>
 </tr>

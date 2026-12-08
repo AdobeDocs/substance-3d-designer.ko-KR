@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>화려한 직물</h3>
-        <p><a href="../getting-started/getting-started.md">'시작하기' 튜토리얼 시리즈</a>에서 사용되는 이 프로젝트는 다양한 기술을 사용하여 화려한 패턴의 패브릭 재질을 만드는 방법을 보여줍니다.<br>패턴은 <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">하위 그래프</a>에 만들어집니다.</p>
+        <p><a href="/help/learning-tutorials/getting-started/getting-started.md">'시작하기' 튜토리얼 시리즈</a>에서 사용되는 이 프로젝트는 다양한 기술을 사용하여 화려한 패턴의 패브릭 재질을 만드는 방법을 보여줍니다.<br>패턴은 <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">하위 그래프</a>에 만들어집니다.</p>
         <p><i>최소 버전: 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">
