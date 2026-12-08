@@ -66,7 +66,7 @@ ht-degree: 0%
 
 +++ 탐색 핀
 
-<b>F2 키</b>와 함께 <b>탐색 핀 </b>을(를) 사용하여 그래프의 주요 부분으로 이동할 수 있습니다. 아래의 [그래프 항목](#graph-items)[.](../../interface/the-graph-view/graph-items/graph-items.md) 보기
+<b>F2 키</b>와 함께 <b>탐색 핀 </b>을(를) 사용하여 그래프의 주요 부분으로 이동할 수 있습니다. 아래의 [그래프 항목](#graph-items) [.](../../interface/the-graph-view/graph-items/graph-items.md) 보기
 
 ![그래프 보기에서 탐색 핀 사용](the-graph-view.resources/navigating-pins.gif "그래프 보기에서 탐색 핀 사용"){width="512px" zoomable="yes"}
 
@@ -279,7 +279,7 @@ ht-degree: 0%
 | **클립보드에 정보 복사** | 노드의 고유 식별자(UID)를 클립보드에 복사합니다. |
 | **노출 매개 변수** | 이 노드에 대한 [노드 매개 변수 표시](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) 대화 상자를 표시합니다. |
 | **만들기** | 이 노드의 각 입력 및/또는 출력에 대해 입력 및/또는 출력 노드를 만듭니다.<br><br>[그래프 인스턴스](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 노드에 사용 가능 |
-| **참조 열기** | 이 노드](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)에서 참조하는 [그래프를 별도의 [그래프 보기] 탭으로 로드합니다.<br><br>[그래프 인스턴스](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 노드에 사용 가능 |
+| **참조 열기** | 이 노드[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)에서 참조하는 그래프를 별도의 [그래프 보기] 탭으로 로드합니다.<br><br>[그래프 인스턴스](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 노드에 사용 가능 |
 | **컨텍스트에서 참조 열기** | 현재 그래프의 컨텍스트에서 이 노드에서 참조하는 [그래프](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)를 기존 [그래프 보기] 탭에서 경로 기록으로 로드합니다.<br><br>[환경 설정](../../interface/preferences-window/preferences-window.md)에서 **직접 편집 사용**&#x200B;을 선택한 경우 [그래프 인스턴스](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) 노드에 사용할 수 있습니다. |
 | **선택 영역에서 그래프 만들기** | 선택한 노드를 새 그래프로 복사합니다. |
 | **선택 영역 복사** | 선택한 노드, 연결 및 매개 변수 값을 클립보드에 복사합니다. |
