@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: 워크플로우의 일반적인 도구와 명령에 액세스할 수 있는 Substance 3D Designer의 기본 도구 모음에 대해 알아봅니다.
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ ht-degree: 3%
 | **로그인/로그아웃** \* | Adobe 계정에 로그인/로그아웃할 수 있습니다. |
 | **홈 화면** | [홈 화면](../../interface/home-screen/home-screen.md) 대화 상자를 표시합니다. |
 | **새로운 기능** | Designer 최신 릴리스에 추가된 기능을 강조하는 화면을 표시합니다. |
-| **시작 화면** \* | Designer의 목적과 [Substance 3D 에코시스템](https://helpx.adobe.com/substance-3d.html)에서의 위치를 통해 새로운 사용자를 안내하는 화면을 표시합니다 |
+| **시작 화면** \* | Designer의 목적과 [Substance 3D 에코시스템](https://helpx.adobe.com/kr/substance-3d.html)에서의 위치를 통해 새로운 사용자를 안내하는 화면을 표시합니다 |
 | **파트너** | Designer에 있는 당사의 파트너가 제공하는 서드파티 통합의 법적 고지 사항 및 통지에 액세스할 수 있습니다. |
 | **Substance 3D Designer 정보** | 버전 번호와 같은 응용 프로그램 및 해당 구성 요소에 대한 정보를 표시합니다. |
 
-\*: 이러한 옵션은 [Adobe Creative Cloud 데스크탑](https://creativecloud.adobe.com/en/apps/download/creative-cloud)을(를) 통해 설치된 Designer 버전에서만 사용할 수 있으며, 여기에는 [Substance 3D 구독](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)이 필요합니다.
+\*: 이러한 옵션은 [Adobe Creative Cloud 데스크탑](https://creativecloud.adobe.com/en/apps/download/creative-cloud)을(를) 통해 설치된 Designer 버전에서만 사용할 수 있으며, 여기에는 [Substance 3D 구독](https://www.adobe.com/kr/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)이 필요합니다.

@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] 공용 페이지가 아니거나 ToC에 포함되지 않고 페이지를 실시간 테스트하는 방법을 이해합니다.
   - Page: `hold: true`을(를) 첫 번째 내용에 추가
   - ToC: ToC 항목에 `{hide-from-toc}` 태그 추가
-- [X] 샘플 목록에 대한 필터링 옵션 탐색: 마이크로사이트 ([예](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] 샘플 목록에 대한 필터링 옵션 탐색: 마이크로사이트 ([예](https://experienceleague.adobe.com/ko/tools/campaign-error-codes))
   - 인앱 라이브러리가 있는지 평가
 - [ ] 빌드 샘플 항목 자동화
   - [ ] 파일에서 메타데이터 수집(JSON, YAML, ...) —> SBS 정보 사용(있는 경우 그래프 속성 + 메타데이터 사용)

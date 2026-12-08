@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource.html"
+helpx_url: "https://helpx.adobe.com/kr/substance-3d-designer/resources/vector-graphics-svg-resource.html"
 breadcrumb-title: ""
 description: 프로시저 재질 제작을 위해 Substance 3D Designer에서 SVG 벡터 그래픽을 리소스로 가져와서 사용합니다.
 helpx_creative_field: ""
@@ -74,7 +74,7 @@ Designer에서는 제한된 기능 세트만 지원되므로 사용되는 시각
 
 ### Adobe Illustrator
 
-[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)에서는 다음 옵션에 유의할 경우 SVG 내보내기를 가장 많이 제어할 수 있습니다.
+[Adobe Illustrator](https://www.adobe.com/kr/products/illustrator.html)에서는 다음 옵션에 유의할 경우 SVG 내보내기를 가장 많이 제어할 수 있습니다.
 
 * **다른 이름으로 저장**, *다른 이름으로 내보내기*!
 * **선**&#x200B;은(는) 제대로 지원되지 않습니다. `Object > Path > Outline Stroke`을(를) 사용하여 안정적으로 표시하십시오.
