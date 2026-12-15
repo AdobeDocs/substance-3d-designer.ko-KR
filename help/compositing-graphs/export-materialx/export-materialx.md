@@ -1,9 +1,9 @@
 ---
 title: MaterialX로 내보내기
 description: Designer > 합성 그래프 Substance > MaterialX로 내보내기
-source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
+source-git-commit: 6f3e9950e0e1c167d959d40cd07d9994c03c0f8a
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 
@@ -164,30 +164,39 @@ OpenPBR의 경우 이러한 유형은 [여기](../../interface/3d-view/material-
 
 Designer은 MaterialX **버전 1.38**&#x200B;을 사용합니다.
 
-재질은 &#39;Surface&#39; `surfaceshader`을(를) 입력으로 사용하여 &#39;Material&#39; `surfacematerial`을(를) 사용하여 정의됩니다.\
-해당 셰이더에 내보내는 출력을 포함하는 전용 `SurfaceGraph`이(가) 입력으로 있습니다.
+재질이 `surfacematerial` 루트 요소의 `surfaceshader` 분기에 정의되어 있습니다.
+
+해당 분기에서는 `SurfaceShader_ND_open_pbr_surface_surfaceshader` 노드를 사용하여 OpenPBR 자료를 설명합니다.\
+변위가 동일한 `surfacematerial` 루트 요소 [아래 참조](#displacement)의 전용 `displacementshader` 분기에 정의되어 있습니다.
+
++++ 표면 재질 루트 예
+
+```
+<surfacematerial name="Material" type="material">
+  <input name="surfaceshader" type="surfaceshader" nodename="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+  <input name="displacementshader" type="displacementshader" nodename="geometry_height_displacement" />
+</surfacematerial>
+```
+
++++
 
 ### 텍스처 및 값
 
-각 그래프 출력에 대해 `input`이(가) `surfaceshader`에 추가되고 material 속성에 따라 입력됩니다.
+그래프의 출력은 [사용량](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md#attributes)에 따라 해당 노드의 입력에 연결됩니다. (사용과 OpenPBR 재질 속성 간의 매핑 목록은 [이 페이지](../../interface/3d-view/material-properties/material-properties.md#openpbr)를 참조하십시오.)
 
 그래프 출력에 *텍스처*&#x200B;이 제공된 경우 해당 입력은 해당 텍스처를 참조하는 `SurfaceShader_ND_open_pbr_surface_surfaceshader` 하위 그래프의 `UsdUVTexture` 노드에 연결됩니다.
 
 +++ 텍스처 입력 예
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_color" type="color3" output="base_color_rgb" nodegraph="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_color" type="color3" output="rgb" nodename="base_color_ImageTexture" />
+  <input name="base_metalness" type="float" output="r" nodename="base_metalness_ImageTexture" />
+  <input name="geometry_coat_tangent" type="vector3" nodename="geometry_coat_tangent_tangentmap" />
+  <input name="geometry_normal" type="vector3" nodename="geometry_normal_normalmap" />
+  <input name="geometry_tangent" type="vector3" nodename="geometry_tangent_tangentmap" />
+  <input name="specular_roughness" type="float" output="r" nodename="specular_roughness_ImageTexture" />
 </open_pbr_surface>
-<nodegraph name="SurfaceShader_ND_open_pbr_surface_surfaceshader">
-<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-    <input name="file" type="filename" value="openpbr_coat/baseColor.png" />
-    <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
-</UsdUVTexture>
-<geompropvalue name="base_color_PrimvarReader" type="vector2" nodedef="ND_geompropvalue_vector2">
-    <input name="geomprop" type="string" value="st" />
-</geompropvalue>
-<output name="base_color_rgb" type="color3" output="rgb" nodename="base_color_ImageTexture" />
 ```
 
 +++
@@ -197,8 +206,9 @@ Designer은 MaterialX **버전 1.38**&#x200B;을 사용합니다.
 +++ 값 입력 예
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_metalness" type="float" value="0.65" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_metalness" type="float" value="0.65" />
+  <input name="geometry_coat_normal" type="vector3" value="0.5, 0.5, 1" />
 </open_pbr_surface>
 ```
 
@@ -206,41 +216,50 @@ Designer은 MaterialX **버전 1.38**&#x200B;을 사용합니다.
 
 ### 변위
 
-그래프에 `height` 사용량을 포함하는 출력이 있고 그 값이 *텍스처*&#x200B;이면 &#39;재질&#39; `surfacematerial`에 추가 &#39;도형&#39; `displacementshader` 입력이 있습니다.\
-해당 셰이더에 전용 `DisplacementGraph`이(가) 입력으로 있으며 `height` 사용과 함께 내보낸 출력을 포함합니다.
+그래프에 `height` 사용량을 포함하는 출력이 있고 해당 값이 *텍스처*&#x200B;인 경우 &#39;재질&#39; `surfacematerial`은(는) `displacementshader` 입력을 사용하여 변위를 설명합니다.
 
-+++ DisplacementGraph 예제
+해당 입력은 그래프의 **Height**(사용법:`height`) 및 **Height 크기**(사용법: `heightScale`) 출력을 제공하는 `geometry_height_displacement` 노드(정의: `ND_displacement_float`)에 연결되어 있습니다.
+이러한 출력은 각각 노드의 `displacement` 및 `scale` 입력에 연결됩니다.
+
++++ 변위 입력 예
 
 ```
-  <displacement name="Geometry" type="displacementshader" nodedef="ND_displacement_float">
-    <input name="displacement" type="float" output="displacement_out" nodegraph="DisplacementGraph" />
-  </displacement>
-  <nodegraph name="DisplacementGraph">
-    <subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
-      <input name="in2" type="float" value="0.5" />
-      <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
-    </subtract>
-    <UsdUVTexture name="geometry_height_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-      <input name="file" type="filename" value="openpbr_coat/height.png" />
-      <input name="st" type="vector2" nodename="geometry_height_Place2d" />
-    </UsdUVTexture>
-    <place2d name="geometry_height_Place2d" type="vector2" nodedef="ND_place2d_vector2">
-      <input name="offset" type="vector2" value="0, 0" />
-      <input name="pivot" type="vector2" value="0, 0" />
-      <input name="rotate" type="float" value="0" />
-      <input name="scale" type="vector2" value="1, 1" />
-      <input name="texcoord" type="vector2" nodename="geometry_height_PrimvarReader" />
-    </place2d>
-    <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
-    <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
-  </nodegraph>
+<displacement name="geometry_height_displacement" type="displacementshader" nodedef="ND_displacement_float">
+  <input name="displacement" type="float" nodename="geometry_height_subtract" />
+  <input name="scale" type="float" value="2.5" />
+</displacement>
 ```
 
 +++
 
->[!NOTE]
+`displacement` 입력(Height 텍스처)이 `geometry_height_subtract` 노드(정의: `ND_subtract_float`)에 연결되어 그래프의 **Height 수준**(사용량:`heightLevel`) 출력을 Height 텍스처에 뺍니다.
+해당 사용량의 출력이 그래프에 없으면 기본값 0.5가 사용됩니다.
+
++++ Height 빼기 예
+
+```
+<subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
+  <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
+  <input name="in2" type="float" value="0.5" />
+</subtract>
+```
+
++++
+
+>[!INFO]
+> 
+> 그래프에 &#39;Height&#39; 출력이 있는 한 `displacementshader` 분기가 MaterialX 파일에 있습니다.
+> 
+> 그러나 &#39;Height 비율&#39; 및 &#39;Height 수준&#39; 출력은 변위를 내보낼 때 *필요하지 않습니다*.\
+> 이러한 경우 각각 1.0과 0.5의 기본값이 사용됩니다.
 >
->변위 효과의 강도를 제어하는 데 사용되는 재질의 `Height scale` 속성은 현재 MaterialX로 내보낼 수 없습니다. 아래의 [제한](#limitations)을 참조하세요.
+> * 그래프에 `heightScale`/`heightLevel` 사용량의 출력이 없습니다.
+> * 그래프에 필요한 사용법을 포함하는 출력이 있지만 값이 *텍스처*&#x200B;이며 현재 지원되지 않습니다.
+
+다음은 `height`, `heightScale` 및 `heightLevel` 사용을 통해 변위 설정을 명시적으로 설정하는 그래프 출력의 예입니다.
+
+![materialx-export-Height-outputs.png](export-materialx.resources/materialx-export-height-outputs.png){align="center" width="80%" zoomable="yes"}\
+*`heightScale` 사용이 &#39;Height 비율&#39; 출력에 설정되어 있습니다.*
 
 ### 색상 관리
 
@@ -293,11 +312,3 @@ Designer은 MaterialX **버전 1.38**&#x200B;을 사용합니다.
 |:--|:--|:--|:--|
 | **레거시** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
 | **OCIO** | 구성 파일에서 | `raw` | 구성 파일에서 |
-
-
-### 제한 사항
-
-**Height 크기**
-
-그래프가 `heightScale` 사용량을 사용하여 출력을 정의하는 경우 Designer은 현재 이 값을 &#39;도형&#39; `displacementshader`의 `scale` 입력으로 내보낼 수 없습니다.\
-따라서 당분간 이 값은 파일을 사용하거나 파일을 사용하는 MaterialX 그래프 편집기에서 수동으로 설정해야 합니다.

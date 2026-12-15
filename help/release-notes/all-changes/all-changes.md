@@ -10,15 +10,35 @@ helpx_tags: ""
 title: 모든 변경 사항
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # 모든 변경 사항
 
 ## 버전 16
+
+### 16.1.1
+
+*(2026년 12월 15일 릴리스)*
+
+**추가됨:**
+
+* [엔진] Substance 엔진을 버전 9.8.0으로 업데이트
+* [내보내기]&#x200B;[MaterialX] 내보낸 그래프 구조를 병합하여 서드파티 애플리케이션에서 편집 간소화
+
+**고정:**
+
+* [3D 보기]&#x200B;[MacOS] 래스터라이저 또는 GPU 경로 추적기를 사용하여 텍스처를 업데이트할 때 메모리 누수
+* 내보낸 변위 그래프에서 [Export]&#x200B;[MaterialX] Height 비율 출력이 누락되었습니다.
+* [Export]&#x200B;[MaterialX] 노멀 맵 노드에서 잘못된 입력 유형을 사용합니다.
+* [라이브러리] Illustrator 아트보드는 소스 파일을 패키지로 가져온 후에만 표시됩니다
+* [라이브러리] 특정 비정규 유니코드 문자가 포함된 파일 이름에 대해 축소판이 새로 고쳐지지 않음
+* [속성] 그래프 인스턴스의 열거형 매개 변수에 대한 연속 편집은 실행 취소 기록에 개별적으로 기록되지 않습니다.
+* [리소스] 파일 이름에 특수 문자가 있는 Photoshop 파일을 가져올 수 없습니다.
+* [리소스] 파일 이름에 특수 문자가 있는 Illustrator 파일을 가져올 수 없습니다.
 
 ### 16.1.0
 
