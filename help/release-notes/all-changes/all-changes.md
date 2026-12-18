@@ -10,15 +10,24 @@ helpx_tags: ""
 title: 모든 변경 사항
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # 모든 변경 사항
 
 ## 버전 16
+
+### 16.1.2
+
+*(2026년 12월 18일 릴리스)*
+
+**고정:**
+
+* [그래프] [속성]에서 편집할 때 그래프 유형 및 재질 모델 특성이 올바르게 저장되지 않음
+* [그래프] 대략 50개 이상의 표시 노드가 있는 함수 그래프를 이동 또는 확대/축소할 때 프레임 속도 감소
 
 ### 16.1.1
 
